@@ -33038,6 +33038,74 @@ window.ET_ATLAS = {
           "tripType": "Deep-dive",
           "tripLength": "five days",
           "englishTaught": null
+        },
+        {
+          "place": "Altea",
+          "country": "Spain",
+          "region": "Southern Europe & Mediterranean",
+          "role": "scene",
+          "communityRank": 3,
+          "communityLabel": "Strong",
+          "schools": [
+            "Artisan Culinary School"
+          ],
+          "masters": [
+            "Alberto Angiolucci",
+            "Juan Penzini Granier"
+          ],
+          "badges": [
+            "scene",
+            "school",
+            "master"
+          ],
+          "why": "Altea, where a school with its own rooms gives a week on curing, smoking and canning fish and seafood, and names Alberto Angiolucci of Angiò, a seafood butchery in Catania, among its teachers.",
+          "bestSeason": "Once a year (2027: 28 Mar-3 Apr)",
+          "level": "Beginner -> Advanced",
+          "id": "fish-and-seafood--altea",
+          "schoolsInfo": [
+            {
+              "name": "Artisan Culinary School",
+              "url": "https://artisanculinaryschool.com/product/artisan-fish-and-seafood-charcuterie-and-conserves/",
+              "course": "Artisan Fish & Seafood: Charcuterie and Conserves",
+              "blurb": "Seven days in Altea: four in the school's professional kitchen and preservation lab, one at a local market and on HACCP planning, which the page counts as five days of hands-on training. You learn salting, curing, smoking, pickling, fermenting, confit and safe canning of fish and seafood, with gravlax, rillettes, bottarga, fish sausages, salt cod, escabeche and sauces such as garum. The course page names as its teachers Juan Penzini Granier, the school's founder, and Alberto Angiolucci, founder of Angiò – Macelleria di Mare, a seafood butchery and culinary laboratory in Catania. Twelve students at most, beginner to advanced; room and board and the transfer from the airport or train station are included. The page does not say which language it is taught in.",
+              "confidence": "high",
+              "verify": [
+                "March 28th to April 3rd, 2027",
+                "Alberto Angiolucci",
+                "preservation lab"
+              ],
+              "facts": {
+                "where": "Altea, Costa Blanca",
+                "length": "7 days: 4 in the kitchen and lab, 1 market and HACCP day",
+                "format": "Hands-on in a professional kitchen and preservation lab",
+                "class": "12 at most",
+                "price": "€3,450",
+                "priceNote": "2027 price, with room and board and transfers; 28 March to 3 April 2027",
+                "from": [
+                  "https://artisanculinaryschool.com/product/artisan-fish-and-seafood-charcuterie-and-conserves/",
+                  "https://artisanculinaryschool.com/location/"
+                ],
+                "read": "2026-11-27"
+              },
+              "teachers": {
+                "groups": [
+                  [
+                    "Teach this course",
+                    [
+                      "Alberto Angiolucci",
+                      "Juan Penzini Granier"
+                    ]
+                  ]
+                ],
+                "from": "https://artisanculinaryschool.com/product/artisan-fish-and-seafood-charcuterie-and-conserves/",
+                "read": "2026-11-27"
+              }
+            }
+          ],
+          "tripTier": 2,
+          "tripType": "Deep-dive",
+          "tripLength": "seven days",
+          "englishTaught": null
         }
       ]
     },
@@ -33216,6 +33284,222 @@ window.ET_ATLAS = {
           "tripTier": 2,
           "tripType": "Taster",
           "tripLength": "three days",
+          "englishTaught": null
+        },
+        {
+          "place": "Tuscany",
+          "country": "Italy",
+          "region": "Southern Europe & Mediterranean",
+          "role": "scene",
+          "communityRank": 3,
+          "communityLabel": "Strong",
+          "schools": [
+            "Sapori e Saperi"
+          ],
+          "masters": [
+            "Massimo Bacci",
+            "Ismaele Turri",
+            "Antonio Lena",
+            "Daniele Lena",
+            "Fausto Guadagni"
+          ],
+          "badges": [
+            "scene",
+            "school",
+            "master"
+          ],
+          "why": "Tuscany, where five norcini show seven people at most, in their workshops, how a pig becomes prosciutto, salami and lardo, with sausages and salami made by hand.",
+          "bestSeason": "Once a year (2027: 4-9 Mar)",
+          "level": "Beginner -> Professional",
+          "id": "butchery-and-charcuterie--tuscany",
+          "schoolsInfo": [
+            {
+              "name": "Sapori e Saperi",
+              "url": "https://www.sapori-e-saperi.com/advanced-salumi-course-tuscany.html",
+              "course": "Advanced Salumi Course Tuscany",
+              "blurb": "Six days and five nights with Tuscan norcini, organised by Sapori e Saperi: prosciutto with Antonio and Daniele Lena; pig to salumi with norcino Ismaele Turri, from butchering the pig and the Modena cut to shaping prosciutto and spalla and salting whole pieces; sausages, salami and lardo with norcino Massimo Bacci; Lardo di Colonnata with Fausto Guadagni; and a production run at the Rocchi family salumificio. The page calls the sessions with the norcini hands-on, and you may take notes, photos and videos; the Rocchi production run is listed as observation. Seven people at most, for pig breeders, butchers, chefs and amateurs. Accommodation, local transport, breakfasts, five lunches and four dinners are included. The page does not say which language it is taught in.",
+              "confidence": "high",
+              "verify": [
+                "March 4–9",
+                "Massimo Bacci",
+                "Fausto Guadagni"
+              ],
+              "facts": {
+                "where": "Garfagnana, Colonnata and Lucca",
+                "length": "6 days, 5 nights",
+                "format": "Hands-on sessions with norcini",
+                "class": "7 at most",
+                "price": "€1,900",
+                "priceNote": "with 5 nights, local transport and most meals; 2027: 4 to 9 March (14 to 19 January cancelled)",
+                "from": [
+                  "https://www.sapori-e-saperi.com/advanced-salumi-course-tuscany.html"
+                ],
+                "read": "2026-11-27"
+              },
+              "teachers": {
+                "groups": [
+                  [
+                    "Norcini and producers",
+                    [
+                      "Massimo Bacci",
+                      "Ismaele Turri",
+                      "Antonio Lena",
+                      "Daniele Lena",
+                      "Fausto Guadagni"
+                    ]
+                  ]
+                ],
+                "from": "https://www.sapori-e-saperi.com/advanced-salumi-course-tuscany.html",
+                "read": "2026-11-27"
+              }
+            }
+          ],
+          "tripTier": 2,
+          "tripType": "Deep-dive",
+          "tripLength": "six days",
+          "englishTaught": null
+        },
+        {
+          "place": "Parma and Bologna",
+          "country": "Italy",
+          "region": "Southern Europe & Mediterranean",
+          "role": "scene",
+          "communityRank": 3,
+          "communityLabel": "Strong",
+          "schools": [
+            "Sapori e Saperi"
+          ],
+          "masters": [
+            "Aldo Brianti",
+            "Luca Brianti",
+            "Maurizio Cavalli",
+            "Aldo Zivieri"
+          ],
+          "badges": [
+            "scene",
+            "school",
+            "master"
+          ],
+          "why": "Parma and Bologna, where five days run from Nero di Parma pigs to culatello and prosciutto with the Brianti and Cavalli families, then half a pig and mortadella in a butcher's lab.",
+          "bestSeason": "Once a year (2027: 13-17 Mar)",
+          "level": "Intermediate -> Professional",
+          "id": "butchery-and-charcuterie--parma-and-bologna",
+          "schoolsInfo": [
+            {
+              "name": "Sapori e Saperi",
+              "url": "https://www.sapori-e-saperi.com/advanced-salumi-course-bologna-parma.html",
+              "course": "Advanced Salumi Course Bologna-Parma",
+              "blurb": "A professional development course designed and led by Erica Jarman: a day on the Brianti family's organic farm, from Nero di Parma pigs to prosciutto, culatello and salami with norcino Aldo Brianti and his son Luca; classic prosciutto di Parma with Maurizio Cavalli; and in the lab at Macelleria Zivieri half a pig is broken down to the Modena cut and you watch every phase of mortadella di Bologna and salame rosa, with Aldo Zivieri's staff answering questions. For butchers, chefs and keen amateurs who have the equipment for mortadella. Taught in English, seven people at most. Accommodation, local transport, breakfasts, five lunches and four dinners are included.",
+              "confidence": "high",
+              "verify": [
+                "March 13–17",
+                "Course taught in English",
+                "Break down half pig"
+              ],
+              "facts": {
+                "where": "Parma and Bologna countryside",
+                "length": "5 days, 4 nights",
+                "format": "Sessions with norcini on the farm, at the prosciutto maker and in the butcher's lab",
+                "language": "English",
+                "class": "7 at most",
+                "price": "€2,100",
+                "priceNote": "with 4 nights, local transport and most meals; 2027: 13 to 17 March",
+                "from": [
+                  "https://www.sapori-e-saperi.com/advanced-salumi-course-bologna-parma.html"
+                ],
+                "read": "2026-11-27"
+              },
+              "teachers": {
+                "groups": [
+                  [
+                    "Norcini and producers",
+                    [
+                      "Aldo Brianti",
+                      "Luca Brianti",
+                      "Maurizio Cavalli",
+                      "Aldo Zivieri"
+                    ]
+                  ],
+                  [
+                    "Designed and led by",
+                    [
+                      "Erica Jarman"
+                    ]
+                  ]
+                ],
+                "from": "https://www.sapori-e-saperi.com/advanced-salumi-course-bologna-parma.html",
+                "read": "2026-11-27"
+              }
+            }
+          ],
+          "tripTier": 2,
+          "tripType": "Deep-dive",
+          "tripLength": "five days",
+          "englishTaught": true,
+          "englishBasis": "The course page says: Course taught in English."
+        },
+        {
+          "place": "Paris",
+          "country": "France",
+          "region": "Western Europe",
+          "role": "scene",
+          "communityRank": 3,
+          "communityLabel": "Strong",
+          "schools": [
+            "ENSMV, École Nationale Supérieure des Métiers de la Viande"
+          ],
+          "masters": [
+            "Jean-Michel Bannwart"
+          ],
+          "badges": [
+            "scene",
+            "school",
+            "master"
+          ],
+          "why": "Paris, where the national school of the meat trades gives two days on pâté en croûte with Jean-Michel Bannwart, Meilleur Ouvrier de France charcutier.",
+          "bestSeason": "Once a year (2027: 22-23 Mar)",
+          "level": "Intermediate -> Professional",
+          "id": "butchery-and-charcuterie--paris",
+          "schoolsInfo": [
+            {
+              "name": "ENSMV, École Nationale Supérieure des Métiers de la Viande",
+              "url": "https://ensmv.com/formations/se-differencier-par-ses-creations-originales-de-produits-en-croute/",
+              "course": "Se différencier par ses créations originales de produits en croûte (pâté en croûte)",
+              "blurb": "Two days at the national school of the meat trades in Paris with Jean-Michel Bannwart, Meilleur Ouvrier de France charcutier: choosing the raw materials, making the pastry, fillings and finishing elements, then assembling, baking and finishing pâtés en croûte and tourtes. Participants make the recipes themselves on the school's technical floor, with individual guidance from the trainer. For butchery, charcuterie and catering professionals, with no prerequisite. The page is in French and names no other language.",
+              "confidence": "high",
+              "verify": [
+                "22 et mardi 23 mars 2027",
+                "BANNWART",
+                "plateau technique"
+              ],
+              "facts": {
+                "where": "Boulevard Soult, Paris 12e",
+                "length": "2 days, Monday and Tuesday",
+                "format": "Participants make the recipes on the technical floor",
+                "price": "€840 excl. VAT",
+                "priceNote": "22 and 23 March 2027; pre-registration online",
+                "from": [
+                  "https://ensmv.com/formations/se-differencier-par-ses-creations-originales-de-produits-en-croute/"
+                ],
+                "read": "2026-11-27"
+              },
+              "teachers": {
+                "groups": [
+                  [
+                    "Trainer",
+                    [
+                      "Jean-Michel Bannwart"
+                    ]
+                  ]
+                ],
+                "from": "https://ensmv.com/formations/se-differencier-par-ses-creations-originales-de-produits-en-croute/",
+                "read": "2026-11-27"
+              }
+            }
+          ],
+          "tripTier": 2,
+          "tripType": "Taster",
+          "tripLength": "two days",
           "englishTaught": null
         }
       ]
