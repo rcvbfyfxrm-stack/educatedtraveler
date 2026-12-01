@@ -469,6 +469,8 @@ select.fin option{background:var(--surface)}
 .laterbox .lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:13px;filter:blur(7px) saturate(.6);opacity:.5;pointer-events:none;user-select:none;max-height:520px;overflow:hidden}
 .laterask{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 18px;background:radial-gradient(closest-side,rgba(255,255,255,.82),rgba(255,255,255,.35))}
 .laterask p{max-width:46ch;color:var(--type);font-size:15px;line-height:1.6;margin:0 0 18px}
+.kshelf{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(19px,2.2vw,23px);margin:38px 2px 14px;padding-top:18px;border-top:1px solid var(--line)}
+.kshelf:first-of-type{margin-top:6px}
 .gridwrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:13px}
 .empty{padding:60px 10px;text-align:center;color:var(--muted)}.empty .btn-ghost{margin-top:16px}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}.reveal.in{opacity:1;transform:none}
@@ -1434,7 +1436,19 @@ function renderRails(){
     // rail that hides most of it behind an arrow would be hiding the whole Atlas.
     var fm=WORLDS[FOCUS],fl=craftsInOrder(FOCUS);
     h='<div class="rhead"><div class="count">'+esc(fm.label)+' — skills you can go and learn</div><div class="sortby">'+orderLine(countShots(fl,shotFirst),countWanted(fl,function(o){return o.d.discipline;}),"open the filter to narrow it")+'</div></div>';
-    h+='<div class="gridwrap">'+fl.map(function(o){return catCard(o,fm.color);}).join("")+'</div>';
+    // Shelved by kind (Arnaud, 30 Nov 2026: "organise culinary skills on the atlas by
+    // category"). The shelves and their order come from the data (culinaryGroups);
+    // inside a shelf the order is the one above. A card the data left unshelved
+    // still shows, in a last grid, rather than vanishing.
+    var shelves={},sOrder=[];
+    fl.forEach(function(o){var g=o.d.group||"",n=(o.d.groupN>=0)?o.d.groupN:999;
+      if(!shelves[g]){shelves[g]={n:n,name:g,list:[]};sOrder.push(g);}shelves[g].list.push(o);});
+    sOrder.sort(function(a,b){return shelves[a].n-shelves[b].n;});
+    if(sOrder.length>1||sOrder[0]){
+      sOrder.forEach(function(g){var sh=shelves[g];
+        h+=(sh.name?'<h3 class="kshelf serif">'+esc(sh.name)+'</h3>':'')
+          +'<div class="gridwrap">'+sh.list.map(function(o){return catCard(o,fm.color);}).join("")+'</div>';});
+    } else h+='<div class="gridwrap">'+fl.map(function(o){return catCard(o,fm.color);}).join("")+'</div>';
     var lat=[];LATER.forEach(function(w){craftsInOrder(w).slice(0,4).forEach(function(o){lat.push(catCard(o,WORLDS[w].color));});});
     h+=laterBand(lat,"The other crafts — "+LATER.map(function(w){return WORLDS[w].label;}).join(", ")+".");
     var nC=A.filter(function(d){return !d.open&&!isLater(worldOf(d));}).length;

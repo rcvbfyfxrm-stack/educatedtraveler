@@ -187,6 +187,35 @@ if CRAFT_FAMILIES and set(CRAFT_META) - _named:
                      + ", ".join(sorted(set(CRAFT_META) - _named)))
 
 
+# ---------- the kitchen, sorted into groups (Arnaud, 30 Nov 2026) ----------
+# "find a way to organise culinary skills on the atlas by category". The browse page
+# shows one world, the kitchen, and 37 cards in one grid read as a pile. So the
+# culinary crafts are shelved under a few headings a cook would use: a region of the
+# world, or a kind of work (technique, pastry, the land, the glass). CURATED, in
+# data/atlas-extra-sheets.json -> culinaryGroups, for the reason craftFamilies is:
+# a heading a machine picked reads as a machine talking. This is NOT craftFamilies:
+# families are a craft page's neighbours and may overlap; a group is where a card
+# sits on the browse page, so every culinary craft sits in exactly ONE of them, and
+# the build stops if one is missing or doubled rather than letting a card vanish.
+CULINARY_GROUPS = MANIFEST.get("culinaryGroups", [])
+GROUP_OF = {}
+for _gi, _g in enumerate(CULINARY_GROUPS):
+    for _c in _g["crafts"]:
+        if _c in GROUP_OF:
+            raise SystemExit(f"build-atlas-pages: {_c} sits in two culinaryGroups "
+                             f"({GROUP_OF[_c][1]!r} and {_g['name']!r}) — one card, one shelf.")
+        GROUP_OF[_c] = (_gi, _g["name"])
+if CULINARY_GROUPS:
+    _cul = {_d["id"] for _d in DISC if _d.get("category") == "culinary"}
+    if set(GROUP_OF) - _cul:
+        raise SystemExit("build-atlas-pages: culinaryGroups names crafts that are not culinary "
+                         "crafts on the Atlas: " + ", ".join(sorted(set(GROUP_OF) - _cul)))
+    if _cul - set(GROUP_OF):
+        raise SystemExit("build-atlas-pages: these culinary crafts are in no culinaryGroups "
+                         "shelf, so the browse page would have nowhere to put them — add them "
+                         "in data/atlas-extra-sheets.json:\n  " + ", ".join(sorted(_cul - set(GROUP_OF))))
+
+
 # ---------- the immersive line on a place card ----------
 # "Learn to work a one-way glass hide, where the technique was invented." — the line
 # that makes a card worth reading rather than scanning (Arnaud, 2026-08-26: "things
@@ -4057,6 +4086,8 @@ def index_card(d):
             "place": best.get("place", ""), "country": best.get("country", ""),
             "rank": best.get("communityRank", 0), "rankLabel": best.get("communityLabel", ""),
             "nDest": len(d["destinations"]), "open": 1 if is_open(d["id"]) else 0}
+    if d["id"] in GROUP_OF:                 # the browse page's shelf, culinary only
+        card["groupN"], card["group"] = GROUP_OF[d["id"]]
 
     # Places. An OPEN craft ships every place with everything its card shows — the
     # same page already publishes all of it. A craft nobody has asked for ships ONE

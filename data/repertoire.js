@@ -19543,11 +19543,14 @@ window.ET_ATLAS = {
           "communityRank": 5,
           "communityLabel": "Legendary",
           "schools": [
-            "Le Cordon Bleu Dusit Culinary School"
+            "Le Cordon Bleu Dusit Culinary School",
+            "Bangkok Thai Cooking Academy"
           ],
           "masters": [
             "Wilairat Kornnoppaklao",
-            "Atikhun Tanstrakool"
+            "Atikhun Tanstrakool",
+            "Chayanat (Nat) Boonmeerod",
+            "Laoongdao (Dao) Chanawong Estrada"
           ],
           "badges": [
             "source",
@@ -19592,6 +19595,50 @@ window.ET_ATLAS = {
                 ],
                 "from": "https://www.cordonbleu.edu/thailand/professional-thai-cuisine/en",
                 "read": "2026-11-24"
+              }
+            },
+            {
+              "name": "Bangkok Thai Cooking Academy",
+              "url": "https://bangkokthaicookingacademy.com/chef-courses/",
+              "course": "Professional Thai Cooking Course, 1 to 6 weeks; or Private Chef Training, one-to-one",
+              "blurb": "Bangkok Thai Cooking Academy, on Sukhumvit 75/1 near BTS On Nut, teaches Thai cooking to cooks and chefs by the week: 25 to 30 dishes a week, Monday to Friday from 9 am until the day's dishes are done. The chef instructor demonstrates each dish, every student then cooks it, and a dish that is not right in flavour, aroma or presentation is made again. Weeks are taken one at a time and in any order, up to six. The school also runs one-to-one private chef training, seven dishes a day, for as many weeks as you book. Its Culinary Director and Head Chef Instructor is Chayanat (Nat) Boonmeerod, trained in the Mandarin Oriental's one-year Traditional Thai Cuisine apprenticeship; Laoongdao (Dao) Chanawong Estrada teaches most of the private classes. The pages do not say who leads a given group week, or how large the groups are. Taught in English.",
+              "confidence": "high",
+              "verify": [
+                "Learn 1-6 weeks of professional authentic Thai cooking",
+                "dish is prepared again if it does not meet the instructor",
+                "One or all 6 weeks can be taken in any order"
+              ],
+              "facts": {
+                "where": "Sukhumvit 75/1, near BTS On Nut",
+                "length": "1 to 6 weeks, 40 hours a week",
+                "format": "Demonstration, then every student cooks; a dish that is not right is made again",
+                "language": "English",
+                "credential": "The school's own diploma, by number of weeks",
+                "price": "25,000 THB",
+                "priceNote": "one week; six weeks 100,000 THB; one-to-one 60,000 THB a week",
+                "from": [
+                  "https://bangkokthaicookingacademy.com/chef-courses/",
+                  "https://bangkokthaicookingacademy.com/private-chef-training/"
+                ],
+                "read": "2026-11-30"
+              },
+              "teachers": {
+                "groups": [
+                  [
+                    "Culinary Director and Head Chef Instructor",
+                    [
+                      "Chayanat (Nat) Boonmeerod"
+                    ]
+                  ],
+                  [
+                    "Teaches most of the private classes",
+                    [
+                      "Laoongdao (Dao) Chanawong Estrada"
+                    ]
+                  ]
+                ],
+                "from": "https://bangkokthaicookingacademy.com/our-chefs/",
+                "read": "2026-11-30"
               }
             }
           ],
@@ -25092,10 +25139,8 @@ window.ET_ATLAS = {
           "communityRank": 5,
           "communityLabel": "Legendary",
           "schools": [
-            "Vy's Market Restaurant & Cooking School (Ms Vy / Taste Vietnam)",
-            "Red Bridge Cooking School",
-            "Green Bamboo Cooking School",
-            "Morning Glory Cooking School"
+            "Ms Vy's Cooking School (Taste Vietnam, Vy's Market Restaurant)",
+            "Red Bridge Cooking School"
           ],
           "masters": [
             "Trinh Diem Vy (Ms Vy, Taste Vietnam)"
@@ -25113,18 +25158,15 @@ window.ET_ATLAS = {
           "id": "vietnamese-cuisine--hoi-an",
           "schoolsInfo": [
             {
-              "name": "Vy's Market Restaurant & Cooking School (Taste Vietnam)",
-              "url": "https://tastevietnam.asia/vietnamese-cooking-classes-hoi-an",
-              "course": "Advanced Masterclass",
-              "blurb": "A hands-on masterclass pitched at keen home cooks and professional chefs with solid knife skills, running roughly 08:30–13:30.",
-              "confidence": "medium"
-            },
-            {
-              "name": "Vy's Market Restaurant & Cooking School (Ms Vy / Taste Vietnam)",
-              "url": "https://tastevietnam.asia/vietnamese-cooking-classes-hoi-an",
-              "course": "Advanced Masterclass",
-              "blurb": "Ms Vy's market-style restaurant and cooking school on An Hoi Islet runs Vietnamese cooking classes across four skill levels, topping out with the Advanced Masterclass in which small groups prepare a four-course traditional family-style lunch from scratch.",
-              "confidence": "high"
+              "name": "Ms Vy's Cooking School (Taste Vietnam, Vy's Market Restaurant)",
+              "url": "https://beta.tastevietnam.asia/cooking-school",
+              "course": "Advanced Masterclass; The Chef's Table, At Home with Ms Vy; Gourmet Class with Ms Lulu",
+              "blurb": "One cooking school behind Ms Vy's Hoi An restaurants, run from Vy's Market Restaurant. The day classes start at 8.30 am with a walk to the Central Food Market, then cooking; the Advanced Masterclass is the most in-depth. The Gourmet Class is taught by Ms Lulu. At The Chef's Table, a four-hour evening at Ms Vy's home, guests cook at their own stations following Ms Vy as she prepares a Hoi An meal. Every format is a day or less; the page publishes no prices.",
+              "confidence": "high",
+              "verify": [
+                "Gourmet Class with Ms Lulu",
+                "following Ms Vy as she prepares a typical Hoi An meal"
+              ]
             },
             {
               "name": "Red Bridge Cooking School",
@@ -25132,27 +25174,13 @@ window.ET_ATLAS = {
               "course": "Deluxe Tour",
               "blurb": "A riverside Vietnamese cooking school reached by boat on the Thu Bon River, whose Deluxe Tour pairs a village market visit and organic herb-garden walk with a three-hour hands-on class capped at eight participants.",
               "confidence": "high"
-            },
-            {
-              "name": "Green Bamboo Cooking School",
-              "url": "https://greenbamboo-hoian.com/",
-              "course": "Full-Day Cooking Class",
-              "blurb": "A small home-run Vietnamese cooking school led by chef Van near Cua Dai Beach, offering a full-day class with market visit and transfers where each guest of a 2-12 person group picks their own dish from an extensive menu.",
-              "confidence": "high"
-            },
-            {
-              "name": "Morning Glory Cooking School",
-              "url": "https://tastevietnam.asia/vietnamese-cooking-classes-hoi-an",
-              "course": "Advanced Masterclass",
-              "blurb": "Ms Vy's Hoi An cooking school, run from the dedicated training facility at Vy's Market Restaurant, offers Vietnamese classes at several levels, the most in-depth being the Advanced Masterclass for keen cooks preparing a four-course family-style lunch from raw ingredients.",
-              "confidence": "high"
             }
           ],
           "tripTier": 1,
           "tripType": "Taster",
           "tripLength": "a weekend",
           "englishTaught": true,
-          "englishBasis": "Taste Vietnam / Vy's Market classes run for international visitors with English-speaking guide and English demonstrations"
+          "englishBasis": "Ms Vy's classes are run for international visitors, with an English-speaking guide on the market walk."
         },
         {
           "place": "Ho Chi Minh City (Saigon)",
@@ -25162,50 +25190,31 @@ window.ET_ATLAS = {
           "communityRank": 4,
           "communityLabel": "Thriving",
           "schools": [
-            "GRAIN Cooking Studio (Luke Nguyen)",
-            "Saigon Cooking Class by Hoa Tuc",
-            "Vietnam Cookery Center"
+            "Saigon Cooking Class by Hoa Tuc"
           ],
-          "masters": [
-            "Luke Nguyen (GRAIN)"
-          ],
+          "masters": [],
           "badges": [
             "scene",
-            "master",
             "school"
           ],
-          "why": "The southern food capital pairs market tours with celebrity-chef studios, teaching the sweeter, herb-piled southern style and the city's street-food canon.",
+          "why": "The southern food capital, where a class starts with a market tour and teaches the sweeter, herb-piled southern style.",
           "bestSeason": "Dec-Apr",
           "level": "Beginner -> Intermediate",
           "id": "vietnamese-cuisine--ho-chi-minh-city-saigon",
           "schoolsInfo": [
-            {
-              "name": "GRAIN Cooking Studio (Luke Nguyen)",
-              "url": "http://www.grainsaigon.com/",
-              "course": "GRAIN Vietnamese cooking class (approx. 3 hours)",
-              "blurb": "Founded by Vietnamese-Australian chef Luke Nguyen in District 1, GRAIN Cooking Studio runs roughly three-hour Vietnamese cooking classes in which students gather ingredients market-style and prepare three dishes, with chef-led sessions available on request.",
-              "confidence": "high"
-            },
             {
               "name": "Saigon Cooking Class by Hoa Tuc",
               "url": "https://saigoncookingclass.com/",
               "course": "Market Tour & Cooking Class",
               "blurb": "Running since 2009 in partnership with the Hoa Tuc restaurant, Saigon Cooking Class offers a half-day market tour of Ben Thanh followed by a hands-on class preparing a three-course Vietnamese meal with take-home recipes.",
               "confidence": "high"
-            },
-            {
-              "name": "Vietnam Cookery Center",
-              "url": "https://www.vietnamcookery.com/",
-              "course": "Half-day Vietnamese cooking class with market visit",
-              "blurb": "Established in 1999 as Ho Chi Minh City's first cooking school, the Vietnam Cookery Center runs half-day classes (max 12 students) with a Ben Thanh Market visit and three Vietnamese dishes, plus extended courses for professional chefs and residents.",
-              "confidence": "medium"
             }
           ],
           "tripTier": 1,
           "tripType": "Taster",
           "tripLength": "a weekend",
           "englishTaught": true,
-          "englishBasis": "Saigon Cooking Class (Hoa Tuc) chefs 'speak perfect English'; GRAIN by Luke Nguyen runs English classes for international guests"
+          "englishBasis": "Saigon Cooking Class (Hoa Tuc) chefs 'speak perfect English'."
         },
         {
           "place": "Hanoi",
@@ -33503,6 +33512,207 @@ window.ET_ATLAS = {
           "englishTaught": null
         }
       ]
+    },
+    {
+      "discipline": "Spanish Cuisine: Tapas & Rice",
+      "category": "culinary",
+      "certBody": "No formal body. Each school prints its own certificate; nobody certifies Spanish home and tavern cooking as a trade.",
+      "goldCredential": "None. The most any course here gives is Hofmann's own diploma for a month.",
+      "blurb": "Traditional Spanish cooking — tapas, paella and the Valencian rices, Catalan and Andalusian home cooking — taught in a village kitchen in Andalusia, a professional school in Barcelona and rice workshops in Valencia.",
+      "destinations": [
+        {
+          "place": "Vejer de la Frontera",
+          "country": "Spain",
+          "region": "Mediterranean",
+          "role": "source",
+          "communityRank": 2,
+          "communityLabel": "Growing",
+          "schools": [
+            "Annie B's Spanish Kitchen"
+          ],
+          "masters": [
+            "Annie B",
+            "Pepi"
+          ],
+          "badges": [
+            "school",
+            "master"
+          ],
+          "why": "Four nights in Annie B's kitchen at Casa Alegre: three daytime cooking classes of Spanish staples and a Moorish-influenced day, the Barbate fish market, and an evening paella led by her cook Pepi, with tapas bars and sherry around it.",
+          "bestSeason": "Mar, May-Jun",
+          "level": "Beginner",
+          "id": "spanish-cuisine-tapas-and-rice--vejer-de-la-frontera",
+          "schoolsInfo": [
+            {
+              "name": "Annie B's Spanish Kitchen",
+              "url": "https://anniebspain.com/courses/spanish-cooking/",
+              "course": "Spanish Culinary Classics, 4 nights (18-22 March or 26-30 May 2027); or 7 nights (18-25 March or 26 May-2 June 2027)",
+              "blurb": "Annie B is a Scot who left banking and catering in London for Vejer, and has run cooking courses and food holidays here for over 15 years. The 4-night course is held in her kitchen at Casa Alegre: a tapas evening in the village, then three daytime cooking classes with lunch. One is a Spanish day (prawns in garlic, tortilla, melon gazpacho, orange and almond cakes, chorizo and stews of fish and vegetables), one a Flavours of Morocco day, and one evening is a kitchen paella led by Pepi, whom the page calls her No. 1 cook, after the morning at the Barbate fish market. Sherry is taught throughout. The class is at most 8. The 7-night version adds a gourmet day in Cádiz, a day in the Sherry Triangle and a free day, but the cooking is the same three classes and a paella evening. It is a culinary holiday as much as a course, and the page does not state the teaching language; everything on it is in English. Annie B is not from Andalusia; Pepi's role is the paella evening.",
+              "confidence": "medium",
+              "verify": [
+                "Dates: 2027 MARCH 18 - 22 MAY 26 - 30",
+                "There will be a maximum of 8 people in any class",
+                "3 daytime cooking classes"
+              ],
+              "facts": {
+                "where": "Casa Alegre, Vejer de la Frontera",
+                "length": "4 nights, 3 cooking classes",
+                "format": "Small-group course with hotel nights, a paella evening, market visit and sherry",
+                "class": "8 at most",
+                "price": "€2,250",
+                "priceNote": "sharing, hotel B&B included; single €2,450; 7 nights €3,375 sharing, €3,750 single",
+                "from": [
+                  "https://anniebspain.com/courses/spanish-cooking/",
+                  "https://anniebspain.com/courses/7-day-spanish-cooking-class/"
+                ],
+                "read": "2026-11-30"
+              },
+              "teachers": {
+                "groups": [
+                  [
+                    "Runs the course in her kitchen",
+                    [
+                      "Annie B"
+                    ]
+                  ],
+                  [
+                    "Leads the paella evening",
+                    [
+                      "Pepi"
+                    ]
+                  ]
+                ],
+                "from": "https://anniebspain.com/courses/spanish-cooking/",
+                "read": "2026-11-30"
+              }
+            }
+          ],
+          "tripTier": 2,
+          "tripType": "Immersion",
+          "tripLength": "four or seven nights",
+          "englishTaught": null,
+          "englishBasis": "The course page is written in English for English-speaking guests, but it does not state the teaching language."
+        },
+        {
+          "place": "Barcelona",
+          "country": "Spain",
+          "region": "Mediterranean",
+          "role": "source",
+          "communityRank": 3,
+          "communityLabel": "Strong",
+          "schools": [
+            "Escuela Hofmann"
+          ],
+          "masters": [],
+          "badges": [
+            "school"
+          ],
+          "why": "A month of professional cooking in English in Hofmann's kitchens, one week of which is Spain's traditional and regional cooking: rice dishes, stews, dark stocks, sofritos and Catalan recipes.",
+          "bestSeason": "Jun-Jul",
+          "level": "Beginner -> Professional",
+          "id": "spanish-cuisine-tapas-and-rice--barcelona",
+          "schoolsInfo": [
+            {
+              "name": "Escuela Hofmann",
+              "url": "https://www.hofmann-bcn.com/cursos-de-profesionalizacion/professional-culinary-summer-intensive-course/",
+              "course": "Professional Culinary Summer Intensive Course, 1 month (100 hours), starting 28 June 2027",
+              "blurb": "Escuela Hofmann, on Carrer de l'Argenteria in the old town, runs a one-month professional course in English: Monday to Friday, 15:30 to 20:30, 100 hours, in its professional kitchens, with an outing each week to a market, producer or restaurant. Only one week of the four is this craft: week three, Traditional and Regional Cuisine, covers rice dishes, stews, dark stocks and sofritos and the reinterpretation of Catalan recipes. The other weeks are professional fundamentals, product handling and contemporary technique. It ends with the school's own diploma. Admission is by application, an information session and a profile review, then the enrolment fee. The page names no teacher, and the school may move or cancel the start if too few enrol.",
+              "confidence": "medium",
+              "verify": [
+                "Start: 28 June 2027",
+                "Duration: 1 month | 100 hours",
+                "Language: English"
+              ],
+              "facts": {
+                "where": "Carrer de l'Argenteria 74-78, Barcelona",
+                "length": "1 month, 100 hours",
+                "format": "In person, Monday to Friday 15:30-20:30, hands-on, one outing a week",
+                "language": "English",
+                "credential": "Hofmann Diploma - Culinary Specialization",
+                "price": "€5,500",
+                "priceNote": "€550 enrolment fee included; uniform and recipes included; week 3 is Spanish cooking",
+                "from": [
+                  "https://www.hofmann-bcn.com/cursos-de-profesionalizacion/professional-culinary-summer-intensive-course/",
+                  "https://www.hofmann-bcn.com/cursos-de-professionalitzacio/professional-culinary-summer-intensive-course/pla-d-estudis/"
+                ],
+                "read": "2026-11-30"
+              }
+            }
+          ],
+          "tripTier": 3,
+          "tripType": "Immersion",
+          "tripLength": "one month",
+          "englishTaught": true,
+          "englishBasis": "Hofmann's own course page: 'Language: English'."
+        },
+        {
+          "place": "Valencia",
+          "country": "Spain",
+          "region": "Mediterranean",
+          "role": "source",
+          "communityRank": 4,
+          "communityLabel": "Thriving",
+          "schools": [
+            "Valencia Club Cocina, at El Casal de La Fallera"
+          ],
+          "masters": [],
+          "badges": [
+            "school"
+          ],
+          "why": "Three-hour rice mornings at El Casal de La Fallera: the old-school one teaches arroz a banda, arròs amb fessol i naps and arròs d'espinacs i aladrocs, with other mornings on further rices.",
+          "bestSeason": "Year-round",
+          "level": "Beginner -> Intermediate",
+          "id": "spanish-cuisine-tapas-and-rice--valencia",
+          "schoolsInfo": [
+            {
+              "name": "Valencia Club Cocina, at El Casal de La Fallera",
+              "url": "https://www.valenciaclubcocina.com/cursos-de-cocina/arroces-vieja-escuela/",
+              "course": "Arroces Vieja Escuela, one 3-hour morning (27 December 2026, 22 January 2027); four other rice workshops",
+              "blurb": "Valencia Club Cocina is a local cooking school; its rice workshops are held at El Casal de La Fallera on Calle Cirilo Amorós. Arroces Vieja Escuela is a hands-on morning, 10:00 to 13:00, on three traditional Valencian rices: arroz a banda, arròs amb fessol i naps and arròs d'espinacs i aladrocs, with cooking times, the proportion of stock and the grain. The same room runs Arroces Top, Arroces Trendy, Arroces Remix and a mushroom rice morning at €69 each, so a week in the city could hold several. Each is one three-hour session, which is thin: no multi-day rice course in this city read clean today. The pages are in Spanish and name no teacher, only 'los maestros arroceros' of the school.",
+              "confidence": "medium",
+              "verify": [
+                "Arròs amb fessol i naps",
+                "Los maestros arroceros de Valencia Club Cocina",
+                "Domingo 27 de diciembre"
+              ],
+              "facts": {
+                "where": "Calle Cirilo Amorós 12, Valencia",
+                "length": "3 hours, one session",
+                "format": "In person, hands-on morning workshop, 10:00-13:00",
+                "price": "€69",
+                "priceNote": "a person, a session; four other rice mornings at the same price",
+                "from": [
+                  "https://www.valenciaclubcocina.com/cursos-de-cocina/arroces-vieja-escuela/",
+                  "https://www.valenciaclubcocina.com/casal-la-fallera/"
+                ],
+                "read": "2026-11-30"
+              }
+            }
+          ],
+          "tripTier": 1,
+          "tripType": "Taster",
+          "tripLength": "one morning",
+          "englishTaught": null,
+          "englishBasis": "The workshop pages are in Spanish and do not state the teaching language."
+        }
+      ],
+      "id": "spanish-cuisine-tapas-and-rice",
+      "certShort": "No formal body",
+      "featured": {
+        "id": "spanish-cuisine-tapas-and-rice--vejer-de-la-frontera",
+        "place": "Vejer de la Frontera",
+        "country": "Spain",
+        "school": "Annie B's Spanish Kitchen",
+        "url": "https://anniebspain.com/courses/spanish-cooking/",
+        "course": "Spanish Culinary Classics, 4 nights",
+        "description": "Four nights in Annie B's kitchen at Casa Alegre: three daytime cooking classes of Spanish staples and a Moorish-influenced day, the Barbate fish market, and an evening paella led by her cook Pepi. At most 8 in a class.",
+        "duration": "4 nights",
+        "format": "Small-group course with hotel nights, at most 8",
+        "certification": "None",
+        "fitsBecause": "The one course on this craft where the cooks who teach are named, the group is small, and the 2027 dates are published.",
+        "priceNote": "€2,250 a person sharing; single €2,450",
+        "confidence": "medium"
+      }
     }
   ],
   "enrichedAt": "2026-06-11",

@@ -76,6 +76,9 @@
       // used to derive it from `cat` alone and painted that one craft teal in the band
       // and terracotta in the grid — the same card, two colours, on one page.
       world: c.world || "",
+      // The kitchen's shelf on the browse page (culinaryGroups in the data) and its
+      // order. Carried, never guessed: a card with no group falls into one grid.
+      group: c.group || "", groupN: (typeof c.groupN === "number") ? c.groupN : -1,
       // A licensed picture OF THE CRAFT, for a craft no school has photographed. It
       // was taken at ONE destination, `illusAt`, and like `shot` above it may only
       // appear while the card stands there — the template checks the id. The build
