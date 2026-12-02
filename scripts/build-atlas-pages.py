@@ -1168,6 +1168,59 @@ def reviewed_block(page_id, section=True):
     return f'<section><div class="wrap">{card}</div></section>' if section else card
 
 
+# ── what someone who knows the craft told us (Arnaud, 2 Dec 2026) ─────────
+# data/atlas-extra-sheets.json -> expertWords, keyed by craft id. The words are
+# theirs, copied from the reply; the question is ours, as it was sent. Nothing is
+# paraphrased here, so the block prints no sentence of its own about the craft.
+EXPERT_WORDS = MANIFEST.get("expertWords") or {}
+_NUMW = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five"}
+
+
+def expert_words_block(craft_id):
+    people = EXPERT_WORDS.get(craft_id) or []
+    out = ""
+    for p in people:
+        for k in ("name", "role", "from", "on", "said"):
+            if not p.get(k):
+                raise SystemExit(f"build-atlas-pages: expertWords[{craft_id!r}] {p.get('name')!r} "
+                                 f"has no {k}. A quote carries who said it, what they are, the "
+                                 "page that says so, the day, and the words.")
+        for s in p["said"]:
+            if not (s.get("asked") or "").strip() or not (s.get("text") or "").strip():
+                raise SystemExit(f"build-atlas-pages: expertWords[{craft_id!r}] {p['name']!r}: "
+                                 "every answer needs the question it answers and the words.")
+        try:
+            _d = _dt.date.fromisoformat(p["on"])
+        except ValueError:
+            raise SystemExit(f"build-atlas-pages: expertWords[{craft_id!r}] {p['name']!r}: "
+                             f"'on' must be YYYY-MM-DD, got {p['on']!r}.")
+        day = f"{_d.day} {_d.strftime('%B')} {_d.year}"
+        qa = "".join(
+            f'<p class="meta" style="margin-top:18px">We asked: {e(s["asked"])}</p>'
+            f'<blockquote style="margin:6px 0 0;padding:2px 0 2px 16px;border-left:2px solid var(--sea);'
+            f'font-size:16.5px;line-height:1.6;max-width:62ch">“{e(s["text"])}”</blockquote>'
+            for s in p["said"])
+        n = len(p["said"])
+        # "Two answers" alone would read as everything they said (keel, 2 Dec 2026):
+        # 'answered' is how many questions they answered, and the line says so.
+        tot = int(p.get("answered") or n)
+        if tot < n:
+            raise SystemExit(f"build-atlas-pages: expertWords[{craft_id!r}] {p['name']!r}: "
+                             f"answered={tot} but {n} answers are quoted.")
+        many = (f'{_NUMW.get(n, str(n))} of the {_NUMW.get(tot, str(tot)).lower()} answers'
+                if tot > n else (f'{_NUMW.get(n, str(n))} answers' if n > 1 else "The answer"))
+        who = (f'<a class="school-url" rel="nofollow noopener" target="_blank" '
+               f'href="{e(p["from"])}">{e(p["name"])} ↗</a>')
+        out += ('<div class="card" style="border-left:3px solid var(--sea)">'
+                '<div class="mono">Asked about this craft</div>'
+                f'<h2 style="margin:6px 0 2px">{e(p["name"])}</h2>'
+                f'<p class="meta">{e(p["role"])}</p>{qa}'
+                f'<p class="meta" style="margin-top:18px">{who} &middot; in a reply to our '
+                f'questions, {day}. {many}, word for word. It does not move any place on '
+                'this map.</p></div>')
+    return f'<section><div class="wrap">{out}</div></section>' if out else ""
+
+
 def learn_line(x):
     """The immersive line, under the place name. Absent until somebody writes it."""
     line = (LEARN_LINES.get(x["id"]) or "").strip()
@@ -4018,7 +4071,7 @@ for d in DISC:
 <p class="lead">{e(d['blurb'])}</p>
 <div class="hero-acts">{_about_link}{interest_link(d)}</div>{_about_panel}
 </div></header>
-<section id="other-places"><div class="wrap">{places_rail(d, cards, len(_dests))}{compare_fold(d)}{disclosure_block(d, section=False)}{intent_form(source=f'atlas:{d["id"]}', discipline=d["id"], label=d["discipline"])}</div></section>{also_here_block(d)}{reviewed_block(d["id"])}{sweep_block(d)}{in_depth_page_door(d)}{overall_on_page(d)}
+<section id="other-places"><div class="wrap">{places_rail(d, cards, len(_dests))}{compare_fold(d)}{disclosure_block(d, section=False)}{intent_form(source=f'atlas:{d["id"]}', discipline=d["id"], label=d["discipline"])}</div></section>{expert_words_block(d["id"])}{also_here_block(d)}{reviewed_block(d["id"])}{sweep_block(d)}{in_depth_page_door(d)}{overall_on_page(d)}
 {related_block(d["id"])}"""
     (OUT / f'{d["id"]}.html').write_text(page(title, desc, path, body,
         breadcrumbs=[("Atlas", "/atlas/"), (d["discipline"], path)]))

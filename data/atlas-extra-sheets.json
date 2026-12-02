@@ -6328,5 +6328,27 @@
         "tea-and-tea-ceremony"
       ]
     }
-  ]
+  ],
+  "_expertWords_comment": "What someone who studies or teaches a craft told us, in their own words, keyed by craft id. Every 'said' is copied verbatim from their reply (list numbering dropped, nothing else touched); 'asked' is our question exactly as it was sent; 'from' is the page that says who they are; 'on' is the day of the reply. A reply goes up only with the person's name and role. It does not move a place on the map. Arnaud, 2 Dec 2026.",
+  "expertWords": {
+    "foraging-and-wild-food": [
+      {
+        "name": "Andrea Pieroni",
+        "role": "Professor of Ethnobiology, University of Gastronomic Sciences, Pollenzo",
+        "from": "https://unisg.it/en/docenti/andrea-pieroni",
+        "on": "2026-12-01",
+        "answered": 3,
+        "said": [
+          {
+            "asked": "Who teaches foraging and wild food well to people who are already professional chefs, and where?",
+            "text": "Who teaches it well: the best teachers are not schools but local gatherers, usually older women and men in rural and mountain villages where wild greens are still part of everyday cooking. A chef learns most by walking with them in spring and then cooking with them."
+          },
+          {
+            "asked": "What part of the craft do even experienced chefs almost never get to see, but should?",
+            "text": "What chefs rarely see: the knowledge around the plant rather than the plant itself – when exactly to pick it, which part to use, how to blanch it or discard the cooking water to remove bitterness or toxicity, and how much to gather without damaging the population. And the domestic dishes: the real wild cuisine is in the home, not in restaurants."
+          }
+        ]
+      }
+    ]
+  }
 }
