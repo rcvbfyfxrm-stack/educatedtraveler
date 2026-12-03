@@ -1,6 +1,6 @@
 # Atlas night check
 
-_2026-12-01 — 581 published claims re-read against the pages they came from, across 55 open crafts._
+_2026-12-03 — 581 published claims re-read against the pages they came from, across 55 open crafts._
 
 This file is written by `scripts/night-check.py`. It is **not a check** in the sense rule 10 means: no name, no visit, no judgement. It is a machine noticing that a page moved. Nothing here has been changed on the site — that is Arnaud's call, every time.
 
@@ -39,41 +39,33 @@ _none._
 
 Timed out, no DNS, or the connection was refused. Nothing came back, so there is nothing here about the school: the runner's own network fails this way, and has. Never escalated, never a reason to take an entry down. Open one in a browser — that is the only thing that settles it.
 
-- sound-healing · Pokhara Yoga School and Retreat Center — 1 night, after 6 counted as failing by the older check — URLError: <urlopen error timed out>
+- sound-healing · Pokhara Yoga School and Retreat Center — 2 nights, after 6 counted as failing by the older check — URLError: <urlopen error timed out>
   - https://www.pokharayogaschoolandretreatcenter.com/
-- mixology-and-bartending · Asociacion de Cantineros de Cuba (Cuban Bartenders Association) / Havana Club Rum Museum (Museo del Ron) — 57 nights — URLError: <urlopen error [Errno 111] Connection refused>
+- mixology-and-bartending · Asociacion de Cantineros de Cuba (Cuban Bartenders Association) / Havana Club Rum Museum (Museo del Ron) — 58 nights — URLError: <urlopen error [Errno 111] Connection refused>
   - https://cantineroscuba.org.cu/
-- mixology-and-bartending · Cocktail-making workshop — 57 nights — URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
+- mixology-and-bartending · Cocktail-making workshop — 58 nights — URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
   - https://www.havanaclubmuseum.com/en/experiences/
-- wildlife-photography · Shared photo hide, per night — 1 night — URLError: <urlopen error timed out>
-  - https://www.wildfinland.org/prices.html
-- wildlife-photography · Full service package, per night — 1 night — URLError: <urlopen error timed out>
-  - https://www.wildfinland.org/prices.html
-- wildlife-photography · Private low-angle hide, per night — 1 night — URLError: <urlopen error timed out>
-  - https://www.wildfinland.org/prices.html
-- wildlife-photography · Wildlife Safaris Finland — 1 night — URLError: <urlopen error timed out>
-  - https://www.wildfinland.org/
-- modern-new-technique-cuisine · As a Creative City of Literature, Melbourne — 3 nights — RemoteDisconnected: Remote end closed connection without response
+- modern-new-technique-cuisine · As a Creative City of Literature, Melbourne — 4 nights — RemoteDisconnected: Remote end closed connection without response
   - https://www.unesco.org/en/creative-cities/melbourne
 
 ## Their certificate does not match — an editorial call, not a death
 
 The server answered; its certificate is issued for another name, so a visitor meets a full-page browser warning before they meet the school. The door is open and the sign on it is broken. Whether an entry can stand behind a wall a reader has to click through is a judgement with a name on it, and it is not this script's.
 
-- **peruvian-cuisine · Le Cordon Bleu Perú** — 6 nights — https://cursoslibrespec.ilcb.edu.pe/diploma-en-gastronomia-peruana/
+- **peruvian-cuisine · Le Cordon Bleu Perú** — 7 nights — https://cursoslibrespec.ilcb.edu.pe/diploma-en-gastronomia-peruana/
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
-- **coffee-and-barista · African Coffee Campus** — 37 nights — https://africancoffeecampus.ambrellaluxurysafaris.com/
+- **coffee-and-barista · African Coffee Campus** — 38 nights — https://africancoffeecampus.ambrellaluxurysafaris.com/
   - URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>
-- **wine-and-sommellerie · the Union des Grands Crus de Bordeaux on its members and En Primeur Week** — 24 nights — https://www.ugcb.net/en
+- **wine-and-sommellerie · the Union des Grands Crus de Bordeaux on its members and En Primeur Week** — 25 nights — https://www.ugcb.net/en
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.ugcb.net'. (_ssl.c:1011)>
-- **perfumery · Musée International de la Parfumerie** — 78 nights — https://www.museesdegrasse.com/mip/presentation
+- **perfumery · Musée International de la Parfumerie** — 79 nights — https://www.museesdegrasse.com/mip/presentation
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
-- **perfumery · Un conservatoire de plantes à parfum** — 78 nights — https://www.museesdegrasse.com/mip/presentation
+- **perfumery · Un conservatoire de plantes à parfum** — 79 nights — https://www.museesdegrasse.com/mip/presentation
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
 
 ## Back to normal
 
-_none._
+- south-indian-cuisine · The Pimenta (Haritha Farms)
 
 ## Unreadable, not gone
 
@@ -103,16 +95,11 @@ These answered with a 401, 403, 429 or 451 — a firewall refusing a script, not
 - jewelry-and-goldsmithing · Introduction to Rhino3D for Goldsmithing (CAD.WE1) — HTTP 403
 - jewelry-and-goldsmithing · Le Arti Orafe Jewellery School (LAO) — HTTP 403
 - jewelry-and-goldsmithing · Alchimia Contemporary Jewellery School — HTTP 403
-- oaxacan-and-mexican-cuisine · El Sabor Zapoteco (Teotitlan del Valle) — HTTP 429
 - wine-and-sommellerie · L'Ecole du Vin de Bordeaux (CIVB) — HTTP 403
 - wine-and-sommellerie · Institute of Masters of Wine — HTTP 403
 - wine-and-sommellerie · UC Davis Department of Viticulture & Enology — HTTP 403
 - mixology-and-bartending · European Bartender School London — HTTP 403
-- wildlife-photography · Paul Goldstein Photo Safaris / Kicheche Camps — HTTP 403
 - wildlife-photography · Falmouth University — HTTP 403
-- levantine-and-middle-eastern-cuisine · Beit Sitti — HTTP 403
-- fish-and-seafood · Artisan Culinary School — HTTP 403
-- surfing · Save The Waves on the Ericeira World Surfing Reserve — HTTP 403
 - chef-at-sea · Dockwalk — yacht crew recruitment agencies in Palma — HTTP 202
 - italian-cuisine-and-pasta · Emilia-Romagna, Piedmont, Lombardy, Veneto, Province of Trento, Tuscany, Marche and Lazio — HTTP 202
 - sake-and-sommellerie-of-sake · Sake brewers use koji mould to help convert the rice starch into sugar — HTTP 403
@@ -128,7 +115,7 @@ Informational, never escalated. A rejected place going offline is usually the re
 
 - coffee-and-barista · Yirgacheffe / Addis Ababa, as a place on this page — HTTP 403
 - coffee-and-barista · Coffee Craft Academy — URLError: <urlopen error [Errno -2] Name or service not known>
-- mixology-and-bartending · Havana, as a place on this page — URLError: <urlopen error [Errno 111] Connection refused>
+- mixology-and-bartending · Havana, as a place on this page — URLError: <urlopen error timed out>
 - mixology-and-bartending · European Bartender School New York — HTTP 403
 - modern-new-technique-cuisine · Espai Sucre — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'espaisucre.com'. (_ssl.c:1011)>
 - modern-new-technique-cuisine · Modernist Cuisine Lab (Nathan Myhrvold) — HTTP 403
@@ -198,4 +185,4 @@ These resolve, and that is all we know: no `verify` strings, so the page could h
 - spearfishing · Kona, Big Island · Top Shot Spearfishing
 - spearfishing · Cabo San Lucas / Sea of Cortez · Spearfishing Baja (Cabo San Lucas)
 
-_311 in total._
+_315 in total._
