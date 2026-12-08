@@ -20690,6 +20690,133 @@ window.ET_ATLAS = {
           "tripLength": "months–years",
           "englishTaught": true,
           "englishBasis": "native-English country"
+        },
+        {
+          "place": "Pommard",
+          "country": "France",
+          "region": "Western Europe",
+          "role": "scene",
+          "communityRank": 4,
+          "communityLabel": "Thriving",
+          "schools": [
+            "École V, Château de Pommard"
+          ],
+          "masters": [],
+          "badges": [
+            "school",
+            "heritage"
+          ],
+          "why": "A WSET school inside a Burgundy château founded in 1726: you taste in its classrooms, beside its own walled vineyard, and sit the exam on the last day.",
+          "bestSeason": "Year-round",
+          "level": "Beginner -> WSET Level 3",
+          "id": "wine-and-sommellerie--pommard",
+          "schoolsInfo": [
+            {
+              "name": "École V, Château de Pommard",
+              "url": "https://chateaudepommard.com/ecole-v/",
+              "photos": {
+                "given": "2026-12-08",
+                "source": "asked",
+                "thumb": "/images/atlas/wine-and-sommellerie--pommard/ecole-v-01-the-class.jpg",
+                "card": "/images/atlas/wine-and-sommellerie--pommard/ecole-v-01-the-class.jpg",
+                "focal": "50% 45%",
+                "items": [
+                  {
+                    "src": "/images/atlas/wine-and-sommellerie--pommard/ecole-v-01-the-class.jpg",
+                    "w": 1500,
+                    "h": 1000,
+                    "wide": true,
+                    "alt": "An École V class at its tables, each place set with a row of tasting glasses and the course papers; a student in the foreground reads her notes, pen in hand.",
+                    "caption": "The class at its tables."
+                  },
+                  {
+                    "src": "/images/atlas/wine-and-sommellerie--pommard/ecole-v-02-tasting-notes.jpg",
+                    "w": 1600,
+                    "h": 1537,
+                    "alt": "A student's hand writes tasting notes in a notebook beside two glasses of red wine on a white table.",
+                    "caption": "Tasting notes, glass by glass."
+                  },
+                  {
+                    "src": "/images/atlas/wine-and-sommellerie--pommard/ecole-v-03-the-classroom.jpg",
+                    "w": 1500,
+                    "h": 1000,
+                    "wide": true,
+                    "alt": "A student lifts a glass of red wine to look at it, a laptop open in front of her and a row of bottles behind.",
+                    "caption": "The classroom."
+                  },
+                  {
+                    "src": "/images/atlas/wine-and-sommellerie--pommard/ecole-v-04-students-tasting.jpg",
+                    "w": 1600,
+                    "h": 1066,
+                    "wide": true,
+                    "alt": "Three women in white shirts hold glasses of red wine and laugh together in a bright hall with tall windows.",
+                    "caption": "Tasting together."
+                  },
+                  {
+                    "src": "/images/atlas/wine-and-sommellerie--pommard/ecole-v-05-clos-marey-monge.jpg",
+                    "w": 1600,
+                    "h": 1065,
+                    "wide": true,
+                    "alt": "Three draught horses in harness stand among the green vines of the Clos Marey-Monge under a pale sky.",
+                    "caption": "The Clos Marey-Monge, worked with horses."
+                  },
+                  {
+                    "src": "/images/atlas/wine-and-sommellerie--pommard/ecole-v-06-the-chateau.jpg",
+                    "w": 1600,
+                    "h": 1065,
+                    "wide": true,
+                    "alt": "The pale stone facade of Château de Pommard, grey slate roof and blue shutters, with a gravel forecourt and clipped box at the steps.",
+                    "caption": "Château de Pommard."
+                  }
+                ]
+              },
+              "course": "WSET Level 2 Award in Wines (also Level 1, a two-day Level 2 and Level 3)",
+              "blurb": "École V is the wine school of Château de Pommard, founded in 1726, whose Clos Marey-Monge is a 20-hectare organic and biodynamic vineyard. Its WSET Level 2 runs over three days, 18 hours of class and 44 wines from France, Europe and the New World, with one of its WSET-certified educators and fourteen students at most. The syllabus takes in how wine is made, the key grapes and regions, labels, sparkling, sweet and fortified wines and the principles of food and wine pairing, and how the château farms biodynamically. The exam is in the last hour. Sessions run in French and in English.",
+              "confidence": "high",
+              "verify": [
+                "44 Wines",
+                "Sessions are limited to 14 students"
+              ],
+              "facts": {
+                "where": "Château de Pommard, Côte de Beaune",
+                "length": "3 days, 18 hours of class",
+                "format": "9am-5pm; the exam in the last hour",
+                "class": "14 students at most",
+                "language": "English or French, by session",
+                "credential": "WSET Level 2 Award in Wines",
+                "price": "€750",
+                "priceNote": "three-day Level 2; the two-day intensive is €690",
+                "from": [
+                  "https://chateaudepommard.com/ecole-v/wset/wset-level-2-award-in-wines-2/",
+                  "https://chateaudepommard.com/ecole-v/",
+                  "https://chateaudepommard.com/"
+                ],
+                "read": "2026-12-08"
+              },
+              "teachers": {
+                "groups": [
+                  [
+                    "WSET-certified educators",
+                    [
+                      "Marie Dagneau de Richecour",
+                      "Nicolas Fouilleroux",
+                      "Amandine Sahuquet",
+                      "Alexia Hupin",
+                      "Florence Szymanski"
+                    ]
+                  ]
+                ],
+                "from": "https://chateaudepommard.com/ecole-v/",
+                "read": "2026-12-08"
+              }
+            }
+          ],
+          "tripTier": 1,
+          "tripType": "Certification",
+          "tripLength": "three days",
+          "englishTaught": true,
+          "englishBasis": "Its Level 2 calendar lists sessions in English (May and October 2027).",
+          "instructionLanguage": "English or French, by session"
         }
       ],
       "id": "wine-and-sommellerie",

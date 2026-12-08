@@ -1841,6 +1841,7 @@ def photo_block(x, only=None):
     section headed "What a lesson here looks like". The pictures belong to the school,
     so they go behind its click with everything else that is its own.
     """
+    _asked_ix = set()
     blocks = []
     for s_ in (([only] if only else []) or x.get("schoolsInfo") or []):
         ph = s_.get("photos") or {}
@@ -1883,6 +1884,13 @@ def photo_block(x, only=None):
         # sentence about its own provenance to save a branch. `source: "site"` says what
         # actually happened. Anything else stops the build rather than guessing.
         src_kind = (ph.get("source") or "sent").strip()
+        # "asked" (8 Dec 2026, École V): the school's own website photographs, credited to it,
+        # while the question "may we use them?" is still unanswered. "site" would print
+        # "gave me permission", which is not true yet. When the school says yes, the data
+        # changes to "site"; if it says no, the pictures come down.
+        _asked = src_kind == "asked"
+        if _asked:
+            src_kind = "site"
         # "student" (4 Nov 2026): somebody who learnt here took them and sent them to me.
         # `by` is then the student, never the school, and `given` is the day they reached me,
         # NOT the day they were taken (Alix's were from a class a year earlier), so the credit
@@ -1908,6 +1916,11 @@ def photo_block(x, only=None):
                  if src_kind == "student" else
                  "They are the school's own photographs, published with its permission and "
                  "credited to it")
+        if _asked:
+            got = (f"These are {name}'s own photographs, from its website. I have asked the "
+                   "school whether I may show them here; if it says no, they come down.")
+            whose = "They are the school's photographs, credited to it"
+            _asked_ix.add(len(blocks))
         credit_line = (f'{e(ph["by"])} at {credit}' if src_kind == "student" else f'{credit}{by}')
         given = ((f', sent to me {e(pretty_date(ph["given"]))}' if src_kind == "student"
                   else f', {e(pretty_date(ph["given"]))}') if ph.get("given") else "")
@@ -1922,6 +1935,10 @@ def photo_block(x, only=None):
             f'<p class="meta" style="margin-top:14px">Photographs: {credit_line}{given}. '
             + ("Used with her permission; all rights remain hers.</p>" if src_kind == "student"
                else "Used with permission; all rights remain theirs.</p>"))
+    for _i in _asked_ix:
+        blocks[_i] = (blocks[_i].replace("Used with permission; all rights remain theirs.",
+                                         "All rights remain theirs.")
+                                .replace("pages, before I wrote. ", "pages. "))
     if not blocks:
         return ""
     if only:
