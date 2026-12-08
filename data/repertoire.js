@@ -18573,7 +18573,7 @@ window.ET_ATLAS = {
               "name": "Anna Tasca Lanza Cooking School",
               "url": "https://annatascalanza.com/signature-stays/",
               "course": "Signature Stay — four nights, Monday to Friday, April to October",
-              "blurb": "Fabrizia Lanza runs the school her mother Anna started in 1987 on the family estate at Case Vecchie, among the Tasca d'Almerita vineyards. A Signature Stay is four nights: cooking lessons with chef Leah, a garden tour, a winery visit, a morning with Filippo the cheesemaker and a beekeeping class, 14 people at most. Be clear what it is: a culinary stay with two cooking lessons in the sample programme, not a professional course. The themed workshops go further on one subject — Tomato Paste, 23 to 27 August 2027, is five days of estratto and sun-dried preserves, from €4,100 in a single room.",
+              "blurb": "Fabrizia Lanza runs the school her mother Anna started in 1987 on the family estate at Case Vecchie, among the Tasca d'Almerita vineyards. A Signature Stay is four nights: cooking lessons with chef Leah, a garden tour, a winery visit, a morning with Filippo the cheesemaker and a beekeeping class, 14 people at most. Be clear what it is: a culinary stay, not a professional course. The school wrote to us on 4 Dec 2026 that a stay usually holds two or three cooking sessions of two to three hours each; the rest of the time goes to visiting producers, educational activities and free time. The themed workshops go further on one subject — Tomato Paste, 23 to 27 August 2027, is five days of estratto and sun-dried preserves, from €4,100 in a single room.",
               "confidence": "high",
               "verify": [
                 "Maximum participants: 14",
@@ -18581,8 +18581,8 @@ window.ET_ATLAS = {
               ],
               "facts": {
                 "where": "Case Vecchie, Vallelunga Pratameno",
-                "length": "4 nights",
-                "format": "Residential; cooking lessons, producer visits, all meals",
+                "length": "4 nights, with 2 or 3 cooking sessions of 2 to 3 hours each",
+                "format": "Residential; outside the kitchen: producer visits, educational activities, free time",
                 "class": "14 at most",
                 "price": "€3,100",
                 "priceNote": "single room; double room €5,800; 2027 stays from 19 April to 22 October",
