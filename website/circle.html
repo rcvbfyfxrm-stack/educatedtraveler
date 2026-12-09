@@ -104,6 +104,11 @@
         .nav-in{ max-width:1100px; margin:0 auto; padding:14px 22px; display:flex; align-items:center; justify-content:space-between; }
         .brand{ font-family:'Fraunces',Georgia,serif; letter-spacing:0.16em; font-size:15px; color:var(--type); text-decoration:none; }
         .brand span{ color:var(--sea); }
+        /* the three doors (Arnaud, 9 Dec 2026); own row on a phone */
+        .nav-links{ display:flex; gap:22px; align-items:center; }
+        .nav-links a{ font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:rgba(14,22,21,.62); text-decoration:none; white-space:nowrap; padding:6px 0; }
+        .nav-links a:hover{ color:var(--sea); }
+        @media (max-width:640px){ .nav-in{ flex-wrap:wrap; row-gap:4px; padding-bottom:8px; } .nav-links{ width:100%; justify-content:space-between; gap:8px; } .nav-links a{ font-size:10.5px; letter-spacing:.1em; } }
 
         /* shell */
         .wrap{ max-width:600px; margin:0 auto; padding:120px 22px 80px; }
@@ -345,6 +350,7 @@
     <nav>
         <div class="nav-in">
             <a href="/" class="brand et-wordmark"><img class="et-mark" src="/images/mark/spark.svg" width="22" height="22" alt="">EDUCATED TRAVELER</a>
+            <div class="nav-links" aria-label="Site"><a href="/atlas/">Atlas of Skills</a><a href="/collaborations">Collaborations</a><a href="/about">The Story</a></div>
         </div>
     </nav>
 

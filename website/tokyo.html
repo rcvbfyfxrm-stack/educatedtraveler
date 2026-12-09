@@ -56,6 +56,9 @@ nav.solid{background:rgba(255,255,255,.94);backdrop-filter:blur(10px);color:var(
 nav.solid .et-wordmark{color:var(--ink)}
 nav.solid .et-wordmark .et-mark{filter:none}
 nav.solid .nav-cta{display:inline-flex}
+/* the three doors (Arnaud, 9 Dec 2026): pale over the photograph, ink once the bar is white; own row on a phone */
+.nav-links{display:flex;gap:22px;align-items:center;margin-left:auto;margin-right:22px}.nav-links a{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.86);text-decoration:none;white-space:nowrap;padding:6px 0}.nav-links a:hover{color:#fff}nav.solid .nav-links a{color:rgba(14,22,21,.72)}nav.solid .nav-links a:hover{color:var(--sea)}
+@media (max-width:700px){#nav .nav-in{flex-wrap:wrap;row-gap:6px;padding-bottom:10px}.nav-links{order:3;width:100%;margin:0;justify-content:space-between;gap:8px}.nav-links a{font-size:10.5px;letter-spacing:.1em}}
 nav.solid.quiet .nav-cta{opacity:0;pointer-events:none}
 
 /* the stage: the photograph, the claim, the door */
@@ -397,6 +400,7 @@ body.has-sent .last{display:none}
 
 <nav id="nav"><div class="nav-in">
   <a class="brand et-wordmark on-photo" href="/"><img class="et-mark" src="/images/mark/spark.svg" width="22" height="22" alt="">EDUCATED TRAVELER</a>
+  <div class="nav-links" aria-label="Site"><a href="/atlas/">Atlas of Skills</a><a href="/collaborations">Collaborations</a><a href="/about">The Story</a></div>
   <a class="nav-cta" href="/tokyo-book">Take your seat</a>
 </div></nav>
 
