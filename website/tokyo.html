@@ -354,7 +354,44 @@ dialog#raise .close:hover{background:var(--sea-tint)}
   .door .btn{width:100%}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.nav-cta,.opt span,nav{transition:none}}
+
+/* the page unfolds (Arnaud, 9 Dec 2026): the hero opens line by line, then each block rises
+   into place as it is reached. Photographs open like a curtain, never zoom or pan (no Ken Burns).
+   Only with JS (html.rv) and never under reduced motion: without either, everything is simply there. */
+html.rv .stage .claim,html.rv .stage .with,html.rv .stage .stand,html.rv .stage .hero-lock,html.rv .stage .door,html.rv .stage .facts>div{opacity:0;transform:translateY(22px);animation:rvUp 1s cubic-bezier(.2,.7,.2,1) forwards}
+html.rv .stage .claim{animation-delay:.15s}
+html.rv .stage .with{animation-delay:.45s}
+html.rv .stage .stand{animation-delay:.6s}
+html.rv .stage .hero-lock{animation-delay:.75s}
+html.rv .stage .door{animation-delay:1.05s}
+html.rv .stage .facts>div{animation-duration:.8s}
+html.rv .stage .facts>div:nth-child(1){animation-delay:1.25s}html.rv .stage .facts>div:nth-child(2){animation-delay:1.32s}html.rv .stage .facts>div:nth-child(3){animation-delay:1.39s}html.rv .stage .facts>div:nth-child(4){animation-delay:1.46s}html.rv .stage .facts>div:nth-child(5){animation-delay:1.53s}html.rv .stage .facts>div:nth-child(6){animation-delay:1.6s}html.rv .stage .facts>div:nth-child(7){animation-delay:1.67s}
+html.rv .stage .hero-lock path{stroke-dasharray:240;stroke-dashoffset:240;animation:rvDraw 1.4s .9s cubic-bezier(.4,0,.2,1) forwards}
+html.rv .stage-bg img{opacity:0;animation:rvFade 1.6s .05s ease-out forwards}
+@keyframes rvUp{to{opacity:1;transform:none}}
+@keyframes rvDraw{to{stroke-dashoffset:0}}
+@keyframes rvFade{to{opacity:1}}
+html.rv [data-rv]{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--rvd,0s)}
+html.rv [data-rv].in{opacity:1;transform:none}
+html.rv [data-rv="open"]{opacity:1;transform:none}
+html.rv [data-rv="open"]>*{clip-path:inset(0 0 100% 0);transition:clip-path 1.2s cubic-bezier(.65,0,.25,1);transition-delay:var(--rvd,0s)}
+html.rv [data-rv="open"].in>*{clip-path:inset(0 0 0 0)}
+html.rv [data-rv="line"]{opacity:1;transform:scaleX(0);transform-origin:left;transition:transform 1.1s cubic-bezier(.65,0,.25,1)}
+html.rv [data-rv="line"].in{transform:none}
+@media (prefers-reduced-motion:reduce){html.rv .stage *,html.rv [data-rv],html.rv [data-rv]>*{animation:none!important;transition:none!important;opacity:1!important;transform:none!important;clip-path:none!important;stroke-dashoffset:0!important}}
+
+/* the last collaboration, Barcelona with Martin Lippo: a look back, linked (Arnaud, 9 Dec 2026) */
+.last{border-top:1px solid var(--line)}
+.last-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.2vw,14px);margin-top:clamp(26px,4vh,40px)}
+.last-strip .ph{aspect-ratio:3/4;overflow:hidden;background:var(--paper)}
+.last-strip img{width:100%;height:100%;object-fit:cover}
+.last-go{margin-top:clamp(24px,3.6vh,34px);display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.last-go .btn-line{color:var(--ink);border-color:var(--line-2)}
+.last-go .btn-line:hover{border-color:var(--ink);background:var(--sea-tint)}
+body.has-sent .last{display:none}
 </style>
+<script>/* motion only when it can run and is welcome */
+(function(){try{if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('rv');}catch(e){}})();</script>
 </head>
 <body>
 
@@ -627,6 +664,19 @@ dialog#raise .close:hover{background:var(--sea-tint)}
   </div>
 </div></section>
 
+<section class="last" id="last"><div class="wrap">
+  <span class="mono">Our first collaboration &middot; Barcelona, October 2026</span>
+  <h2 class="h2" style="margin-top:14px">Before Tokyo, Barcelona.</h2>
+  <p class="lede">Five days at Martin Lippo&rsquo;s bench, at Vakuum in Barcelona: one teacher, in his own working room, with a small room of chefs. Every chef wrote a note at the end.</p>
+  <div class="last-strip">
+    <div class="ph"><img src="/images/collab/lab-week-01/week/hero-nitrogen.jpg" width="1050" height="1400" alt="Martin Lippo and a chef at the bench, pouring into a jug while liquid nitrogen fog rolls over the steel" loading="lazy"></div>
+    <div class="ph"><img src="/images/collab/lab-week-01/week/bench-spheres.jpg" width="1050" height="1400" alt="Martin Lippo dropping a sphere into the bath while chefs lean in, laughing" loading="lazy"></div>
+    <div class="ph"><img src="/images/collab/lab-week-01/week/evening-paella.jpg" width="1050" height="1400" alt="Dinner around a paella at a white tablecloth, arms in the air" loading="lazy"></div>
+  </div>
+  <p class="cap">Photographs from the five days at Vakuum.</p>
+  <div class="last-go"><a class="btn btn-line" href="/barcelona">See the week with Martin</a></div>
+</div></section>
+
 <section class="band" id="interested"><div class="wrap">
   <div class="collab-lock band-lock">
     <svg viewBox="36 18 720 122" role="img" aria-label="Hiroko Ishii × EducatedTraveler, Japan Culinary Masters Academy, Tokyo" focusable="false">
@@ -759,7 +809,7 @@ try { var _k = new URLSearchParams(location.search).get('k');
       i.src='/images/collab/lab-week-01/week/'+w[0]+'.jpg';
       d.appendChild(i); strip.appendChild(d);
     });
-    sec.hidden=false;
+    sec.hidden=false; document.body.classList.add('has-sent');
   }
   if(!sending) return;
   var bar=el('sendbar'),link='https://educatedtraveler.app/tokyo?from='+key;
@@ -906,6 +956,31 @@ document.querySelectorAll('.clip').forEach(function(b){var v=b.querySelector('vi
   fetch(window.SUPABASE_URL+'/functions/v1/circle-hello',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({k:k})})
     .then(function(r){return r.json();}).then(function(d){ if(d&&d.ok) show(d.first); else fromSession(); })
     .catch(fromSession);
+})();
+</script>
+<script>
+/* the page unfolds as it is read (Arnaud, 9 Dec 2026). Marks blocks, then reveals each once,
+   children of a list one after another. Photographs open like a curtain; nothing zooms. */
+(function(){
+  var root=document.documentElement; if(!root.classList.contains('rv')) return;
+  var main=document.querySelectorAll('section:not(#sent) .wrap, footer');
+  var seen=[];
+  function mark(el,kind,d){ if(!el||el.hasAttribute('data-rv')||el.closest('.stage,dialog')||(el.tagName!=='DETAILS'&&el.closest('details'))) return; el.setAttribute('data-rv',kind||''); if(d) el.style.setProperty('--rvd',d+'s'); seen.push(el); }
+  main.forEach(function(w){
+    w.querySelectorAll(':scope > .mono, :scope > .h2, :scope > .lede, :scope > div > .mono, :scope > div > .h2, :scope > div > .lede, .not, .cap, .src, .band-sub, .band-acts, .band small, .ask, details.days, .last-go, .band-lock').forEach(function(e){ mark(e); });
+    w.querySelectorAll('.steps, .need, .plus, .ledger, .terms, .quotes, .wall, .clips, .room-grid, .last-strip').forEach(function(list){
+      Array.prototype.forEach.call(list.children,function(c,i){
+        var kind=(c.classList.contains('ph')||c.classList.contains('film'))?'open':'';
+        mark(c,kind,Math.min(i,6)*0.09);
+      });
+    });
+    w.querySelectorAll('.ph.room, .ph.portrait').forEach(function(e){ mark(e,'open'); });
+  });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{rootMargin:'0px 0px -8% 0px',threshold:0.08});
+  seen.forEach(function(e){ io.observe(e); });
+  /* a jump link (#terms, #interested) or a print must never land on blank blocks */
+  function all(){ seen.forEach(function(e){ e.classList.add('in'); }); }
+  window.addEventListener('beforeprint',all);
 })();
 </script>
 </body>
