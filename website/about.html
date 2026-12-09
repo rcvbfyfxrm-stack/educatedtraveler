@@ -72,7 +72,13 @@
         ::-webkit-scrollbar { width:7px; }
         ::-webkit-scrollbar-track { background:var(--ground); }
         ::-webkit-scrollbar-thumb { background:rgba(78,123,120,0.28); border-radius:4px; }
-    </style>
+    
+        /* phones: the three doors on their own row under the wordmark (9 Dec 2026) */
+        .et-phone-links { display: flex; justify-content: space-between; gap: 8px; padding: 2px 24px 10px; }
+        .et-phone-links a { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: rgba(14,22,21,.62); text-decoration: none; padding: 6px 0; white-space: nowrap; }
+        .et-phone-links a[aria-current] { color: var(--sea); }
+        @media (min-width: 768px) { .et-phone-links { display: none; } }
+</style>
 <script defer data-domain="educatedtraveler.app" src="https://plausible.io/js/script.js"></script>
 <link rel="stylesheet" href="/css/wordmark.css">
 </head>
@@ -81,20 +87,18 @@
     <!-- NAV (shared chrome) -->
     <nav class="fixed top-0 left-0 right-0 z-50" style="background:rgba(255,255,255,0.72); backdrop-filter:blur(14px); border-bottom:1px solid var(--line);">
         <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-            <a href="/" class="text-base font-serif tracking-[0.18em] et-wordmark"><img class="et-mark" src="/images/mark/spark.svg" width="22" height="22" alt="">EDUCATED TRAVELER</a>
-            <div class="flex items-center gap-9">
-                <a href="/circle" class="text-sm px-4 py-2 rounded-full btn-ghost">Join the Circle</a>
+            <a href="/" class="text-sm md:text-base font-serif tracking-[0.12em] md:tracking-[0.18em] et-wordmark"><img class="et-mark" src="/images/mark/spark.svg" width="22" height="22" alt="">EDUCATED TRAVELER</a>
+            <div class="flex items-center gap-9 shrink-0">
+                <a href="/atlas/" class="link-quiet text-sm hidden md:inline">Atlas of Skills</a>
+                <a href="/collaborations" class="link-quiet text-sm hidden md:inline">Collaborations</a>
+                <a href="/about" class="text-sm hidden md:inline" aria-current="page" style="color:var(--sea);text-decoration:none;">The Story</a>
+                <a href="/circle" class="text-sm px-3 md:px-4 py-2 rounded-full btn-ghost whitespace-nowrap">Join the Circle</a>
             </div>
             <button id="menu-btn" style="display:none" class="md:hidden p-2 -mr-2 min-w-[44px] min-h-[44px] flex items-center justify-center" aria-label="Open menu" aria-expanded="false">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M4 7h16M4 12h16M4 17h16"/></svg>
             </button>
         </div>
-        <div id="mobile-menu" class="hidden md:hidden" style="border-top:1px solid var(--line);">
-            <div class="px-6 py-4 space-y-1">
-                <a href="/circle" class="block py-3 text-sea-soft">Join the Circle</a>
-                <a href="/you" class="block py-3 text-paper-faint text-sm" data-visitor-only>Already in? Sign in</a>
-            </div>
-        </div>
+        <div class="et-phone-links" aria-label="Site"><a href="/atlas/">Atlas of Skills</a><a href="/collaborations">Collaborations</a><a href="/about" aria-current="page">The Story</a></div>
     </nav>
 
     <!-- HERO -->

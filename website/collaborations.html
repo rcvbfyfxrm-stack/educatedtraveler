@@ -189,6 +189,12 @@
         .cx-sec-line { height: 1px; background: var(--sea); transform: scaleX(0); transform-origin: 0 50%; transition: transform 1.2s cubic-bezier(.2,.7,.2,1); margin: 0 0 1.4rem; max-width: 120px; }
         .cx-sec-line.in { transform: scaleX(1); }
         @media (prefers-reduced-motion: reduce) { .cx-sec-line { transform: none; transition: none; } .reveal.rise { transform: none !important; } }
+
+        /* phones: the three doors on their own row under the wordmark (9 Dec 2026) */
+        .et-phone-links { display: flex; justify-content: space-between; gap: 8px; padding: 2px 24px 10px; }
+        .et-phone-links a { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: rgba(14,22,21,.62); text-decoration: none; padding: 6px 0; white-space: nowrap; }
+        .et-phone-links a[aria-current] { color: var(--sea); }
+        @media (min-width: 768px) { .et-phone-links { display: none; } }
     </style>
     <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <link rel="stylesheet" href="/css/wordmark.css">
@@ -205,19 +211,9 @@
                 <a href="/about" class="link-quiet text-sm" title="Who is behind this, and why">The Story</a>
                 <a href="/circle" class="text-sm" style="padding:8px 18px;border-radius:999px;border:1px solid var(--line);color:var(--type);text-decoration:none;">Join the Circle</a>
             </div>
-            <button id="menu-btn" class="md:hidden p-2 -mr-2 min-w-[44px] min-h-[44px] flex items-center justify-center" aria-label="Open menu" aria-expanded="false">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-width="1.6" d="M4 7h16M4 12h16M4 17h16"/></svg>
-            </button>
+            <a href="/circle" class="md:hidden text-sm" style="padding:7px 14px;border-radius:999px;border:1px solid var(--line);color:var(--type);text-decoration:none;white-space:nowrap;">Join the Circle</a>
         </div>
-        <div id="mobile-menu" class="hidden md:hidden" style="border-top: 1px solid var(--line);">
-            <div class="px-6 py-2">
-                <a href="/atlas/" class="block py-3 text-sm text-paper-muted">Atlas of Skills</a>
-                <a href="/collaborations" class="block py-3 text-sm" style="color:var(--sea)">Collaborations</a>
-                <a href="/about" class="block py-3 text-sm text-paper-muted">The Story</a>
-                <a href="/circle" class="block py-3" style="color:var(--sea)">Join the Circle</a>
-                <a href="/you" class="block py-3 text-sm text-paper-muted" data-visitor-only>Already in? Sign in</a>
-            </div>
-        </div>
+        <div class="et-phone-links" aria-label="Site"><a href="/atlas/">Atlas of Skills</a><a href="/collaborations" aria-current="page">Collaborations</a><a href="/about">The Story</a></div>
     </nav>
 
     <!-- TOP: the collaborations, nothing before them -->
