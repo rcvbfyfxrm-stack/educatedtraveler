@@ -1,6 +1,6 @@
 # Atlas night check
 
-_2026-12-15 — 582 published claims re-read against the pages they came from, across 55 open crafts._
+_2026-12-16 — 582 published claims re-read against the pages they came from, across 55 open crafts._
 
 This file is written by `scripts/night-check.py`. It is **not a check** in the sense rule 10 means: no name, no visit, no judgement. It is a machine noticing that a page moved. Nothing here has been changed on the site — that is Arnaud's call, every time.
 
@@ -12,10 +12,20 @@ Three nights is past a bad evening. Re-verify by hand and either re-date the ent
 
 - **nicoise-and-provencal-cuisine · La Fenière (Nadia Sammut)** — https://www.aubergelafeniere.com/
   - page no longer says: 165 € par personne; à La Fenière, avec Nadia Sammut
+- **kitesurfing · the IKO Kiteboarder levels** — https://d8.ikointl.com/courses
+  - page no longer says: Kiteboarder; Instructor
 - **kitesurfing · the IKO Kiteboarder levels — Level 2 — Intermediate** — https://d8.ikointl.com/course/kiteboarder/intermediate
   - page no longer says: Body-drag upwind & Board Recovery; Waterstart
+- **kitesurfing · the IKO Kiteboarder levels — Level 3 — Independent** — https://d8.ikointl.com/course/kiteboarder/independent
+  - page no longer says: Ride upwind; Self-rescue and pack down in deep water
 - **modern-new-technique-cuisine · as Victoria's oldest winegrowing region, the Yarra Valley has a long history of winemaking** — https://www.visityarravalley.com.au/see-and-do/wineries
   - page no longer says: as Victoria's oldest winegrowing region, the Yarra Valley has a long history of winemaking
+- **modern-new-technique-cuisine · the birthplace of Victorian wine** — https://wineyarravalley.com.au/
+  - page no longer says: the birthplace of Victorian wine
+- **modern-new-technique-cuisine · 170-year legacy** — https://wineyarravalley.com.au/
+  - page no longer says: 170-year legacy
+- **modern-new-technique-cuisine · Over eighty wineries span the Yarra Valley** — https://wineyarravalley.com.au/
+  - page no longer says: Over eighty wineries span the Yarra Valley
 - **sake-and-sommellerie-of-sake · Shukunegi is characterised by the crowded rows of over 100 houses built with plate walls made from ship planks** — https://www.visitsado.com/en/spot/detail0121/
   - page no longer says: Shukunegi is characterised by the crowded rows of over 100 houses built with plate walls made from ship planks
 
@@ -29,73 +39,110 @@ _none._
 
 Timed out, no DNS, or the connection was refused. Nothing came back, so there is nothing here about the school: the runner's own network fails this way, and has. Never escalated, never a reason to take an entry down. Open one in a browser — that is the only thing that settles it.
 
-- vipassana-and-meditation · Wat Ram Poeng (Tapotaram) Northern Insight Meditation Centre — 1 night — TimeoutError: The read operation timed out
-  - https://www.watrampoeng.com/
-- sound-healing · Pokhara Yoga School and Retreat Center — 2 nights, after 6 counted as failing by the older check — URLError: <urlopen error timed out>
-  - https://www.pokharayogaschoolandretreatcenter.com/
-- coffee-and-barista · African Coffee Campus — 13 nights — URLError: <urlopen error [Errno -2] Name or service not known>
+- hatha-and-vinyasa-yoga · Parmarth School of Yoga (Parmarth Niketan Ashram) — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://courses.parmarth.org/
+- hatha-and-vinyasa-yoga · Yoga Therapy: Diabetes (residential short course) — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://courses.parmarth.org/
+- hatha-and-vinyasa-yoga · Rishikesh Yog Peeth — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://www.rishikeshyogpeeth.com/
+- hatha-and-vinyasa-yoga · Yoga Niketan Ashram — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://www.yoganiketanashram.org/
+- hatha-and-vinyasa-yoga · Indea Yoga — 1 night — URLError: <urlopen error timed out>
+  - https://indeayoga.com/
+- sound-healing · Himalayan Yoga Academy / Himalayan Yoga Nepal — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://himalayanyoganepal.com/
+- freediving · Y-40 Deep Joy (Montegrotto Terme) — 1 night — URLError: <urlopen error timed out>
+  - https://www.y-40.com/
+- windsurfing-and-wing-foil · Karpathos Surf Club — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://karpathosurf.com/
+- safari-and-wildlife-guiding · Nature Guide Training (NGT) — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://www.natureguidetraining.com/our-courses/fgasa-field-guide-nqf2-course/
+- jewelry-and-goldsmithing · Indian Institute of Gems & Jewellery (IIGJ Jaipur) — 1 night — URLError: <urlopen error timed out>
+  - https://iigj.org/institutes/jaipur-institute/
+- french-pastry-and-patisserie · Escola de Pastisseria del Gremi de Barcelona (EPGB) — 1 night — URLError: <urlopen error timed out>
+  - https://www.escoladepastisseria.cat/xef-de-pastisseria/
+- chocolate-and-confectionery · Callebaut Chocolate Academy (Wieze) — 1 night — URLError: <urlopen error timed out>
+  - https://www.callebaut.com/en/callebaut-chocolate-academy/courses/in-person-courses/chocolate-fundamentals-1
+- chocolate-and-confectionery · Callebaut Chocolate Academy Paris — 1 night — URLError: <urlopen error timed out>
+  - https://www.callebaut.com/en/callebaut-chocolate-academy/locations/france-paris
+- coffee-and-barista · African Coffee Campus — 14 nights — URLError: <urlopen error [Errno -2] Name or service not known>
   - https://africancoffeecampus.ambrellaluxurysafaris.com/
-- mixology-and-bartending · Asociacion de Cantineros de Cuba (Cuban Bartenders Association) / Havana Club Rum Museum (Museo del Ron) — 70 nights — URLError: <urlopen error [Errno 111] Connection refused>
+- mixology-and-bartending · Asociacion de Cantineros de Cuba (Cuban Bartenders Association) / Havana Club Rum Museum (Museo del Ron) — 71 nights — URLError: <urlopen error timed out>
   - https://cantineroscuba.org.cu/
-- mixology-and-bartending · Cocktail-making workshop — 70 nights — URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
+- mixology-and-bartending · Cocktail-making workshop — 71 nights — URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
   - https://www.havanaclubmuseum.com/en/experiences/
-- modern-new-technique-cuisine · Category: Literature Member since: 2008 — 2 nights — RemoteDisconnected: Remote end closed connection without response
+- ayurvedic-cooking · Ayuskama Rishikesh — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://ayuskamarishikesh.com/product/ayurveda-nutrition-cooking-course-1-week-rishikesh-india/
+- south-indian-cuisine · The Pimenta (Haritha Farms) — 1 night — URLError: <urlopen error timed out>
+  - https://www.thepimenta.com/cooking
+- foraging-and-wild-food · Wood*ing Wild Food Lab — 1 night — URLError: <urlopen error timed out>
+  - https://wood-ing.org/prodotto/foraging-academy/
+- spanish-cuisine-tapas-and-rice · Annie B's Spanish Kitchen — 1 night — URLError: <urlopen error timed out>
+  - https://anniebspain.com/courses/spanish-cooking/
+- modern-new-technique-cuisine · Category: Literature Member since: 2008 — 3 nights — RemoteDisconnected: Remote end closed connection without response
   - https://www.unesco.org/en/creative-cities/melbourne
+- modern-new-technique-cuisine · As a Creative City of Literature, Melbourne — 1 night — RemoteDisconnected: Remote end closed connection without response
+  - https://www.unesco.org/en/creative-cities/melbourne
+- thai-cuisine · Ratchaprasong shopping district — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://www.tatnews.org/2017/06/visitors-bangkok-invited-take-shrine-culture-walk-ratchaprasong/
+- thai-cuisine · discover eight revered Hindu shrines — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://www.tatnews.org/2017/06/visitors-bangkok-invited-take-shrine-culture-walk-ratchaprasong/
+- thai-cuisine · The Erawan Shrine, built in 1958 — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://www.tatnews.org/2017/06/visitors-bangkok-invited-take-shrine-culture-walk-ratchaprasong/
+- thai-cuisine · people circle the shrine for luck and leave offerings of incense and candles — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://www.tatnews.org/2017/06/visitors-bangkok-invited-take-shrine-culture-walk-ratchaprasong/
+- thai-cuisine · Enjoying pride of place in front of the CentralWorld shopping complex, the much-loved elephant-headed god Ganesh is visited in the early hours of the morning by revellers and devotees who bring huge amounts of fruit, garlands, sesame cakes and milk — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://www.tatnews.org/2014/11/eat-shop-love-pray-at-bangkoks-ratchaprasong/
+- thai-cuisine · take the MRT Blue Line — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://www.tatnews.org/2024/06/exploring-bangkoks-old-city-and-yaowarat-is-super-easy-with-mrt-blue-line/
+- thai-cuisine · the Wat Mangkon MRT Station on Charoen Krung Road is in the heart of Chinatown — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://www.tatnews.org/2024/06/exploring-bangkoks-old-city-and-yaowarat-is-super-easy-with-mrt-blue-line/
+- thai-cuisine · street-side food including dim sum, noodles, omelettes and much more — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://www.tatnews.org/2024/06/exploring-bangkoks-old-city-and-yaowarat-is-super-easy-with-mrt-blue-line/
+- thai-cuisine · on offer during the evening. Yaowarat Road — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://www.tatnews.org/2024/06/exploring-bangkoks-old-city-and-yaowarat-is-super-easy-with-mrt-blue-line/
 
 ## Their certificate does not match — an editorial call, not a death
 
 The server answered; its certificate is issued for another name, so a visitor meets a full-page browser warning before they meet the school. The door is open and the sign on it is broken. Whether an entry can stand behind a wall a reader has to click through is a judgement with a name on it, and it is not this script's.
 
-- **peruvian-cuisine · Le Cordon Bleu Perú** — 19 nights — https://cursoslibrespec.ilcb.edu.pe/diploma-en-gastronomia-peruana/
+- **peruvian-cuisine · Le Cordon Bleu Perú** — 20 nights — https://cursoslibrespec.ilcb.edu.pe/diploma-en-gastronomia-peruana/
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
-- **wine-and-sommellerie · the Union des Grands Crus de Bordeaux on its members and En Primeur Week** — 37 nights — https://www.ugcb.net/en
+- **wine-and-sommellerie · the Union des Grands Crus de Bordeaux on its members and En Primeur Week** — 38 nights — https://www.ugcb.net/en
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.ugcb.net'. (_ssl.c:1011)>
-- **perfumery · Musée International de la Parfumerie** — 91 nights — https://www.museesdegrasse.com/mip/presentation
+- **perfumery · Musée International de la Parfumerie** — 92 nights — https://www.museesdegrasse.com/mip/presentation
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
-- **perfumery · Un conservatoire de plantes à parfum** — 91 nights — https://www.museesdegrasse.com/mip/presentation
+- **perfumery · Un conservatoire de plantes à parfum** — 92 nights — https://www.museesdegrasse.com/mip/presentation
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
 
 ## Back to normal
 
-- kitesurfing · the IKO Kiteboarder levels — Level 4 — Advanced
+_none._
 
 ## Unreadable, not gone
 
 These answered with a 401, 403, 429 or 451 — a firewall refusing a script, not a school that closed. Never escalated, because a check that cries wolf gets muted. If one matters, open it in a browser; that is the only way to know.
 
-- hatha-and-vinyasa-yoga · The Yoga Barn — HTTP 403
 - hatha-and-vinyasa-yoga · Ginseng Yoga — HTTP 403
-- ashtanga-yoga · Stillpoint Yoga London — HTTP 403
-- vipassana-and-meditation · Insight Meditation Society (IMS) — HTTP 403
-- sound-healing · British Academy of Sound Therapy — HTTP 403
+- sailing-and-yachtmaster · UKSA (United Kingdom Sailing Academy), Cowes — HTTP 401
+- sailing-and-yachtmaster · RYA Day Skipper Practical — HTTP 401
+- sailing-and-yachtmaster · RYA Day Skipper Shorebased Theory — HTTP 401
 - sailing-and-yachtmaster · Hamble Point Sailing School — HTTP 403
-- surfing · Baleal Surf Camp — HTTP 403
-- kitesurfing · HST Windsurfing & Kitesurfing School — HTTP 403
-- kitesurfing · Private Single Kitesurfing Lesson — HTTP 403
-- kitesurfing · Action Sports Maui — HTTP 403
-- kitesurfing · Laurel Eastman Kiteboarding — HTTP 403
-- kitesurfing · GoKite Cabarete — HTTP 403
-- windsurfing-and-wing-foil · HST Windsurfing & Kitesurfing School — HTTP 403
-- windsurfing-and-wing-foil · Action Sports Maui — HTTP 403
 - windsurfing-and-wing-foil · Naxos Surf Club — HTTP 403
 - ski-touring-and-splitboard · American Avalanche Institute courses — HTTP 403
+- ski-touring-and-splitboard · Lyngen Outdoor Center — HTTP 429
 - photography · London College of Communication (UAL) — HTTP 403
 - photography · Central Saint Martins (UAL) — HTTP 403
-- jewelry-and-goldsmithing · Le Arti Orafe Jewellery School (LAO) — HTTP 403
-- jewelry-and-goldsmithing · Complete Stone Setting Course — HTTP 403
-- jewelry-and-goldsmithing · Introduction to Rhino3D for Goldsmithing (CAD.WE1) — HTTP 403
-- jewelry-and-goldsmithing · Le Arti Orafe Jewellery School (LAO) — HTTP 403
-- jewelry-and-goldsmithing · Alchimia Contemporary Jewellery School — HTTP 403
-- wine-and-sommellerie · L'Ecole du Vin de Bordeaux (CIVB) — HTTP 403
-- wine-and-sommellerie · Institute of Masters of Wine — HTTP 403
+- italian-cuisine-and-pasta · Giuliano Hazan's Veneto Cooking School — HTTP 401
+- oaxacan-and-mexican-cuisine · Casa Crespo Cooking Classes — HTTP 401
+- oaxacan-and-mexican-cuisine · El Sabor Zapoteco (Teotitlan del Valle) — HTTP 429
 - wine-and-sommellerie · UC Davis Department of Viticulture & Enology — HTTP 403
+- coffee-and-barista · Genovese Coffee (SCA Barista Skills) — HTTP 403
 - mixology-and-bartending · European Bartender School London — HTTP 403
-- wildlife-photography · Paul Goldstein Photo Safaris / Kicheche Camps — HTTP 403
+- yacht-crew-and-stcw · UKSA (United Kingdom Sailing Academy), Cowes — HTTP 401
 - wildlife-photography · Falmouth University — HTTP 403
-- levantine-and-middle-eastern-cuisine · Beit Sitti — HTTP 403
-- fish-and-seafood · Artisan Culinary School — HTTP 403
-- surfing · Save The Waves on the Ericeira World Surfing Reserve — HTTP 403
-- chef-at-sea · Dockwalk — yacht crew recruitment agencies in Palma — HTTP 202
+- greek-cuisine · Irini Tzortzoglou, Crete Food & Culture Journey — HTTP 401
+- nicoise-and-provencal-cuisine · Les Petits Farcis — HTTP 403
 - italian-cuisine-and-pasta · Emilia-Romagna, Piedmont, Lombardy, Veneto, Province of Trento, Tuscany, Marche and Lazio — HTTP 202
 
 
@@ -104,12 +151,14 @@ These answered with a 401, 403, 429 or 451 — a firewall refusing a script, not
 
 Informational, never escalated. A rejected place going offline is usually the reason it was rejected. What would matter here is the opposite — one coming back — and no status code can tell you that.
 
+- chocolate-and-confectionery · Cacao Barry Chocolate Academy — URLError: <urlopen error timed out>
+- italian-cuisine-and-pasta · Forlimpopoli (Emilia-Romagna), as a place on this page — HTTP 403
 - coffee-and-barista · Yirgacheffe / Addis Ababa, as a place on this page — HTTP 403
 - coffee-and-barista · Coffee Craft Academy — URLError: <urlopen error [Errno -2] Name or service not known>
 - mixology-and-bartending · Havana, as a place on this page — URLError: <urlopen error [Errno 111] Connection refused>
 - mixology-and-bartending · European Bartender School New York — HTTP 403
-- modern-new-technique-cuisine · Espai Sucre — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'espaisucre.com'. (_ssl.c:1011)>
-- modern-new-technique-cuisine · Modernist Cuisine Lab (Nathan Myhrvold) — HTTP 403
+- modern-new-technique-cuisine · Espai Sucre — URLError: <urlopen error timed out>
+- modern-new-technique-cuisine · Disfrutar — URLError: <urlopen error timed out>
 
 ## Claims with nothing to verify against
 
@@ -122,12 +171,14 @@ These resolve, and that is all we know: no `verify` strings, so the page could h
 - hatha-and-vinyasa-yoga · Rishikesh · Yoga Niketan Ashram
 - hatha-and-vinyasa-yoga · Mysore · Indea Yoga
 - hatha-and-vinyasa-yoga · Mysore · Sthalam 8 Ashtanga Yoga Vedanta Centre
+- hatha-and-vinyasa-yoga · Ubud, Bali · The Yoga Barn
 - hatha-and-vinyasa-yoga · Ubud, Bali · Radiantly Alive
 - hatha-and-vinyasa-yoga · Ubud, Bali · Ubud Yoga Centre
 - hatha-and-vinyasa-yoga · Encinitas, California · Soul of Yoga
 - ashtanga-yoga · Mysore (Gokulam) · Sharath Yoga Centre (SYC)
 - ashtanga-yoga · Mysore (Gokulam) · K. Pattabhi Jois Ashtanga Yoga Shala (Saraswathi Jois)
 - ashtanga-yoga · Mysore (Gokulam) · Sthalam 8 Ashtanga Yoga Vedanta Centre
+- ashtanga-yoga · London · Stillpoint Yoga London
 - ashtanga-yoga · London · Astanga Yoga London (AYL)
 - ashtanga-yoga · London · Yoga Place
 - ashtanga-yoga · New York City · Ashtanga Yoga New York (Eddie Stern)
@@ -139,6 +190,7 @@ These resolve, and that is all we know: no `verify` strings, so the page could h
 - vipassana-and-meditation · Yangon · International Meditation Centre (U Ba Khin tradition)
 - vipassana-and-meditation · Chiang Mai · Wat Ram Poeng (Tapotaram) Northern Insight Meditation Centre
 - vipassana-and-meditation · Chiang Mai · Wat Suan Dok (Monk Chat / meditation retreats)
+- vipassana-and-meditation · Barre, Massachusetts · Insight Meditation Society (IMS)
 - vipassana-and-meditation · Barre, Massachusetts · Barre Center for Buddhist Studies
 - sound-healing · Kathmandu (Budhanilkantha) · Pragya Yoga School
 - sound-healing · Kathmandu (Budhanilkantha) · 4 Days / 20 Hours Basic Level Singing Bowl Sound Healing Training
@@ -148,6 +200,7 @@ These resolve, and that is all we know: no `verify` strings, so the page could h
 - sound-healing · San Francisco / Bay Area · Globe Institute - Sound Healing Center (Sausalito)
 - sound-healing · San Francisco / Bay Area · California Institute of Integral Studies (sound-related programs)
 - sound-healing · England · The College of Sound Healing
+- sound-healing · England · British Academy of Sound Therapy
 - thai-massage · Chiang Mai · Old Medicine Hospital Thai Massage School Shivagakomarpaj (OMH)
 - thai-massage · Chiang Mai · Introduction to Thai Massage
 - thai-massage · Chiang Mai · One Day Drop-In Pass
@@ -171,9 +224,5 @@ These resolve, and that is all we know: no `verify` strings, so the page could h
 - freediving · Kalamata & the Mani · Kalamata Freedivers
 - spearfishing · Antibes, Côte d'Azur · CREPS PACA (Antibes)
 - spearfishing · Côte d'Azur (Cassis to Antibes) · FFESSM-affiliated pêche sous-marine clubs (Côte d'Azur)
-- spearfishing · Côte d'Azur (Cassis to Antibes) · Estérel Sea School
-- spearfishing · Kona, Big Island · Kona Freedivers
-- spearfishing · Kona, Big Island · Top Shot Spearfishing
-- spearfishing · Cabo San Lucas / Sea of Cortez · Spearfishing Baja (Cabo San Lucas)
 
-_313 in total._
+_327 in total._
