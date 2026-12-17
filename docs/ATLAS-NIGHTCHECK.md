@@ -1,6 +1,6 @@
 # Atlas night check
 
-_2026-12-16 — 582 published claims re-read against the pages they came from, across 55 open crafts._
+_2026-12-17 — 582 published claims re-read against the pages they came from, across 55 open crafts._
 
 This file is written by `scripts/night-check.py`. It is **not a check** in the sense rule 10 means: no name, no visit, no judgement. It is a machine noticing that a page moved. Nothing here has been changed on the site — that is Arnaud's call, every time.
 
@@ -14,6 +14,8 @@ Three nights is past a bad evening. Re-verify by hand and either re-date the ent
   - page no longer says: 165 € par personne; à La Fenière, avec Nadia Sammut
 - **kitesurfing · the IKO Kiteboarder levels** — https://d8.ikointl.com/courses
   - page no longer says: Kiteboarder; Instructor
+- **kitesurfing · the IKO Kiteboarder levels — Level 1 — Discovery** — https://d8.ikointl.com/course/kiteboarder/discovery
+  - page no longer says: SEA (Spot, Environment, Activity) assessment; Self-land
 - **kitesurfing · the IKO Kiteboarder levels — Level 2 — Intermediate** — https://d8.ikointl.com/course/kiteboarder/intermediate
   - page no longer says: Body-drag upwind & Board Recovery; Waterstart
 - **kitesurfing · the IKO Kiteboarder levels — Level 3 — Independent** — https://d8.ikointl.com/course/kiteboarder/independent
@@ -39,80 +41,100 @@ _none._
 
 Timed out, no DNS, or the connection was refused. Nothing came back, so there is nothing here about the school: the runner's own network fails this way, and has. Never escalated, never a reason to take an entry down. Open one in a browser — that is the only thing that settles it.
 
-- hatha-and-vinyasa-yoga · Parmarth School of Yoga (Parmarth Niketan Ashram) — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+- hatha-and-vinyasa-yoga · Parmarth School of Yoga (Parmarth Niketan Ashram) — 2 nights — URLError: <urlopen error [Errno 101] Network is unreachable>
   - https://courses.parmarth.org/
-- hatha-and-vinyasa-yoga · Yoga Therapy: Diabetes (residential short course) — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+- hatha-and-vinyasa-yoga · Yoga Therapy: Diabetes (residential short course) — 2 nights — URLError: <urlopen error [Errno 101] Network is unreachable>
   - https://courses.parmarth.org/
-- hatha-and-vinyasa-yoga · Rishikesh Yog Peeth — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+- hatha-and-vinyasa-yoga · Rishikesh Yog Peeth — 2 nights — URLError: <urlopen error [Errno 101] Network is unreachable>
   - https://www.rishikeshyogpeeth.com/
-- hatha-and-vinyasa-yoga · Yoga Niketan Ashram — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+- hatha-and-vinyasa-yoga · Yoga Niketan Ashram — 2 nights — URLError: <urlopen error [Errno 101] Network is unreachable>
   - https://www.yoganiketanashram.org/
-- hatha-and-vinyasa-yoga · Indea Yoga — 1 night — URLError: <urlopen error timed out>
+- hatha-and-vinyasa-yoga · Indea Yoga — 2 nights — URLError: <urlopen error timed out>
   - https://indeayoga.com/
-- sound-healing · Himalayan Yoga Academy / Himalayan Yoga Nepal — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+- sound-healing · Himalayan Yoga Academy / Himalayan Yoga Nepal — 2 nights — URLError: <urlopen error [Errno 101] Network is unreachable>
   - https://himalayanyoganepal.com/
-- freediving · Y-40 Deep Joy (Montegrotto Terme) — 1 night — URLError: <urlopen error timed out>
-  - https://www.y-40.com/
-- windsurfing-and-wing-foil · Karpathos Surf Club — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+- sailing-and-yachtmaster · Auckland Sailing School — 1 night — URLError: <urlopen error timed out>
+  - https://aucklandsailingschool.com/
+- surfing · Ericeira Surf Camp — 1 night — URLError: <urlopen error timed out>
+  - https://ericeirasurfcamp.com/
+- windsurfing-and-wing-foil · ION Club Karpathos — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://www.ion-club.net/karpathos/
+- windsurfing-and-wing-foil · Beginner Windsurf Course / Lessons — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://www.ion-club.net/karpathos/windsurf-lessons/
+- windsurfing-and-wing-foil · ION Club Tarifa — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://www.ion-club.net/tarifa/
+- windsurfing-and-wing-foil · ION Club Sicily — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://www.ion-club.net/sicily/
+- windsurfing-and-wing-foil · ION Club Dahab — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://www.ion-club.net/dahab/windsurf-rental/
+- windsurfing-and-wing-foil · Karpathos Surf Club — 2 nights — URLError: <urlopen error [Errno 101] Network is unreachable>
   - https://karpathosurf.com/
-- safari-and-wildlife-guiding · Nature Guide Training (NGT) — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+- safari-and-wildlife-guiding · Nature Guide Training (NGT) — 2 nights — URLError: <urlopen error [Errno 101] Network is unreachable>
   - https://www.natureguidetraining.com/our-courses/fgasa-field-guide-nqf2-course/
-- jewelry-and-goldsmithing · Indian Institute of Gems & Jewellery (IIGJ Jaipur) — 1 night — URLError: <urlopen error timed out>
+- safari-and-wildlife-guiding · Bhejane Nature Training — 1 night — URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+  - https://www.bhejanenaturetraining.com/
+- jewelry-and-goldsmithing · Goldschmiedeschule mit Uhrmacherschule Pforzheim — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+  - https://goldschmiedeschule.de/
+- jewelry-and-goldsmithing · Hochschule Pforzheim (Jewellery & Objects of Daily Use) — 1 night — URLError: <urlopen error timed out>
+  - https://designpf.hs-pforzheim.de/en/ba_jewellery_design
+- jewelry-and-goldsmithing · Indian Institute of Gems & Jewellery (IIGJ Jaipur) — 2 nights — URLError: <urlopen error timed out>
   - https://iigj.org/institutes/jaipur-institute/
-- french-pastry-and-patisserie · Escola de Pastisseria del Gremi de Barcelona (EPGB) — 1 night — URLError: <urlopen error timed out>
-  - https://www.escoladepastisseria.cat/xef-de-pastisseria/
-- chocolate-and-confectionery · Callebaut Chocolate Academy (Wieze) — 1 night — URLError: <urlopen error timed out>
+- bread-and-boulangerie · École de Boulangerie et de Pâtisserie de Paris (EBP) — 1 night — URLError: <urlopen error timed out>
+  - https://www.ebp-paris.com/formations/cap-boulangerie/
+- bread-and-boulangerie · Fondamentaux Short Course (Boulangerie) — 1 night — URLError: <urlopen error timed out>
+  - https://www.ebp-paris.com/en/courses/initiation/
+- chocolate-and-confectionery · Callebaut Chocolate Academy (Wieze) — 2 nights — URLError: <urlopen error timed out>
   - https://www.callebaut.com/en/callebaut-chocolate-academy/courses/in-person-courses/chocolate-fundamentals-1
-- chocolate-and-confectionery · Callebaut Chocolate Academy Paris — 1 night — URLError: <urlopen error timed out>
+- chocolate-and-confectionery · Callebaut Chocolate Academy Paris — 2 nights — URLError: <urlopen error timed out>
   - https://www.callebaut.com/en/callebaut-chocolate-academy/locations/france-paris
-- coffee-and-barista · African Coffee Campus — 14 nights — URLError: <urlopen error [Errno -2] Name or service not known>
+- coffee-and-barista · African Coffee Campus — 15 nights — URLError: <urlopen error [Errno -2] Name or service not known>
   - https://africancoffeecampus.ambrellaluxurysafaris.com/
-- mixology-and-bartending · Asociacion de Cantineros de Cuba (Cuban Bartenders Association) / Havana Club Rum Museum (Museo del Ron) — 71 nights — URLError: <urlopen error timed out>
+- mixology-and-bartending · Asociacion de Cantineros de Cuba (Cuban Bartenders Association) / Havana Club Rum Museum (Museo del Ron) — 72 nights — URLError: <urlopen error [Errno 111] Connection refused>
   - https://cantineroscuba.org.cu/
-- mixology-and-bartending · Cocktail-making workshop — 71 nights — URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
+- mixology-and-bartending · Cocktail-making workshop — 72 nights — URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
   - https://www.havanaclubmuseum.com/en/experiences/
-- ayurvedic-cooking · Ayuskama Rishikesh — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+- ayurvedic-cooking · Ayuskama Rishikesh — 2 nights — URLError: <urlopen error [Errno 101] Network is unreachable>
   - https://ayuskamarishikesh.com/product/ayurveda-nutrition-cooking-course-1-week-rishikesh-india/
-- south-indian-cuisine · The Pimenta (Haritha Farms) — 1 night — URLError: <urlopen error timed out>
+- south-indian-cuisine · The Pimenta (Haritha Farms) — 2 nights — URLError: <urlopen error timed out>
   - https://www.thepimenta.com/cooking
-- foraging-and-wild-food · Wood*ing Wild Food Lab — 1 night — URLError: <urlopen error timed out>
-  - https://wood-ing.org/prodotto/foraging-academy/
-- spanish-cuisine-tapas-and-rice · Annie B's Spanish Kitchen — 1 night — URLError: <urlopen error timed out>
+- spanish-cuisine-tapas-and-rice · Annie B's Spanish Kitchen — 2 nights — URLError: <urlopen error timed out>
   - https://anniebspain.com/courses/spanish-cooking/
-- modern-new-technique-cuisine · Category: Literature Member since: 2008 — 3 nights — RemoteDisconnected: Remote end closed connection without response
+- french-pastry-and-patisserie · the CAP Pâtissier, the French state diploma — Bloc 1 — Petits fours et gâteaux de voyage — 1 night — IncompleteRead: IncompleteRead(261043 bytes read)
+  - https://www.francecompetences.fr/recherche/rncp/38765/
+- thai-massage · UNESCO's Memory of the World entry for the Epigraphic Archives of Wat Pho — 1 night — RemoteDisconnected: Remote end closed connection without response
+  - https://www.unesco.org/en/memory-world/epigraphic-archives-wat-pho
+- modern-new-technique-cuisine · As a Creative City of Literature, Melbourne — 2 nights — RemoteDisconnected: Remote end closed connection without response
   - https://www.unesco.org/en/creative-cities/melbourne
-- modern-new-technique-cuisine · As a Creative City of Literature, Melbourne — 1 night — RemoteDisconnected: Remote end closed connection without response
-  - https://www.unesco.org/en/creative-cities/melbourne
-- thai-cuisine · Ratchaprasong shopping district — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+- thai-cuisine · Ratchaprasong shopping district — 2 nights — URLError: <urlopen error [Errno 101] Network is unreachable>
   - https://www.tatnews.org/2017/06/visitors-bangkok-invited-take-shrine-culture-walk-ratchaprasong/
-- thai-cuisine · discover eight revered Hindu shrines — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+- thai-cuisine · discover eight revered Hindu shrines — 2 nights — URLError: <urlopen error [Errno 101] Network is unreachable>
   - https://www.tatnews.org/2017/06/visitors-bangkok-invited-take-shrine-culture-walk-ratchaprasong/
-- thai-cuisine · The Erawan Shrine, built in 1958 — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+- thai-cuisine · The Erawan Shrine, built in 1958 — 2 nights — URLError: <urlopen error [Errno 101] Network is unreachable>
   - https://www.tatnews.org/2017/06/visitors-bangkok-invited-take-shrine-culture-walk-ratchaprasong/
-- thai-cuisine · people circle the shrine for luck and leave offerings of incense and candles — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+- thai-cuisine · people circle the shrine for luck and leave offerings of incense and candles — 2 nights — URLError: <urlopen error [Errno 101] Network is unreachable>
   - https://www.tatnews.org/2017/06/visitors-bangkok-invited-take-shrine-culture-walk-ratchaprasong/
-- thai-cuisine · Enjoying pride of place in front of the CentralWorld shopping complex, the much-loved elephant-headed god Ganesh is visited in the early hours of the morning by revellers and devotees who bring huge amounts of fruit, garlands, sesame cakes and milk — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+- thai-cuisine · Enjoying pride of place in front of the CentralWorld shopping complex, the much-loved elephant-headed god Ganesh is visited in the early hours of the morning by revellers and devotees who bring huge amounts of fruit, garlands, sesame cakes and milk — 2 nights — URLError: <urlopen error [Errno 101] Network is unreachable>
   - https://www.tatnews.org/2014/11/eat-shop-love-pray-at-bangkoks-ratchaprasong/
-- thai-cuisine · take the MRT Blue Line — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+- thai-cuisine · take the MRT Blue Line — 2 nights — URLError: <urlopen error [Errno 101] Network is unreachable>
   - https://www.tatnews.org/2024/06/exploring-bangkoks-old-city-and-yaowarat-is-super-easy-with-mrt-blue-line/
-- thai-cuisine · the Wat Mangkon MRT Station on Charoen Krung Road is in the heart of Chinatown — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+- thai-cuisine · the Wat Mangkon MRT Station on Charoen Krung Road is in the heart of Chinatown — 2 nights — URLError: <urlopen error [Errno 101] Network is unreachable>
   - https://www.tatnews.org/2024/06/exploring-bangkoks-old-city-and-yaowarat-is-super-easy-with-mrt-blue-line/
-- thai-cuisine · street-side food including dim sum, noodles, omelettes and much more — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+- thai-cuisine · street-side food including dim sum, noodles, omelettes and much more — 2 nights — URLError: <urlopen error [Errno 101] Network is unreachable>
   - https://www.tatnews.org/2024/06/exploring-bangkoks-old-city-and-yaowarat-is-super-easy-with-mrt-blue-line/
-- thai-cuisine · on offer during the evening. Yaowarat Road — 1 night — URLError: <urlopen error [Errno 101] Network is unreachable>
+- thai-cuisine · on offer during the evening. Yaowarat Road — 2 nights — URLError: <urlopen error [Errno 101] Network is unreachable>
   - https://www.tatnews.org/2024/06/exploring-bangkoks-old-city-and-yaowarat-is-super-easy-with-mrt-blue-line/
 
 ## Their certificate does not match — an editorial call, not a death
 
 The server answered; its certificate is issued for another name, so a visitor meets a full-page browser warning before they meet the school. The door is open and the sign on it is broken. Whether an entry can stand behind a wall a reader has to click through is a judgement with a name on it, and it is not this script's.
 
-- **peruvian-cuisine · Le Cordon Bleu Perú** — 20 nights — https://cursoslibrespec.ilcb.edu.pe/diploma-en-gastronomia-peruana/
+- **peruvian-cuisine · Le Cordon Bleu Perú** — 21 nights — https://cursoslibrespec.ilcb.edu.pe/diploma-en-gastronomia-peruana/
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
-- **wine-and-sommellerie · the Union des Grands Crus de Bordeaux on its members and En Primeur Week** — 38 nights — https://www.ugcb.net/en
+- **wine-and-sommellerie · the Union des Grands Crus de Bordeaux on its members and En Primeur Week** — 39 nights — https://www.ugcb.net/en
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.ugcb.net'. (_ssl.c:1011)>
-- **perfumery · Musée International de la Parfumerie** — 92 nights — https://www.museesdegrasse.com/mip/presentation
+- **perfumery · Musée International de la Parfumerie** — 93 nights — https://www.museesdegrasse.com/mip/presentation
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
-- **perfumery · Un conservatoire de plantes à parfum** — 92 nights — https://www.museesdegrasse.com/mip/presentation
+- **perfumery · Un conservatoire de plantes à parfum** — 93 nights — https://www.museesdegrasse.com/mip/presentation
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
 
 ## Back to normal
@@ -137,12 +159,10 @@ These answered with a 401, 403, 429 or 451 — a firewall refusing a script, not
 - oaxacan-and-mexican-cuisine · Casa Crespo Cooking Classes — HTTP 401
 - oaxacan-and-mexican-cuisine · El Sabor Zapoteco (Teotitlan del Valle) — HTTP 429
 - wine-and-sommellerie · UC Davis Department of Viticulture & Enology — HTTP 403
-- coffee-and-barista · Genovese Coffee (SCA Barista Skills) — HTTP 403
 - mixology-and-bartending · European Bartender School London — HTTP 403
 - yacht-crew-and-stcw · UKSA (United Kingdom Sailing Academy), Cowes — HTTP 401
 - wildlife-photography · Falmouth University — HTTP 403
 - greek-cuisine · Irini Tzortzoglou, Crete Food & Culture Journey — HTTP 401
-- nicoise-and-provencal-cuisine · Les Petits Farcis — HTTP 403
 - italian-cuisine-and-pasta · Emilia-Romagna, Piedmont, Lombardy, Veneto, Province of Trento, Tuscany, Marche and Lazio — HTTP 202
 
 
@@ -157,7 +177,7 @@ Informational, never escalated. A rejected place going offline is usually the re
 - coffee-and-barista · Coffee Craft Academy — URLError: <urlopen error [Errno -2] Name or service not known>
 - mixology-and-bartending · Havana, as a place on this page — URLError: <urlopen error [Errno 111] Connection refused>
 - mixology-and-bartending · European Bartender School New York — HTTP 403
-- modern-new-technique-cuisine · Espai Sucre — URLError: <urlopen error timed out>
+- modern-new-technique-cuisine · Espai Sucre — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'espaisucre.com'. (_ssl.c:1011)>
 - modern-new-technique-cuisine · Disfrutar — URLError: <urlopen error timed out>
 
 ## Claims with nothing to verify against
@@ -225,4 +245,4 @@ These resolve, and that is all we know: no `verify` strings, so the page could h
 - spearfishing · Antibes, Côte d'Azur · CREPS PACA (Antibes)
 - spearfishing · Côte d'Azur (Cassis to Antibes) · FFESSM-affiliated pêche sous-marine clubs (Côte d'Azur)
 
-_327 in total._
+_329 in total._
