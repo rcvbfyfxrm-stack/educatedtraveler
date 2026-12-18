@@ -94,34 +94,6 @@
       "photoWeWouldAskFor": "The photograph of the jars on the linen, from the top of your fermentation page."
     },
     {
-      "id": "cheese-affinage--ambierle-mons",
-      "craft": "Cheese and affinage",
-      "place": "Ambierle, France",
-      "school": "Mons Formation",
-      "teacher": "Laurent Mons",
-      "weWouldPublish": [
-        "A training centre created in 2001, directed by Laurent Mons, running four- and five-day professional courses in cheese retail and affinage.",
-        "The affinage teaching happens in the working maturing cellars of Mons Fromager-Affineur, alongside the staff.",
-        "An anglophone partner co-teaches the professional courses in English."
-      ],
-      "weCouldNotAnswer": [
-        "What are the 2026 and 2027 dates? The calendar page we could read still lists sessions from 2020.",
-        "What does a course cost, and how many places are there?",
-        "How should we name the anglophone co-teacher — we have only a first name and will not invent a surname."
-      ],
-      "sources": [
-        {
-          "what": "Mons Formation's own site",
-          "url": "https://www.mons-formation.com/?lang=en",
-          "read": "10 September 2026"
-        }
-      ],
-      "validated": {
-        "on": false
-      },
-      "photoWeWouldAskFor": "The black-and-white portrait from the top of your site. If that is Laurent Mons, we would like to say so underneath it."
-    },
-    {
       "id": "mixology-and-bartending--madrid-house-of-mixology",
       "craft": "Mixology & Bartending",
       "place": "Madrid, Spain",
@@ -656,6 +628,45 @@
       "why": "Two days is below the shortest official ladder (7-21 days, Foundation) and the fit checklist forbids an off-spectrum duration as a primary offer. Worse than the length: they name no teacher - their own wording is 'professional Japanese chefs with interpreter support' - and they describe themselves as a culinary school FOR FOREIGNERS, leading on a certification seal. Tokyo's fish craft lives at Toyosu and behind a counter. The credential is the product here, and that is the DNA test failing, not a gap in our research.",
       "keptBecause": "Recorded rather than deleted. The course is real and it is the only open door to the Tsumoto method we have found. If ikejime ever needs a school-led entry rather than a week, start here and re-read it.",
       "sent": null
+    },
+    {
+      "id": "cheese-affinage--ambierle-mons",
+      "school": "Mons Formation",
+      "craft": "Cheese and affinage",
+      "place": "Ambierle, France",
+      "on": "18 December 2026",
+      "by": "Arnaud",
+      "why": "Declined by the school, Camille's reply, Dec 2026: Mons Formation asked not to be on the Atlas. The place left the map the same day.",
+      "keptBecause": "Recorded rather than deleted: the candidate as it stood, word for word, is in `record`.",
+      "sent": null,
+      "record": {
+        "id": "cheese-affinage--ambierle-mons",
+        "craft": "Cheese and affinage",
+        "place": "Ambierle, France",
+        "school": "Mons Formation",
+        "teacher": "Laurent Mons",
+        "weWouldPublish": [
+          "A training centre created in 2001, directed by Laurent Mons, running four- and five-day professional courses in cheese retail and affinage.",
+          "The affinage teaching happens in the working maturing cellars of Mons Fromager-Affineur, alongside the staff.",
+          "An anglophone partner co-teaches the professional courses in English."
+        ],
+        "weCouldNotAnswer": [
+          "What are the 2026 and 2027 dates? The calendar page we could read still lists sessions from 2020.",
+          "What does a course cost, and how many places are there?",
+          "How should we name the anglophone co-teacher — we have only a first name and will not invent a surname."
+        ],
+        "sources": [
+          {
+            "what": "Mons Formation's own site",
+            "url": "https://www.mons-formation.com/?lang=en",
+            "read": "10 September 2026"
+          }
+        ],
+        "validated": {
+          "on": false
+        },
+        "photoWeWouldAskFor": "The black-and-white portrait from the top of your site. If that is Laurent Mons, we would like to say so underneath it."
+      }
     }
   ]
 }

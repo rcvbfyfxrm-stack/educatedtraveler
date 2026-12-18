@@ -49,7 +49,8 @@
     "peruvian-cuisine--cusco.html",
     "peruvian-cuisine--arequipa.html",
     "sake-and-sommellerie-of-sake--nada-kobe-hyogo.html",
-    "greek-cuisine--crete.html"
+    "greek-cuisine--crete.html",
+    "cheese-and-fermentation--ambierle-loire.html"
   ],
   "pinnedOpen": [
     "oaxacan-and-mexican-cuisine",
@@ -1554,7 +1555,6 @@
     "classical-french-cuisine--paris": "Learn the stocks, sauces and knife work every French kitchen is built on, full-time, from sixteen weeks to nine months.",
     "classical-french-cuisine--hyde-park-new-york": "Learn bistro soups and stews, omelets, gratins and savoury tarts, about five hours a day with your own hands.",
     "cheese-and-fermentation--poligny-jura": "Learn to make soft, pressed and blue cheeses from raw milk, in groups of six to twelve, in French.",
-    "cheese-and-fermentation--ambierle-loire": "Learn to turn, brush, rub and wash rinds by hand, and to set a cave for each kind of cheese.",
     "thai-cuisine--bangkok": "Learn more than two hundred Thai recipes, regional and royal, each one cooked with your own hands, taught in English.",
     "peruvian-cuisine--lima": "Learn the aderezos, the ají bases and the fish work of the Peruvian kitchen, in Spanish with live English translation.",
     "sake-and-sommellerie-of-sake--niigata": "Learn to steam the rice, make koji by hand and build a three-stage mash, about four people at a time.",
@@ -1618,7 +1618,6 @@
     "classical-french-cuisine--paris": "Learn the French classical kitchen from the stocks up, at three of Paris's big schools",
     "classical-french-cuisine--hyde-park-new-york": "Learn the French bistro classics, four days hands-on at the Culinary Institute of America",
     "cheese-and-fermentation--poligny-jura": "Learn to make farm cheese from raw milk, three weeks in a dairy school's hall",
-    "cheese-and-fermentation--ambierle-loire": "Learn to mature cheese, four days in an affineur's caves",
     "thai-cuisine--bangkok": "Learn the whole Thai repertoire, regional and royal, nine months at Le Cordon Bleu Dusit",
     "peruvian-cuisine--lima": "Learn Peruvian cooking from cebiche to pachamanca, in a twelve-month diploma",
     "sake-and-sommellerie-of-sake--niigata": "Learn to brew sake, a week with the brewers in a former school on Sado",
@@ -4579,73 +4578,6 @@
       "checker": "Arnaud Callier",
       "date": "25 November 2026"
     },
-    "cheese-and-fermentation--ambierle-loire": {
-      "text": "The Mons house turned the old Tunnel de la Collonge into its ripening cave; the tacot once ran through it, the little train that linked the villages of the Côte roannaise in the early twentieth century. Vines have shaped the land around Ambierle since medieval times, the Côte roannaise wine won an AOC in 1994, and the commune counts five estates that carry it on, farmed organically or in conversion. The village sits on a promontory at 400 m, north of the Monts de la Madeleine, and depended on the abbey of Cluny for more than 850 years; its fifteenth-century priory church of Saint-Martin has been a listed monument since 1840. The Musée Alice Taverne keeps the rural life of this countryside from 1840 to 1940. Between days in the caves, walk up to la Madone above the village, then take a path back down through the vines.",
-      "sources": [
-        {
-          "url": "https://www.ambierle.fr/un-village-a-decouvrir.html",
-          "what": "La maison Mons, fromager et affineur, a reconverti en cave d'affinage l'ancien tunnel de la Collonge dans lequel circulait le tacot (train reliant les villages de la Côte roannaise au début du XXe siècle).",
-          "read": "25 November 2026"
-        },
-        {
-          "url": "https://www.ambierle.fr/un-village-a-decouvrir.html",
-          "what": "Le vignoble façonne le paysage ambierlois et ce depuis le Moyen Age. Le vin de la Côte roannaise a obtenu en 1994 un AOC.",
-          "read": "25 November 2026"
-        },
-        {
-          "url": "https://www.ambierle.fr/patrimoine-naturel.html",
-          "what": "Actuellement cinq domaines viticoles perpétuent cette tradition, en agriculture biologique (ou en conversion).",
-          "read": "25 November 2026"
-        },
-        {
-          "url": "https://www.ambierle.fr/patrimoine-naturel.html",
-          "what": "Au nord du massif des Monts de la Madeleine, entre plaine et relief",
-          "read": "25 November 2026"
-        },
-        {
-          "url": "https://www.ambierle.fr/patrimoine-naturel.html",
-          "what": "Le village lui-même se situe sur un promontoire à 400 m",
-          "read": "25 November 2026"
-        },
-        {
-          "url": "https://www.ambierle.fr/patrimoine-historique.html",
-          "what": "directement liée à sa dépendance à l'abbaye de Cluny durant plus de 850 ans",
-          "read": "25 November 2026"
-        },
-        {
-          "url": "https://www.ambierle.fr/patrimoine-historique.html",
-          "what": "L'église priorale Saint-Martin",
-          "read": "25 November 2026"
-        },
-        {
-          "url": "https://www.ambierle.fr/patrimoine-historique.html",
-          "what": "fut édifiée durant la seconde moitié du XVe siècle, sous le priorat d'Antoine de Balzac d'Entragues. Elle est classée monument historique depuis 1840.",
-          "read": "25 November 2026"
-        },
-        {
-          "url": "https://www.ambierle.fr/musee.html",
-          "what": "propose sur plus de 1000 m² des collections représentant la vie des campagnes roannaises et foréziennes entre 1840 et 1940.",
-          "read": "25 November 2026"
-        },
-        {
-          "url": "https://www.ambierle.fr/musee.html",
-          "what": "Musée Alice Taverne",
-          "read": "25 November 2026"
-        },
-        {
-          "url": "https://www.ambierle.fr/patrimoine-naturel.html",
-          "what": "le lieu-dit de la Madone, surplombant le bourg, offre un point de vue exceptionnel sur la plaine",
-          "read": "25 November 2026"
-        },
-        {
-          "url": "https://www.ambierle.fr/patrimoine-naturel.html",
-          "what": "De nombreux sentiers à travers vignes, forêts et prairies sillonnent la commune",
-          "read": "25 November 2026"
-        }
-      ],
-      "checker": "Arnaud Callier",
-      "date": "25 November 2026"
-    },
     "cheese-and-fermentation--poligny-jura": {
       "text": "Poligny calls itself the capital of Comté, and the cheese's interprofession, the Comité Interprofessionnel de Gestion du Comté, has its address here. The Maison du Comté stands here too, three separate buildings at 1, rue de la Maison du Comté. The town's second food is its wine: in the heart of the Revermont it grows Chardonnay, Savagnin, Poulsard and Trousseau, and in 1997 it hosted the first Percée du Vin Jaune, for the savagnin wine aged six years and three months in cask. Between days in the school's hall, walk the Parcours de la Tour, ten stops through the historic centre.",
       "sources": [
@@ -6364,6 +6296,210 @@
           },
           "to": "chef-at-sea--antibes",
           "why": "Arnaud, 17 Dec 2026: an Atlas note named OceanWave; \"if it's a school modify what they are saying\". Their Antibes premises became a place, from their own pages, and the line that named Antibes moved into it."
+        }
+      }
+    },
+    "2026-12-18": {
+      "ruling": "take MonS off the Atlas",
+      "by": "Arnaud",
+      "on": "2026-12-18",
+      "why": "Declined by the school, Camille's reply, Dec 2026. Mons Formation, the training centre of the cheese ripener Mons at Saint-Haon-le-Châtel, asked not to be on the Atlas, and Arnaud agreed. Ambierle had no other school, so its address now goes to the Cheese & Affinage page. Mons was also the craft's featured course; no other school has been named in its place.",
+      "schools": [
+        {
+          "craft": "cheese-and-fermentation",
+          "place": "cheese-and-fermentation--ambierle-loire",
+          "record": {
+            "name": "Mons Formation",
+            "url": "https://www.mons-formation.com/en/affinage-en",
+            "course": "The Art & Science of Maturing Cheese (four days)",
+            "blurb": "Mons Formation, the training house of the Mons cheese affineurs, teaches affinage in the maturing caves of the Tunnel de la Collonge at Ambierle, near Roanne: four days of turning, brushing, rubbing and washing rinds by hand, setting a cave for each kind of cheese and costing a cheese's ripening. The English edition is led by Laurent Mons and Emma Young; it also runs in French, Spanish and Portuguese. No date is open yet, and pre-registration is.",
+            "confidence": "high",
+            "facts": {
+              "where": "Ambierle, near Roanne",
+              "length": "4 days",
+              "format": "Hands-on in the maturing caves",
+              "language": "English, French, Spanish or Portuguese, by session",
+              "price": "€2,800",
+              "priceNote": "per person; no date open, pre-registration only; trade experience recommended",
+              "from": [
+                "https://www.mons-formation.com/en/affinage-en",
+                "https://www.mons-formation.com/en/affinage"
+              ],
+              "read": "2026-11-24"
+            },
+            "teachers": {
+              "groups": [
+                [
+                  "The English edition",
+                  [
+                    "Laurent Mons",
+                    "Emma Young"
+                  ]
+                ]
+              ],
+              "from": "https://www.mons-formation.com/en/affinage-en",
+              "read": "2026-11-24"
+            }
+          }
+        }
+      ],
+      "places": {
+        "cheese-and-fermentation--ambierle-loire": {
+          "craft": "cheese-and-fermentation",
+          "redirectsTo": "cheese-and-fermentation",
+          "record": {
+            "place": "Ambierle (near Roanne)",
+            "country": "France",
+            "region": "Western Europe",
+            "role": "scene",
+            "communityRank": 3,
+            "communityLabel": "Strong",
+            "schools": [
+              "Mons Formation"
+            ],
+            "masters": [
+              "Laurent Mons",
+              "Emma Young"
+            ],
+            "badges": [
+              "scene",
+              "school",
+              "master"
+            ],
+            "why": "The Tunnel de la Collonge near Roanne, where the Mons affineurs mature their cheeses and teach affinage in the same caves.",
+            "bestSeason": "Year-round",
+            "level": "Intermediate -> Professional",
+            "id": "cheese-and-fermentation--ambierle-loire",
+            "schoolsInfo": [
+              {
+                "name": "Mons Formation",
+                "url": "https://www.mons-formation.com/en/affinage-en",
+                "course": "The Art & Science of Maturing Cheese (four days)",
+                "blurb": "Mons Formation, the training house of the Mons cheese affineurs, teaches affinage in the maturing caves of the Tunnel de la Collonge at Ambierle, near Roanne: four days of turning, brushing, rubbing and washing rinds by hand, setting a cave for each kind of cheese and costing a cheese's ripening. The English edition is led by Laurent Mons and Emma Young; it also runs in French, Spanish and Portuguese. No date is open yet, and pre-registration is.",
+                "confidence": "high",
+                "facts": {
+                  "where": "Ambierle, near Roanne",
+                  "length": "4 days",
+                  "format": "Hands-on in the maturing caves",
+                  "language": "English, French, Spanish or Portuguese, by session",
+                  "price": "€2,800",
+                  "priceNote": "per person; no date open, pre-registration only; trade experience recommended",
+                  "from": [
+                    "https://www.mons-formation.com/en/affinage-en",
+                    "https://www.mons-formation.com/en/affinage"
+                  ],
+                  "read": "2026-11-24"
+                },
+                "teachers": {
+                  "groups": [
+                    [
+                      "The English edition",
+                      [
+                        "Laurent Mons",
+                        "Emma Young"
+                      ]
+                    ]
+                  ],
+                  "from": "https://www.mons-formation.com/en/affinage-en",
+                  "read": "2026-11-24"
+                }
+              }
+            ],
+            "tripTier": 2,
+            "tripType": "Deep-dive",
+            "tripLength": "four days",
+            "englishTaught": true,
+            "englishBasis": "Mons Formation runs an English edition of its affinage course, led by Laurent Mons and Emma Young."
+          },
+          "lines": {
+            "learnLines": "Learn to turn, brush, rub and wash rinds by hand, and to set a cave for each kind of cheese.",
+            "sayLines": "Learn to mature cheese, four days in an affineur's caves"
+          },
+          "placeIntro": {
+            "text": "The Mons house turned the old Tunnel de la Collonge into its ripening cave; the tacot once ran through it, the little train that linked the villages of the Côte roannaise in the early twentieth century. Vines have shaped the land around Ambierle since medieval times, the Côte roannaise wine won an AOC in 1994, and the commune counts five estates that carry it on, farmed organically or in conversion. The village sits on a promontory at 400 m, north of the Monts de la Madeleine, and depended on the abbey of Cluny for more than 850 years; its fifteenth-century priory church of Saint-Martin has been a listed monument since 1840. The Musée Alice Taverne keeps the rural life of this countryside from 1840 to 1940. Between days in the caves, walk up to la Madone above the village, then take a path back down through the vines.",
+            "sources": [
+              {
+                "url": "https://www.ambierle.fr/un-village-a-decouvrir.html",
+                "what": "La maison Mons, fromager et affineur, a reconverti en cave d'affinage l'ancien tunnel de la Collonge dans lequel circulait le tacot (train reliant les villages de la Côte roannaise au début du XXe siècle).",
+                "read": "25 November 2026"
+              },
+              {
+                "url": "https://www.ambierle.fr/un-village-a-decouvrir.html",
+                "what": "Le vignoble façonne le paysage ambierlois et ce depuis le Moyen Age. Le vin de la Côte roannaise a obtenu en 1994 un AOC.",
+                "read": "25 November 2026"
+              },
+              {
+                "url": "https://www.ambierle.fr/patrimoine-naturel.html",
+                "what": "Actuellement cinq domaines viticoles perpétuent cette tradition, en agriculture biologique (ou en conversion).",
+                "read": "25 November 2026"
+              },
+              {
+                "url": "https://www.ambierle.fr/patrimoine-naturel.html",
+                "what": "Au nord du massif des Monts de la Madeleine, entre plaine et relief",
+                "read": "25 November 2026"
+              },
+              {
+                "url": "https://www.ambierle.fr/patrimoine-naturel.html",
+                "what": "Le village lui-même se situe sur un promontoire à 400 m",
+                "read": "25 November 2026"
+              },
+              {
+                "url": "https://www.ambierle.fr/patrimoine-historique.html",
+                "what": "directement liée à sa dépendance à l'abbaye de Cluny durant plus de 850 ans",
+                "read": "25 November 2026"
+              },
+              {
+                "url": "https://www.ambierle.fr/patrimoine-historique.html",
+                "what": "L'église priorale Saint-Martin",
+                "read": "25 November 2026"
+              },
+              {
+                "url": "https://www.ambierle.fr/patrimoine-historique.html",
+                "what": "fut édifiée durant la seconde moitié du XVe siècle, sous le priorat d'Antoine de Balzac d'Entragues. Elle est classée monument historique depuis 1840.",
+                "read": "25 November 2026"
+              },
+              {
+                "url": "https://www.ambierle.fr/musee.html",
+                "what": "propose sur plus de 1000 m² des collections représentant la vie des campagnes roannaises et foréziennes entre 1840 et 1940.",
+                "read": "25 November 2026"
+              },
+              {
+                "url": "https://www.ambierle.fr/musee.html",
+                "what": "Musée Alice Taverne",
+                "read": "25 November 2026"
+              },
+              {
+                "url": "https://www.ambierle.fr/patrimoine-naturel.html",
+                "what": "le lieu-dit de la Madone, surplombant le bourg, offre un point de vue exceptionnel sur la plaine",
+                "read": "25 November 2026"
+              },
+              {
+                "url": "https://www.ambierle.fr/patrimoine-naturel.html",
+                "what": "De nombreux sentiers à travers vignes, forêts et prairies sillonnent la commune",
+                "read": "25 November 2026"
+              }
+            ],
+            "checker": "Arnaud Callier",
+            "date": "25 November 2026"
+          }
+        }
+      },
+      "featured": {
+        "cheese-and-fermentation": {
+          "id": "cheese-and-fermentation--ambierle-loire",
+          "place": "Ambierle (near Roanne)",
+          "country": "France",
+          "school": "Mons Formation",
+          "url": "https://www.mons-formation.com/en/affinage-en",
+          "course": "The Art & Science of Maturing Cheese (four days)",
+          "description": "Four days in the Mons maturing caves at the Tunnel de la Collonge: turning, brushing, rubbing and washing rinds, flipping cheeses on the boards, setting temperature and humidity for each kind of cheese, tasting, and costing a cheese's affinage. No date is open yet; pre-registration only.",
+          "duration": "4 days",
+          "format": "In person, hands-on in the maturing caves",
+          "certification": "Mons Formation course",
+          "fitsBecause": "Affinage taught where it is done, with your hands in the rinds of a working affineur's caves.",
+          "sessions": [],
+          "priceNote": "€2,800",
+          "confidence": "high"
         }
       }
     }

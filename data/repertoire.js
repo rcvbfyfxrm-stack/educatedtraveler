@@ -21890,70 +21890,6 @@ window.ET_ATLAS = {
           "instructionLanguage": "French"
         },
         {
-          "place": "Ambierle (near Roanne)",
-          "country": "France",
-          "region": "Western Europe",
-          "role": "scene",
-          "communityRank": 3,
-          "communityLabel": "Strong",
-          "schools": [
-            "Mons Formation"
-          ],
-          "masters": [
-            "Laurent Mons",
-            "Emma Young"
-          ],
-          "badges": [
-            "scene",
-            "school",
-            "master"
-          ],
-          "why": "The Tunnel de la Collonge near Roanne, where the Mons affineurs mature their cheeses and teach affinage in the same caves.",
-          "bestSeason": "Year-round",
-          "level": "Intermediate -> Professional",
-          "id": "cheese-and-fermentation--ambierle-loire",
-          "schoolsInfo": [
-            {
-              "name": "Mons Formation",
-              "url": "https://www.mons-formation.com/en/affinage-en",
-              "course": "The Art & Science of Maturing Cheese (four days)",
-              "blurb": "Mons Formation, the training house of the Mons cheese affineurs, teaches affinage in the maturing caves of the Tunnel de la Collonge at Ambierle, near Roanne: four days of turning, brushing, rubbing and washing rinds by hand, setting a cave for each kind of cheese and costing a cheese's ripening. The English edition is led by Laurent Mons and Emma Young; it also runs in French, Spanish and Portuguese. No date is open yet, and pre-registration is.",
-              "confidence": "high",
-              "facts": {
-                "where": "Ambierle, near Roanne",
-                "length": "4 days",
-                "format": "Hands-on in the maturing caves",
-                "language": "English, French, Spanish or Portuguese, by session",
-                "price": "€2,800",
-                "priceNote": "per person; no date open, pre-registration only; trade experience recommended",
-                "from": [
-                  "https://www.mons-formation.com/en/affinage-en",
-                  "https://www.mons-formation.com/en/affinage"
-                ],
-                "read": "2026-11-24"
-              },
-              "teachers": {
-                "groups": [
-                  [
-                    "The English edition",
-                    [
-                      "Laurent Mons",
-                      "Emma Young"
-                    ]
-                  ]
-                ],
-                "from": "https://www.mons-formation.com/en/affinage-en",
-                "read": "2026-11-24"
-              }
-            }
-          ],
-          "tripTier": 2,
-          "tripType": "Deep-dive",
-          "tripLength": "four days",
-          "englishTaught": true,
-          "englishBasis": "Mons Formation runs an English edition of its affinage course, led by Laurent Mons and Emma Young."
-        },
-        {
           "place": "Cilento",
           "country": "Italy",
           "region": "Mediterranean",
@@ -22038,23 +21974,7 @@ window.ET_ATLAS = {
         }
       ],
       "id": "cheese-and-fermentation",
-      "certShort": "ENIL",
-      "featured": {
-        "id": "cheese-and-fermentation--ambierle-loire",
-        "place": "Ambierle (near Roanne)",
-        "country": "France",
-        "school": "Mons Formation",
-        "url": "https://www.mons-formation.com/en/affinage-en",
-        "course": "The Art & Science of Maturing Cheese (four days)",
-        "description": "Four days in the Mons maturing caves at the Tunnel de la Collonge: turning, brushing, rubbing and washing rinds, flipping cheeses on the boards, setting temperature and humidity for each kind of cheese, tasting, and costing a cheese's affinage. No date is open yet; pre-registration only.",
-        "duration": "4 days",
-        "format": "In person, hands-on in the maturing caves",
-        "certification": "Mons Formation course",
-        "fitsBecause": "Affinage taught where it is done, with your hands in the rinds of a working affineur's caves.",
-        "sessions": [],
-        "priceNote": "€2,800",
-        "confidence": "high"
-      }
+      "certShort": "ENIL"
     },
     {
       "discipline": "Fermentation",
