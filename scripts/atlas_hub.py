@@ -1120,17 +1120,19 @@ def retreat_row(items):
     card is the place's `retreat.line`, which the build only accepts beside a quote for
     stay, meals and rest from the school's own page.
 
-    items: [{href, craft, place, line, length}] in display order."""
+    items: [{href, skill, place, line, length}] in display order. Each card leads with the
+    ONE skill the week teaches (Arnaud, 18 Dec 2026: "retreat that are one niche skill
+    related to cooking"); the craft is on the page it opens."""
     if not items:
         return ""
-    cards = rail_cards([(it["href"], e(it["craft"]), e(it["place"]), e(it["line"]),
+    cards = rail_cards([(it["href"], e(it["skill"]), e(it["place"]), e(it["line"]),
                          e(it["length"])) for it in items])
     nav = ('<div class="crail-nav"><button data-cr="prev" aria-label="Previous">&#8249;</button>'
            '<button data-cr="next" aria-label="Next">&#8250;</button></div>') if len(items) > 2 else ""
     return ('<section class="retreats" id="retreats" aria-labelledby="retreats-h"><div class="wrap">'
             '<div class="crail-wrap"><div class="crail-head"><div class="rhead">'
             '<div class="eyebrow">Learning retreats</div>'
-            '<h2 class="serif" id="retreats-h">Learn a culinary craft for several days, while someone else cooks for you.</h2>'
+            '<h2 class="serif" id="retreats-h">Learn one culinary skill for several days, while someone else cooks for you.</h2>'
             '<p class="rsub">Your bed and every meal are in the price, at a place made for rest as well as work. '
             'Each place says so on its own page.</p>'
             f'</div>{nav}</div><div class="crail">{cards}</div></div></div></section>')

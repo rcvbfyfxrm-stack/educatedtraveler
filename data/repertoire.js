@@ -17169,6 +17169,7 @@ window.ET_ATLAS = {
           ],
           "retreat": {
             "line": "Five days of pastry with Jacquy Pfeiffer in an Alsatian village before Christmas; the day-by-day plan leaves each class-day afternoon free at the cottage. At most eight guests, every meal included.",
+            "skill": "French pastry",
             "stay": "Luxurious lodging in an Alsatian cottage, each room having a private bathroom",
             "meals": "All meals during the retreat will be included.",
             "rest": "The afternoon is yours to enjoy at your own pace.",
@@ -18597,6 +18598,7 @@ window.ET_ATLAS = {
           ],
           "retreat": {
             "line": "Four nights in a farmhouse on a working Sicilian wine estate, April to October 2027: hands-on cooking, a free afternoon, and every meal included.",
+            "skill": "Sicilian cooking",
             "stay": "Our signature four-night stay at Case Vecchie is an invitation to slow down and settle into the rhythms of rural Sicily.",
             "meals": "All meals are included.",
             "rest": "But it’s also a time to rest. To breathe deeply.",
@@ -21950,6 +21952,89 @@ window.ET_ATLAS = {
           "tripLength": "four days",
           "englishTaught": true,
           "englishBasis": "Mons Formation runs an English edition of its affinage course, led by Laurent Mons and Emma Young."
+        },
+        {
+          "place": "Cilento",
+          "country": "Italy",
+          "region": "Mediterranean",
+          "role": "scene",
+          "communityRank": 3,
+          "communityLabel": "Strong",
+          "schools": [
+            "Sapori e Saperi"
+          ],
+          "masters": [
+            "Maria Sarnataro",
+            "Antonio Daniele"
+          ],
+          "badges": [
+            "school",
+            "master"
+          ],
+          "why": "In the Cilento, south of Salerno, Sapori e Saperi puts at most five people inside two working dairies: you assist the cheesemakers once, then make buffalo and cow's-milk mozzarella yourself three times, burrata included, in one week.",
+          "bestSeason": "Jan-Feb",
+          "level": "Keen amateur -> Professional",
+          "id": "cheese-and-fermentation--cilento",
+          "schoolsInfo": [
+            {
+              "name": "Sapori e Saperi",
+              "url": "https://www.sapori-e-saperi.com/mozzarella--its-cousins.html",
+              "course": "Mozzarella & its Cousins, six days, 24 to 29 January or 21 to 26 February 2027",
+              "blurb": "Sapori e Saperi, already on the Atlas for salumi, runs this course in the Cilento. It is designed and led by Maria Sarnataro, who teaches cheese and wine. On the second morning you watch and assist the staff at Tenuta Chirico, from the whey starter to the spinning and shaping, which the page says takes four to five hours. The next day you make mozzarella yourself there, from buffalo and cow's milk, with the owner and head cheesemaker; then on each of the next two days at Caseificio Prime Querce, an organic buffalo farm and dairy, working alongside its head cheesemaker Antonio Daniele, whom the page names as your teacher; burrata comes in on the first of those days. The page writes the course for cheesemakers, cheese vendors, dairy farmers, chefs and keen amateurs, says it is taught in English, and gives one free afternoon. You sleep at Agriturismo La Petrosa, then at Aia Resort Cilento.",
+              "confidence": "high",
+              "verify": [
+                "Maximum course size: 5 people",
+                "Taught in English",
+                "Professional development course"
+              ],
+              "facts": {
+                "where": "Ceraso and Trentinara, Cilento",
+                "length": "6 days, 5 nights, January or February 2027",
+                "format": "Residential; hands-on in working dairies; room and meals included",
+                "class": "5 at most",
+                "price": "€2,800",
+                "priceNote": "per person with at least 3 on the course; €3,900 each with 2; a private course €6,650",
+                "from": [
+                  "https://www.sapori-e-saperi.com/mozzarella--its-cousins.html"
+                ],
+                "read": "2026-12-18"
+              },
+              "teachers": {
+                "groups": [
+                  [
+                    "Designs and leads the course",
+                    [
+                      "Maria Sarnataro"
+                    ]
+                  ],
+                  [
+                    "Head cheesemaker at Caseificio Prime Querce, named as your teacher",
+                    [
+                      "Antonio Daniele"
+                    ]
+                  ]
+                ],
+                "from": "https://www.sapori-e-saperi.com/mozzarella--its-cousins.html",
+                "read": "2026-12-18"
+              }
+            }
+          ],
+          "retreat": {
+            "skill": "Mozzarella and burrata",
+            "line": "Make buffalo mozzarella in two working dairies of the Cilento, in January or February: you assist once, then make it yourself three times, burrata in the last two; five on the course at most, one free afternoon, five nights with breakfast, four lunches and five dinners.",
+            "stay": "5 nights welcoming, relaxing accommodation, single or double room with en suite bathroom",
+            "meals": "Daily continental breakfast, 4 lunches, 5 dinners",
+            "rest": "Free afternoon",
+            "from": [
+              "https://www.sapori-e-saperi.com/mozzarella--its-cousins.html"
+            ],
+            "read": "2026-12-18"
+          },
+          "tripTier": 2,
+          "tripType": "Immersion",
+          "tripLength": "under a week",
+          "englishTaught": true,
+          "englishBasis": "The course page says: Taught in English."
         }
       ],
       "id": "cheese-and-fermentation",
@@ -22143,6 +22228,7 @@ window.ET_ATLAS = {
           ],
           "retreat": {
             "line": "Koji, miso and natto, 29 May to 3 June, at an eco-retreat in 70 hectares of Alentejo forest with a natural pool. Five nights and every meal included.",
+            "skill": "Koji, miso and natto",
             "stay": "Your place includes five nights' accommodation, the complete teaching programme, all meals, producer visits and round-trip group transport from Lisbon.",
             "meals": "Breakfast, lunch and dinner throughout the residency",
             "rest": "Monte da Orada is a family-run eco-retreat set within 70 hectares of private forest in the South Alentejo.",
@@ -22156,6 +22242,160 @@ window.ET_ATLAS = {
           "tripType": "Immersion",
           "tripLength": "about a week",
           "englishTaught": null
+        },
+        {
+          "place": "Alpujarras",
+          "country": "Spain",
+          "region": "Mediterranean",
+          "role": "scene",
+          "communityRank": 3,
+          "communityLabel": "Hidden-gem",
+          "schools": [
+            "Las Chimeneas"
+          ],
+          "masters": [
+            "Eiko Takahashi"
+          ],
+          "badges": [
+            "school",
+            "master"
+          ],
+          "why": "A week at a guesthouse in Mairena, in the Alpujarras, with morning classes by Eiko Takahashi, a Japanese chef based in Barcelona: making koji from scratch and cooking with it, using the produce of the mountains.",
+          "bestSeason": "Mar",
+          "level": "Not stated by the school",
+          "id": "fermentation--alpujarras",
+          "schoolsInfo": [
+            {
+              "name": "Las Chimeneas",
+              "url": "https://www.laschimeneas.com/event/japanese-fermentation--alpujarran-flavours-with-chef-eiko-takahashi",
+              "course": "Japanese Fermentation & Alpujarran Flavours with Chef Eiko Takahashi, one week, 13 to 20 March 2027",
+              "blurb": "Las Chimeneas is a guesthouse with its own organic farm and restaurant in Mairena, a village in the Alpujarras, run by Emma and David Illsley. For one week in March 2027 it hosts Eiko Takahashi, a Japanese chef known as the Koji Chef. The Las Chimeneas page says she was certified as a chef by Thailand's Ministry of Education, spent nine years in Shanghai, has been based in Barcelona since 2023, teaches and consults across Europe, and holds the WSET Level 3 Award in Sake. She makes her rice koji by hand, and the week is about making koji from scratch and cooking with it: local chickpeas, onions, citrus peel, tomatoes, seafood and mountain vegetables. The page lists two and a half days of masterclasses and, in the same line, two hands-on morning sessions with Eiko, from about 10.30 to 2, ending in a long lunch of what was cooked; ask how many sessions there are. The rest of the week includes two guided walks, a local cheese factory, the farm, and the village's old church and the site of a former mosque. It runs with at least six guests and takes twelve at most; full board, with a group transfer to and from Málaga airport. The page does not say which language the classes are taught in.",
+              "confidence": "high",
+              "verify": [
+                "koji completely by hand",
+                "Minimum of 6 participants, up to a maximum of 12",
+                "€1,100 per person"
+              ],
+              "facts": {
+                "where": "Las Chimeneas, Mairena",
+                "length": "7 nights, 13 to 20 March 2027",
+                "format": "Residential, full board; morning classes, walks and visits included",
+                "class": "6 to 12 guests",
+                "price": "€1,100",
+                "priceNote": "per person sharing a room, full board; on your own €1,110 to €1,435; €200 deposit",
+                "from": [
+                  "https://www.laschimeneas.com/event/japanese-fermentation--alpujarran-flavours-with-chef-eiko-takahashi"
+                ],
+                "read": "2026-12-18"
+              },
+              "teachers": {
+                "groups": [
+                  [
+                    "Teaches the koji masterclasses",
+                    [
+                      "Eiko Takahashi"
+                    ]
+                  ]
+                ],
+                "from": "https://www.laschimeneas.com/event/japanese-fermentation--alpujarran-flavours-with-chef-eiko-takahashi",
+                "read": "2026-12-18"
+              }
+            }
+          ],
+          "retreat": {
+            "line": "Make koji from scratch with Eiko Takahashi and cook with the produce of the Alpujarras, 13 to 20 March. Morning classes, long lunches of what you cooked, walks and farm visits; seven nights, every meal included.",
+            "skill": "Koji",
+            "stay": "€1,100 per person – Standard Twin / Double Room at the main Las Chimeneas site (based on two people sharing).",
+            "meals": "All pricing listed below is Full Board (including all meals, non-alcoholic drinks, cooking masterclasses, and scheduled excursions).",
+            "rest": "The cooking session concludes with a long, relaxed lunch where guests eat the beautiful dishes prepared during the morning class.",
+            "from": [
+              "https://www.laschimeneas.com/event/japanese-fermentation--alpujarran-flavours-with-chef-eiko-takahashi"
+            ],
+            "read": "2026-12-18"
+          },
+          "tripTier": 1,
+          "tripType": "Taster",
+          "tripLength": "a week",
+          "englishTaught": null,
+          "englishBasis": "The Las Chimeneas page is written in English but does not say which language Eiko Takahashi teaches in."
+        },
+        {
+          "place": "Penamacor",
+          "country": "Portugal",
+          "region": "Western Europe",
+          "role": "scene",
+          "communityRank": 3,
+          "communityLabel": "Hidden-gem",
+          "schools": [
+            "The Farming Chefs"
+          ],
+          "masters": [
+            "Sophie de Jong"
+          ],
+          "badges": [
+            "school",
+            "master"
+          ],
+          "why": "Near Penamacor, in central Portugal, two chefs who farm run a five-day fermentation week from a restored water mill: vegetable ferments and cultured dairy by hand, meat curing as a demonstration, with time each day to swim and rest. It is written for beginners.",
+          "bestSeason": "Jun",
+          "level": "Beginner -> Home cook",
+          "id": "fermentation--penamacor",
+          "schoolsInfo": [
+            {
+              "name": "The Farming Chefs",
+              "url": "https://thefarmingchefs.com/farm-to-table-retreat-portugal-june-2027/",
+              "course": "Fermentation Retreat, five days, 1 to 5 June 2027",
+              "blurb": "The Farming Chefs are Sophie de Jong, a chef, regenerative farmer and educator who trained at Leith's School of Food & Wine in London, and Filipe, who leads the hands-on gardening sessions on their farm; both cook alongside you. Their June week, with four nights at Vila Maneio, a restored water mill in Aldeia de João Pires near Penamacor, and time on their farm, has three workshops: vegetable ferments (sauerkraut, kimchi, lacto-fermented pickles and hot sauce); cheese and cultured dairy (farm cheese, labneh, whey ricotta and cultured butter); and curing and fermenting meat, with miso and garum marinades, which the page's FAQ says is a demonstration and tasting of meat prepared earlier, because cured meat takes weeks. One morning is on the farm: soil, compost and companion planting, then harvesting the vegetables you ferment. You take your jars and a starter culture home. The page says the week is for complete beginners and home cooks and that about three hours a day are free; it does not say how long each workshop lasts or which language is spoken.",
+              "confidence": "high",
+              "verify": [
+                "Around 3 hours of free time daily",
+                "the meat workshop is a demonstration",
+                "perfect for complete beginners"
+              ],
+              "facts": {
+                "where": "Vila Maneio, near Penamacor",
+                "length": "5 days, 4 nights, 1 to 5 June 2027",
+                "format": "Residential, all meals; three workshops, the meat one a demonstration, a farm morning",
+                "class": "8 people",
+                "price": "€1,870",
+                "priceNote": "per person for two booking one shared room together; alone, a private room is €2,155; all meals and drinks with meals",
+                "from": [
+                  "https://thefarmingchefs.com/farm-to-table-retreat-portugal-june-2027/",
+                  "https://thefarmingchefs.com/the-chefs/"
+                ],
+                "read": "2026-12-18"
+              },
+              "teachers": {
+                "groups": [
+                  [
+                    "Your hosts, who teach the workshops",
+                    [
+                      "Sophie de Jong",
+                      "Filipe"
+                    ]
+                  ]
+                ],
+                "from": "https://thefarmingchefs.com/the-chefs/",
+                "read": "2026-12-18"
+              }
+            }
+          ],
+          "retreat": {
+            "skill": "Fermentation",
+            "line": "Ferment vegetables and make fresh cheese and cultured butter with two chefs who farm, 1 to 5 June, sleeping at a water mill in central Portugal; the meat curing is a demonstration. About three free hours a day, four nights, every meal included. Written for beginners.",
+            "stay": "4 nights at Vila Maneio, a restored water mill with pool and tennis court",
+            "meals": "All meals, with local wines and drinks during meals",
+            "rest": "Around 3 hours of free time daily to swim, rest and explore.",
+            "from": [
+              "https://thefarmingchefs.com/farm-to-table-retreat-portugal-june-2027/"
+            ],
+            "read": "2026-12-18"
+          },
+          "tripTier": 1,
+          "tripType": "Taster",
+          "tripLength": "under a week",
+          "englishTaught": null,
+          "englishBasis": "The Farming Chefs' pages are written in English but do not say which language the workshops are taught in."
         }
       ],
       "id": "fermentation",

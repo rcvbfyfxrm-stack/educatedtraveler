@@ -102,12 +102,14 @@ DISC[:] = [d for d in DISC if d["id"] not in RETIRED]
 # A place is a LEARNING RETREAT when its own page says three things: you sleep there,
 # you eat there, and the week has room to rest (the setting or the programme says so).
 # Several days, culinary only, for now. The proof lives on the place as `retreat`:
+#   skill — the ONE skill the week teaches, as the card names it (Arnaud, 18 Dec 2026:
+#           "retreat that are one niche skill related to cooking"); 40 characters at most
 #   line  — the one sentence the Atlas home prints on the retreat's card
 #   stay / meals / rest — a short verbatim quote from the school's own page for each
 #   from  — the page(s) those quotes are on · read — the day we read them (YYYY-MM-DD)
 # The badge is DERIVED from that record, never typed into `badges` by hand, so a place
 # cannot wear "Learning retreat" without its three quotes, and loses it with them.
-RETREAT_KEYS = ("line", "stay", "meals", "rest", "from", "read")
+RETREAT_KEYS = ("skill", "line", "stay", "meals", "rest", "from", "read")
 RETREATS = []
 for _d in DISC:
     for _x in _d.get("destinations", []):
@@ -121,6 +123,9 @@ for _d in DISC:
         if _miss:
             raise SystemExit(f'build-atlas-pages: {_x["id"]} retreat record lacks {", ".join(_miss)}. '
                              'A learning retreat needs a quote for stay, meals and rest, the page and the day.')
+        if len(_r["skill"]) > 40:
+            raise SystemExit(f'build-atlas-pages: {_x["id"]} retreat `skill` is over 40 characters. '
+                             'Name the one skill the week teaches, as a card label.')
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(_r["read"])):
             raise SystemExit(f'build-atlas-pages: {_x["id"]} retreat `read` must be YYYY-MM-DD.')
         if _d.get("category") != "culinary":
@@ -4388,7 +4393,7 @@ OPENED_BAND = [band_item(s) for s in _band_slugs]
 # The learning retreats, for the row on the Atlas home. Open crafts only — a locked
 # craft publishes no places — and never a place where nothing is taught.
 RETREAT_ROW = [
-    {"href": f"/atlas/{x['id']}", "craft": d["discipline"],
+    {"href": f"/atlas/{x['id']}", "skill": x["retreat"]["skill"],
      "place": f"{x['place']}, {x['country']}", "line": x["retreat"]["line"],
      "length": next((si.get("facts", {}).get("length", "") for si in (x.get("schoolsInfo") or [])
                      if si.get("facts", {}).get("length")), "")}
