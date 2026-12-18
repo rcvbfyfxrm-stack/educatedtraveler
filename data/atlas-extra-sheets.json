@@ -46,10 +46,10 @@
     "modern-new-technique-cuisine--girona.html",
     "classical-french-cuisine--lyon.html",
     "cheese-and-fermentation--vermont.html",
-    "thai-cuisine--chiang-mai.html",
     "peruvian-cuisine--cusco.html",
     "peruvian-cuisine--arequipa.html",
-    "sake-and-sommellerie-of-sake--nada-kobe-hyogo.html"
+    "sake-and-sommellerie-of-sake--nada-kobe-hyogo.html",
+    "greek-cuisine--crete.html"
   ],
   "pinnedOpen": [
     "oaxacan-and-mexican-cuisine",
@@ -1566,7 +1566,6 @@
     "ayurvedic-cooking--birstein": "Learn to cook dal, rice, chutneys and Panchakarma food, adapted to constitution and season, five days in German.",
     "greek-cuisine--ikaria": "Learn island cooking in Diane Kochilas's own kitchen, three to four hours a day for a week.",
     "greek-cuisine--poros": "Learn Katerina Sakelliou's family cooking, from the Poros fish market to her own olive grove.",
-    "greek-cuisine--crete": "Learn Cretan cooking in a week hosted by Irini Tzortzoglou: four classes, with her, at a taverna and on a farm.",
     "greek-cuisine--nafplio": "Learn to cook a whole Greek meal from scratch in Ivy Liacopoulou's home near Nafplio.",
     "levantine-and-middle-eastern-cuisine--amman": "Learn to cook an Arabic meal, mezza to dessert, with a named home cook in an old Amman house.",
     "levantine-and-middle-eastern-cuisine--galilee": "Learn a village's dishes in a Druze, Christian, Muslim or Bedouin family's kitchen, over two to four hours.",
@@ -1592,7 +1591,9 @@
     "fish-and-seafood--altea": "Learn to salt, cure, smoke, pickle and safely can fish and seafood, from gravlax and bottarga to escabeche.",
     "spanish-cuisine-tapas-and-rice--vejer-de-la-frontera": "Learn tortilla, prawns in garlic and a kitchen paella with Annie B and her cook Pepi, after the Barbate fish market.",
     "spanish-cuisine-tapas-and-rice--barcelona": "Learn rice dishes, stews, sofritos and Catalan recipes inside a month of professional cooking at Escuela Hofmann.",
-    "spanish-cuisine-tapas-and-rice--valencia": "Learn arroz a banda and two old home rices in a three-hour morning at El Casal de La Fallera."
+    "spanish-cuisine-tapas-and-rice--valencia": "Learn arroz a banda and two old home rices in a three-hour morning at El Casal de La Fallera.",
+    "thai-cuisine--chiang-mai": "Learn Thai cooking privately, one to three cooks at a time, on a farm outside Chiang Mai, across the royal and regional styles.",
+    "chef-at-sea--antibes": "Where the Mediterranean's crew are hired: sit the Ship's Cook Certificate assessment in two days, in English."
   },
   "_sayLines_comment": "The FIRST line a card says, keyed by DESTINATION id. Where learnLines is the researched sentence, this is the card's own title: 'Learn to photograph big cats from a camp' with 'in Kenya' on the line under it. At rest a card names the craft — 'Learn Wildlife Photography in Pusztaszer, Hungary' — and while it walks its places this replaces the craft's name with what you would actually be doing in THAT one. Write it against the destination's WHOLE record, not just its `why`: schoolsInfo carries the course and the school's own blurb, which is where 'one-way glass', 'on the Russian border' and 'four to a group' come from. Three rules. It may say nothing that record does not already say (gated by learn_line_drift). Where there is no vouched school it must not begin 'Learn to' — that would promise teaching that is not there. And it never carries the place: the card prints the place on the next line and would say it twice. Length is free — the card reserves the height of the longest line it can ever show — but short is the point of the line. A missing line is fine: the card keeps naming the craft. See SAY_LINES in build-atlas-pages.py.",
   "sayLines": {
@@ -1626,7 +1627,6 @@
     "ayurvedic-cooking--birstein": "Learn Ayurvedic cooking in a training kitchen, five days in German",
     "greek-cuisine--ikaria": "Learn to cook the island's food, a week in Diane Kochilas's country kitchen",
     "greek-cuisine--poros": "Learn Greek island cooking, half a day or a week at a Poros cook's table",
-    "greek-cuisine--crete": "Learn Cretan cooking, a week with a cook born on the island",
     "greek-cuisine--nafplio": "Learn to cook a Greek meal, one day in a home among citrus trees",
     "levantine-and-middle-eastern-cuisine--amman": "Learn to cook an Arabic meal in a grandmother's house",
     "levantine-and-middle-eastern-cuisine--galilee": "Learn home cooking in a host family's kitchen, two to four hours at the stove",
@@ -4969,8 +4969,8 @@
       "date": "25 November 2026"
     }
   },
-  "_placeIntroDebtFloor_comment": "The ratchet on the place intro, same shape as measureDebtFloor and ladderDebtFloor: the debt is printed every night, it may never grow, and lowering the floor is a one-line edit that can never drift back up. ⚠ THE HEADROOM IS NOT 1 HERE and that is the one difference from the other two. They count CRAFTS, so a craft opening overnight costs exactly one and their 'debt + 1' absorbs it. This counts DESTINATIONS, and a craft opening at 04:05 brings all of its places at once — the largest locked craft currently carries six. A floor with one place of headroom would stop the unattended nightly for everybody on a night nobody had failed at anything, which is the precise failure the ladder floor walked into on 7 September. The build prints the headroom rather than leaving it to be guessed. Today: 97 open places with no intro, headroom 6, floor 103 — the number the build itself printed. ⭐ 4 Oct 2026: raised to 111 because the COUNTED SET GREW, not the debt — Arnaud opened Coffee & Barista by hand (pinnedOpen), which brought its five places in at once (London, Melbourne, Portland, San Rafael, Yirgacheffe). 105 with no intro + headroom 6. Intros are his to sign; none was written for these. ⚠ 8 of the open places are PRESERVED redirect stubs (self-sufficiency--sunseed-almeria, japanese-knife-making--kurogane-shimanto, lymphatic-drainage--walchsee and others) — the build never writes those pages, so an intro signed for one renders nowhere and check 20 fails. They need inject-related-handwritten.py, like the places table did. ⭐ 4 Nov 2026: raised 110 -> 113 because the COUNTED SET GREW — Arnaud opened Oaxacan & Mexican Cuisine by hand (pinnedOpen) after a yacht chef sent him three teachers she cooked with; its three places (Oaxaca, Merida, Mexico City) came in at once with no intro. Intros are his to sign. 4 Nov 2026: raised by six when Arnaud opened fermentation and bread-and-boulangerie by hand (eight places, no intro yet) and three places left the map. 2026-11-24: raised by six when five culinary crafts opened by hand (eight places, no town intro yet) and seven places with no school that passed left the map. 2026-11-25: lowered 125 -> 121 when Arnaud signed the eight town intros for those places (debt 117 + headroom 4, the number the build printed). 2026-11-27: raised 141 -> 143 because the COUNTED SET GREW — Arnaud chose two new learning-retreat places (french-pastry-and-patisserie--alsace, Jacquy Pfeiffer; italian-cuisine-and-pasta--valpolicella, Giuliano Hazan), no town intro yet. Intros are his to sign. 2026-11-26: raised by 4 when Foraging & Wild Food opened with 4 places and no town intro yet. 2026-11-27: raised by 3 when Fish & Seafood and Butchery & Charcuterie opened with 3 places and no town intro yet. 2026-11-27: raised by 4 when four places joined Fish & Seafood and Butchery & Charcuterie (Tuscany, Parma and Bologna, Paris, Altea) with no town intro yet. 2026-12-08: raised by 1 when École V (Château de Pommard) joined Wine & Sommellerie as a new place (Pommard) with no town intro yet.",
-  "placeIntroDebtFloor": 157,
+  "_placeIntroDebtFloor_comment": "The ratchet on the place intro, same shape as measureDebtFloor and ladderDebtFloor: the debt is printed every night, it may never grow, and lowering the floor is a one-line edit that can never drift back up. ⚠ THE HEADROOM IS NOT 1 HERE and that is the one difference from the other two. They count CRAFTS, so a craft opening overnight costs exactly one and their 'debt + 1' absorbs it. This counts DESTINATIONS, and a craft opening at 04:05 brings all of its places at once — the largest locked craft currently carries six. A floor with one place of headroom would stop the unattended nightly for everybody on a night nobody had failed at anything, which is the precise failure the ladder floor walked into on 7 September. The build prints the headroom rather than leaving it to be guessed. Today: 97 open places with no intro, headroom 6, floor 103 — the number the build itself printed. ⭐ 4 Oct 2026: raised to 111 because the COUNTED SET GREW, not the debt — Arnaud opened Coffee & Barista by hand (pinnedOpen), which brought its five places in at once (London, Melbourne, Portland, San Rafael, Yirgacheffe). 105 with no intro + headroom 6. Intros are his to sign; none was written for these. ⚠ 8 of the open places are PRESERVED redirect stubs (self-sufficiency--sunseed-almeria, japanese-knife-making--kurogane-shimanto, lymphatic-drainage--walchsee and others) — the build never writes those pages, so an intro signed for one renders nowhere and check 20 fails. They need inject-related-handwritten.py, like the places table did. ⭐ 4 Nov 2026: raised 110 -> 113 because the COUNTED SET GREW — Arnaud opened Oaxacan & Mexican Cuisine by hand (pinnedOpen) after a yacht chef sent him three teachers she cooked with; its three places (Oaxaca, Merida, Mexico City) came in at once with no intro. Intros are his to sign. 4 Nov 2026: raised by six when Arnaud opened fermentation and bread-and-boulangerie by hand (eight places, no intro yet) and three places left the map. 2026-11-24: raised by six when five culinary crafts opened by hand (eight places, no town intro yet) and seven places with no school that passed left the map. 2026-11-25: lowered 125 -> 121 when Arnaud signed the eight town intros for those places (debt 117 + headroom 4, the number the build printed). 2026-11-27: raised 141 -> 143 because the COUNTED SET GREW — Arnaud chose two new learning-retreat places (french-pastry-and-patisserie--alsace, Jacquy Pfeiffer; italian-cuisine-and-pasta--valpolicella, Giuliano Hazan), no town intro yet. Intros are his to sign. 2026-11-26: raised by 4 when Foraging & Wild Food opened with 4 places and no town intro yet. 2026-11-27: raised by 3 when Fish & Seafood and Butchery & Charcuterie opened with 3 places and no town intro yet. 2026-11-27: raised by 4 when four places joined Fish & Seafood and Butchery & Charcuterie (Tuscany, Parma and Bologna, Paris, Altea) with no town intro yet. 2026-12-08: raised by 1 when École V (Château de Pommard) joined Wine & Sommellerie as a new place (Pommard) with no town intro yet. 2026-12-17: raised 157 -> 158 because the COUNTED SET GREW by one, net: Crete left the map (Irini Tzortzoglou's week, Arnaud's ruling), Chiang Mai came back on Thai cuisine (Thaifoodmaster, Hanuman Aspler) and Antibes joined Chef at sea (OceanWave's Ship's Cook assessment), neither with a town intro yet. Intros are his to sign.",
+  "placeIntroDebtFloor": 158,
   "placeIntroDebtKnown": [
     "wine-and-sommellerie--pommard",
     "ashtanga-yoga--london",
@@ -5079,7 +5079,6 @@
     "ayurvedic-cooking--mysore",
     "ayurvedic-cooking--rishikesh-and-haridwar",
     "chef-at-sea--san-sebastian",
-    "greek-cuisine--crete",
     "greek-cuisine--ikaria",
     "greek-cuisine--nafplio",
     "greek-cuisine--poros",
@@ -6012,7 +6011,8 @@
             "englishTaught": true,
             "englishBasis": "Thai Farm Cooking School states 'Instruction in English by a Thai cooking teacher'; the Chiang Mai farm schools run English classes for international visitors."
           },
-          "lines": {}
+          "lines": {},
+          "returned": "2026-12-17: back on the map with Thaifoodmaster (Hanuman Aspler, Three Trees Doi Saket) only, after Andy Ricker named him and Arnaud ruled \"check hanuman aspler in detail ... add it to the atlas if necessary\". The three schools above stay off."
         },
         "peruvian-cuisine--cusco": {
           "craft": "peruvian-cuisine",
@@ -6227,6 +6227,142 @@
           "returned": "2026-11-25: back on the map with the Japan Sake & Shochu Academy only, on Arnaud's ruling \"List it\" (a tasting course in English; no brewing by hand)."
         }
       }
+    },
+    "2026-12-17": {
+      "ruling": "take off the journey of the page",
+      "by": "Arnaud",
+      "on": "2026-12-17",
+      "why": "Irini Tzortzoglou wrote to us on 2 December 2026 that her journeys are small-group cultural holidays, with food as a way into a place, rather than trips for people who travel to learn to cook, and that EducatedTraveler is not the right fit; her own page already called the week a food and culture journey. Arnaud agreed. Crete had no other school, so its address now goes to the Greek cuisine page.",
+      "schools": [
+        {
+          "craft": "greek-cuisine",
+          "place": "greek-cuisine--crete",
+          "record": {
+            "name": "Irini Tzortzoglou, Crete Food & Culture Journey",
+            "url": "https://irinicooks.com/portfolio/crete-food-culture-journey/",
+            "course": "Crete Food & Culture Journey, 7 nights, 11-18 May 2027",
+            "blurb": "Irini Tzortzoglou grew up in a village on Crete, won MasterChef UK in 2019 and now lives in the Lake District. Once a year she hosts a week at Villa Iokasti, a family-run hotel in Koutouloufari above Hersonissos. There are four cooking classes in all: with her, at a taverna, and at an organic farm, where the page says you watch food cooked on a wood fire before lunch. Her family recipes sit beside dishes from the rest of the island. She leads the olive oil and honey tastings herself, as a trained sommelier of both, and there is a pottery session, a winery and a church and museum visit. The page calls it a food and culture week, not a cooking course, and that is fair: four classes in seven days. It does not say who leads the taverna and farm classes. Places are confirmed one by one, and her journeys page caps the group at 14.",
+            "confidence": "medium",
+            "verify": [
+              "11–18 May 2027",
+              "Four cooking classes in total",
+              "Villa Iokasti, Koutouloufari, Crete"
+            ],
+            "facts": {
+              "where": "Koutouloufari, Crete",
+              "length": "7 nights",
+              "format": "Hosted residential week; four cooking classes, tastings, visits",
+              "class": "14 at most",
+              "price": "From £2,350",
+              "priceNote": "shared one-bed flat; two sharing a two-bed flat £2,450; studio alone £2,500; one-bed alone £2,750; 25% deposit",
+              "from": [
+                "https://irinicooks.com/portfolio/crete-food-culture-journey/",
+                "https://irinicooks.com/portfolio/greece-culinary-wellness-retreat-crete/"
+              ],
+              "read": "2026-11-26"
+            },
+            "teachers": {
+              "groups": [
+                [
+                  "Host, cook and tastings",
+                  [
+                    "Irini Tzortzoglou"
+                  ]
+                ]
+              ],
+              "from": "https://irinicooks.com/portfolio/crete-food-culture-journey/",
+              "read": "2026-11-26"
+            }
+          }
+        }
+      ],
+      "places": {
+        "greek-cuisine--crete": {
+          "craft": "greek-cuisine",
+          "redirectsTo": "greek-cuisine",
+          "record": {
+            "place": "Crete",
+            "country": "Greece",
+            "region": "Mediterranean",
+            "role": "source",
+            "communityRank": 3,
+            "communityLabel": "Strong",
+            "schools": [
+              "Irini Tzortzoglou, Crete Food & Culture Journey"
+            ],
+            "masters": [
+              "Irini Tzortzoglou"
+            ],
+            "badges": [
+              "school",
+              "master"
+            ],
+            "why": "A week near Hersonissos with Irini Tzortzoglou, who was born and raised in a Cretan village: four cooking classes, olive oil and honey tastings with her, a farm and a winery.",
+            "bestSeason": "May",
+            "level": "Beginner",
+            "id": "greek-cuisine--crete",
+            "schoolsInfo": [
+              {
+                "name": "Irini Tzortzoglou, Crete Food & Culture Journey",
+                "url": "https://irinicooks.com/portfolio/crete-food-culture-journey/",
+                "course": "Crete Food & Culture Journey, 7 nights, 11-18 May 2027",
+                "blurb": "Irini Tzortzoglou grew up in a village on Crete, won MasterChef UK in 2019 and now lives in the Lake District. Once a year she hosts a week at Villa Iokasti, a family-run hotel in Koutouloufari above Hersonissos. There are four cooking classes in all: with her, at a taverna, and at an organic farm, where the page says you watch food cooked on a wood fire before lunch. Her family recipes sit beside dishes from the rest of the island. She leads the olive oil and honey tastings herself, as a trained sommelier of both, and there is a pottery session, a winery and a church and museum visit. The page calls it a food and culture week, not a cooking course, and that is fair: four classes in seven days. It does not say who leads the taverna and farm classes. Places are confirmed one by one, and her journeys page caps the group at 14.",
+                "confidence": "medium",
+                "verify": [
+                  "11–18 May 2027",
+                  "Four cooking classes in total",
+                  "Villa Iokasti, Koutouloufari, Crete"
+                ],
+                "facts": {
+                  "where": "Koutouloufari, Crete",
+                  "length": "7 nights",
+                  "format": "Hosted residential week; four cooking classes, tastings, visits",
+                  "class": "14 at most",
+                  "price": "From £2,350",
+                  "priceNote": "shared one-bed flat; two sharing a two-bed flat £2,450; studio alone £2,500; one-bed alone £2,750; 25% deposit",
+                  "from": [
+                    "https://irinicooks.com/portfolio/crete-food-culture-journey/",
+                    "https://irinicooks.com/portfolio/greece-culinary-wellness-retreat-crete/"
+                  ],
+                  "read": "2026-11-26"
+                },
+                "teachers": {
+                  "groups": [
+                    [
+                      "Host, cook and tastings",
+                      [
+                        "Irini Tzortzoglou"
+                      ]
+                    ]
+                  ],
+                  "from": "https://irinicooks.com/portfolio/crete-food-culture-journey/",
+                  "read": "2026-11-26"
+                }
+              }
+            ],
+            "tripTier": 2,
+            "tripType": "Immersion",
+            "tripLength": "one week",
+            "englishTaught": true,
+            "englishBasis": "The page is in English, written by a UK-based host for guests paying in pounds; it does not state the teaching language in words."
+          },
+          "lines": {
+            "learnLines": "Learn Cretan cooking in a week hosted by Irini Tzortzoglou: four classes, with her, at a taverna and on a farm.",
+            "sayLines": "Learn Cretan cooking, a week with a cook born on the island"
+          }
+        }
+      },
+      "alsoHereMoved": {
+        "chef-at-sea": {
+          "line": {
+            "place": "Antibes",
+            "country": "France",
+            "note": "Where the Mediterranean's crew are actually hired, from spring — the dock to stand on before you buy anything."
+          },
+          "to": "chef-at-sea--antibes",
+          "why": "Arnaud, 17 Dec 2026: an Atlas note named OceanWave; \"if it's a school modify what they are saying\". Their Antibes premises became a place, from their own pages, and the line that named Antibes moved into it."
+        }
+      }
     }
   },
   "_retiredCrafts_comment": "Crafts folded into another by Arnaud's ruling. Nothing here is read by the build. A name is moved, never deleted: what each one carried — a signed Measure, a craft intro, the lines on a place that did not move — is kept here word for word, with the day and the reason, so the record of what was said and signed survives the page that said it.",
@@ -6329,7 +6465,7 @@
         "role": "Full Professor, University of Gastronomic Sciences, Pollenzo",
         "from": "https://unisg.it/en/docenti/andrea-pieroni",
         "on": "2026-12-01",
-        "answered": 3,
+        "answered": 4,
         "said": [
           {
             "asked": "Who teaches foraging and wild food well to people who are already professional chefs, and where? A school, a gatherer, a village, anything counts.",
@@ -6338,6 +6474,35 @@
           {
             "asked": "What part of the craft do even experienced chefs almost never get to see, but should?",
             "text": "What chefs rarely see: the knowledge around the plant rather than the plant itself – when exactly to pick it, which part to use, how to blanch it or discard the cooking water to remove bitterness or toxicity, and how much to gather without damaging the population. And the domestic dishes: the real wild cuisine is in the home, not in restaurants."
+          },
+          {
+            "asked": "Is there a place in the world where you think this community is the most alive today?",
+            "on": "2026-12-10",
+            "text": "As for your question: in my experience the culture of wild greens is most alive today in the eastern Mediterranean and in the mountains of the Middle East and the Caucasus. In Crete and on many Aegean islands, mixed wild greens (chorta) are still gathered in winter and spring and sold at local markets; in the mountain villages of Albania, Kosovo and North Macedonia, women still bake savoury pies with wild greens; in Turkey, Armenia, Georgia and Iraqi Kurdistan, spring is still marked by family outings to gather the first greens and by the home dishes made with them. In Italy it survives mostly in the South, among linguistic minorities and in the hands of older people. The common rule: go in spring, go to the villages rather than to restaurants, and look at the weekly markets. Where wild greens are still sold, the knowledge around them is still alive."
+          }
+        ]
+      }
+    ],
+    "thai-cuisine": [
+      {
+        "name": "Andy Ricker",
+        "role": "Founder of Pok Pok, Portland, Oregon; hosts culinary tours in Thailand, and lives in Chiang Mai",
+        "from": "https://andyricker.com/about",
+        "on": "2026-12-04",
+        "answered": 3,
+        "_case": "He answered in capitals; set here in sentence case, every word and spelling his.",
+        "said": [
+          {
+            "asked": "Who teaches Thai cooking well to people who are already professional chefs, and where? The north too, most lists forget it.",
+            "text": "Hanuman Apsler. He is the most well respected professional educator in the Thai food world."
+          },
+          {
+            "asked": "A trained chef coming to Thai cooking for the first time: where should they start, and what habits from a restaurant kitchen will they need to unlearn? You went through it yourself as a Western cook.",
+            "text": "Stop thinking like a Western chef and start watching how the people in the counrtyside cook; their gestures, their habits, the ingredients they use, the tools they employ, their M.E.P."
+          },
+          {
+            "asked": "What part of the craft do even experienced chefs almost never get to see but should? Maybe the drinking food, maybe a village kitchen, I'm curious.",
+            "text": "Home cooking"
           }
         ]
       }

@@ -1189,12 +1189,23 @@ def expert_words_block(craft_id):
             if not (s.get("asked") or "").strip() or not (s.get("text") or "").strip():
                 raise SystemExit(f"build-atlas-pages: expertWords[{craft_id!r}] {p['name']!r}: "
                                  "every answer needs the question it answers and the words.")
-        try:
-            _d = _dt.date.fromisoformat(p["on"])
-        except ValueError:
-            raise SystemExit(f"build-atlas-pages: expertWords[{craft_id!r}] {p['name']!r}: "
-                             f"'on' must be YYYY-MM-DD, got {p['on']!r}.")
-        day = f"{_d.day} {_d.strftime('%B')} {_d.year}"
+        # A later answer to a follow-up carries its own 'on' (Pieroni, 10 Dec 2026);
+        # the line under the card then names every day they wrote, never only the first.
+        _days = []
+        for _on in [p["on"]] + [s["on"] for s in p["said"] if s.get("on")]:
+            try:
+                _d = _dt.date.fromisoformat(_on)
+            except ValueError:
+                raise SystemExit(f"build-atlas-pages: expertWords[{craft_id!r}] {p['name']!r}: "
+                                 f"'on' must be YYYY-MM-DD, got {_on!r}.")
+            if _d not in _days:
+                _days.append(_d)
+        _days.sort()
+        if len(_days) == 1:
+            day = f"in a reply to our questions, {_days[0].day} {_days[0].strftime('%B')} {_days[0].year}"
+        else:
+            _fmt = [f"{x.day} {x.strftime('%B')} {x.year}" for x in _days]
+            day = "in replies to our questions, " + ", ".join(_fmt[:-1]) + " and " + _fmt[-1]
         qa = "".join(
             f'<p class="meta" style="margin-top:18px">We asked: {e(s["asked"])}</p>'
             f'<blockquote style="margin:6px 0 0;padding:2px 0 2px 16px;border-left:2px solid var(--sea);'
@@ -1215,8 +1226,8 @@ def expert_words_block(craft_id):
                 '<div class="mono">Asked about this craft</div>'
                 f'<h2 style="margin:6px 0 2px">{e(p["name"])}</h2>'
                 f'<p class="meta">{e(p["role"])}</p>{qa}'
-                f'<p class="meta" style="margin-top:18px">{who} &middot; in a reply to our '
-                f'questions, {day}. {many}, word for word. It does not move any place on '
+                f'<p class="meta" style="margin-top:18px">{who} &middot; {e(day)}. '
+                f'{many}, word for word. It does not move any place on '
                 'this map.</p></div>')
     return f'<section><div class="wrap">{out}</div></section>' if out else ""
 

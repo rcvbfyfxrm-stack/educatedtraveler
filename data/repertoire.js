@@ -19647,6 +19647,73 @@ window.ET_ATLAS = {
           "tripLength": "nine months",
           "englishTaught": true,
           "englishBasis": "Le Cordon Bleu Dusit Professional Thai Cuisine: taught in English, with Thai translation in the demonstrations."
+        },
+        {
+          "place": "Chiang Mai",
+          "country": "Thailand",
+          "region": "Southeast Asia",
+          "role": "scene",
+          "communityRank": 3,
+          "communityLabel": "Strong",
+          "schools": [
+            "Thaifoodmaster (Three Trees Doi Saket)"
+          ],
+          "masters": [
+            "Hanuman Aspler"
+          ],
+          "badges": [
+            "scene",
+            "master",
+            "school"
+          ],
+          "why": "A farm in Doi Saket, about 40 minutes north-east of Chiang Mai, where Hanuman Aspler teaches Thai cooking privately, one to three cooks at a time.",
+          "bestSeason": "Nov-Feb",
+          "level": "Working chefs -> Advanced",
+          "id": "thai-cuisine--chiang-mai",
+          "schoolsInfo": [
+            {
+              "name": "Thaifoodmaster (Three Trees Doi Saket)",
+              "url": "https://thaifoodmaster.com/professional_thai_cooking_school_chiang_mai",
+              "course": "Private workshop at Three Trees Doi Saket, for one to three people; length set with you",
+              "blurb": "Hanuman Aspler, a former physician, has lived in Thailand since 1989 and has worked since 2008 from old Siamese cookery manuscripts, which he translates into English on Thaifoodmaster. He teaches at Three Trees, his farm in Doi Saket, about 40 minutes' drive north-east of Chiang Mai: by appointment only, private, for one to three people. The page counts seven Thai cooking styles, royal, central, southern, northern, north-eastern, Muslim-Thai and Chinese-Thai, and offers Laotian, Northern Shan, Northern Tai Lue and modern Bangkok cooking as well. It speaks to professional chefs and home cooks alike; most of the testimonials on his own site are from working chefs, and they describe stays from one day to thirty. Length and price are set with you and sent on request, and the page asks you to book at least five months ahead. There are no vegetarian, vegan, halal or kosher menus. He also sells the same material as online masterclasses: the farm is the hands-on part, with him at the bench. The page does not say in which language he teaches.",
+              "confidence": "medium",
+              "verify": [
+                "By appointment only; private, for one to three people.",
+                "Length and price are set with you and sent on request.",
+                "Book at least five months ahead"
+              ],
+              "facts": {
+                "where": "Three Trees farm, Doi Saket",
+                "length": "1 to 30 days in his testimonials; set with you",
+                "format": "Private, by appointment; hands-on with him, on his farm",
+                "class": "3 at most",
+                "priceNote": "length and price sent on request; book at least five months ahead",
+                "from": [
+                  "https://thaifoodmaster.com/professional_thai_cooking_school_chiang_mai",
+                  "https://thaifoodmaster.com/interview-with-hanuman",
+                  "https://thaifoodmaster.com/thai_cooking_course_testimonials"
+                ],
+                "read": "2026-12-17"
+              },
+              "teachers": {
+                "groups": [
+                  [
+                    "Teaches the workshops",
+                    [
+                      "Hanuman Aspler"
+                    ]
+                  ]
+                ],
+                "from": "https://thaifoodmaster.com/professional_thai_cooking_school_chiang_mai",
+                "read": "2026-12-17"
+              }
+            }
+          ],
+          "tripTier": 3,
+          "tripType": "Deep-dive",
+          "tripLength": "days to weeks, set with him",
+          "englishTaught": null,
+          "englishBasis": "The site is in English and Thai and the testimonials are mostly in English, but the workshop page does not state the teaching language."
         }
       ],
       "id": "thai-cuisine",
@@ -31160,14 +31227,64 @@ window.ET_ATLAS = {
           "tripLength": "three mornings",
           "englishTaught": false,
           "englishBasis": "The course page says it is taught in Spanish."
-        }
-      ],
-      "alsoHere": [
+        },
         {
           "place": "Antibes",
           "country": "France",
-          "note": "Where the Mediterranean's crew are actually hired, from spring — the dock to stand on before you buy anything."
-        },
+          "region": "Mediterranean",
+          "role": "credential",
+          "communityRank": 3,
+          "communityLabel": "Strong",
+          "schools": [
+            "OceanWave Monaco (Antibes)"
+          ],
+          "masters": [],
+          "badges": [
+            "school",
+            "gold-cred",
+            "english"
+          ],
+          "why": "Where the Mediterranean's crew are hired, from spring, and where a working chef can sit the Ship's Cook Certificate assessment in two days.",
+          "bestSeason": "Mar-May",
+          "level": "Working chefs -> Ship's Cook Certificate",
+          "id": "chef-at-sea--antibes",
+          "schoolsInfo": [
+            {
+              "name": "OceanWave Monaco (Antibes)",
+              "url": "https://oceanwavemonaco.com/ships-cook-certificate/",
+              "course": "Ship's Cook Certificate Assessment, two days; Yacht Chefs Introduction Course, two days",
+              "blurb": "OceanWave is a yacht-crew training centre with premises in Monaco and Antibes; its Ship's Cook Certificate Assessment is held in Antibes. Two full days: a cooking assessment that runs through both days in their assessment galley, and a theory exam of 40 multiple-choice questions, 70% to pass, in English. The certificate comes from the Cayman Islands Shipping Registry (CISR), not from the school, and you apply for it with 30 days' work as a chef aboard; the assessment can be taken before that sea time. You also need to be over 18, hold STCW basic safety and a seafarer's medical, and a Level 3 food safety certificate under three years old, which they teach too (Highfield, €370). The same centre runs a two-day Yacht Chefs Introduction Course for chefs moving from restaurants to yachts, taught by an executive chef the page does not name, price not published; and a one-day Level 2 food safety course, €150. Course dates are on their Course Dates page.",
+              "confidence": "high",
+              "verify": [
+                "takes place over two full days",
+                "All onshore courses take place at our dedicated training premises in Antibes",
+                "€1,695"
+              ],
+              "facts": {
+                "where": "Their training premises, Antibes",
+                "length": "2 days",
+                "format": "Cooking assessment in their galley across both days + a theory exam",
+                "language": "English",
+                "credential": "Assessment toward the CISR Ship's Cook Certificate",
+                "price": "€1,695",
+                "priceNote": "with Level 3 food safety; €1,395 if you already hold Level 3 (under three years old)",
+                "from": [
+                  "https://oceanwavemonaco.com/ships-cook-certificate/",
+                  "https://oceanwavemonaco.com/yacht-chefs-introduction-course/",
+                  "https://oceanwavemonaco.com/food-safety/"
+                ],
+                "read": "2026-12-17"
+              }
+            }
+          ],
+          "tripTier": 2,
+          "tripType": "Certification",
+          "tripLength": "two days",
+          "englishTaught": true,
+          "englishBasis": "OceanWave asks for working written and spoken English, and the theory exam is written in English."
+        }
+      ],
+      "alsoHere": [
         {
           "place": "Fort Lauderdale",
           "country": "United States",
@@ -31560,7 +31677,7 @@ window.ET_ATLAS = {
       "category": "culinary",
       "certBody": "No formal body. Each teacher runs their own course; nobody certifies Greek home cooking as a trade.",
       "goldCredential": "None. No course here prints more than its own week or day.",
-      "blurb": "Greek island and village cooking — olive oil, wild greens, pies and filo, slow-cooked meat and fish — taught on Ikaria, Poros, Crete and near Nafplio, mostly in the cooks' own kitchens.",
+      "blurb": "Greek island and village cooking — olive oil, wild greens, pies and filo, slow-cooked meat and fish — taught on Ikaria, Poros and near Nafplio, mostly in the cooks' own kitchens.",
       "destinations": [
         {
           "place": "Ikaria",
@@ -31693,72 +31810,6 @@ window.ET_ATLAS = {
           "tripLength": "half a day, or a week",
           "englishTaught": null,
           "englishBasis": "The workshop page is in English and its reviews are from English-speaking guests, but it does not state the teaching language."
-        },
-        {
-          "place": "Crete",
-          "country": "Greece",
-          "region": "Mediterranean",
-          "role": "source",
-          "communityRank": 3,
-          "communityLabel": "Strong",
-          "schools": [
-            "Irini Tzortzoglou, Crete Food & Culture Journey"
-          ],
-          "masters": [
-            "Irini Tzortzoglou"
-          ],
-          "badges": [
-            "school",
-            "master"
-          ],
-          "why": "A week near Hersonissos with Irini Tzortzoglou, who was born and raised in a Cretan village: four cooking classes, olive oil and honey tastings with her, a farm and a winery.",
-          "bestSeason": "May",
-          "level": "Beginner",
-          "id": "greek-cuisine--crete",
-          "schoolsInfo": [
-            {
-              "name": "Irini Tzortzoglou, Crete Food & Culture Journey",
-              "url": "https://irinicooks.com/portfolio/crete-food-culture-journey/",
-              "course": "Crete Food & Culture Journey, 7 nights, 11-18 May 2027",
-              "blurb": "Irini Tzortzoglou grew up in a village on Crete, won MasterChef UK in 2019 and now lives in the Lake District. Once a year she hosts a week at Villa Iokasti, a family-run hotel in Koutouloufari above Hersonissos. There are four cooking classes in all: with her, at a taverna, and at an organic farm, where the page says you watch food cooked on a wood fire before lunch. Her family recipes sit beside dishes from the rest of the island. She leads the olive oil and honey tastings herself, as a trained sommelier of both, and there is a pottery session, a winery and a church and museum visit. The page calls it a food and culture week, not a cooking course, and that is fair: four classes in seven days. It does not say who leads the taverna and farm classes. Places are confirmed one by one, and her journeys page caps the group at 14.",
-              "confidence": "medium",
-              "verify": [
-                "11–18 May 2027",
-                "Four cooking classes in total",
-                "Villa Iokasti, Koutouloufari, Crete"
-              ],
-              "facts": {
-                "where": "Koutouloufari, Crete",
-                "length": "7 nights",
-                "format": "Hosted residential week; four cooking classes, tastings, visits",
-                "class": "14 at most",
-                "price": "From £2,350",
-                "priceNote": "shared one-bed flat; two sharing a two-bed flat £2,450; studio alone £2,500; one-bed alone £2,750; 25% deposit",
-                "from": [
-                  "https://irinicooks.com/portfolio/crete-food-culture-journey/",
-                  "https://irinicooks.com/portfolio/greece-culinary-wellness-retreat-crete/"
-                ],
-                "read": "2026-11-26"
-              },
-              "teachers": {
-                "groups": [
-                  [
-                    "Host, cook and tastings",
-                    [
-                      "Irini Tzortzoglou"
-                    ]
-                  ]
-                ],
-                "from": "https://irinicooks.com/portfolio/crete-food-culture-journey/",
-                "read": "2026-11-26"
-              }
-            }
-          ],
-          "tripTier": 2,
-          "tripType": "Immersion",
-          "tripLength": "one week",
-          "englishTaught": true,
-          "englishBasis": "The page is in English, written by a UK-based host for guests paying in pounds; it does not state the teaching language in words."
         },
         {
           "place": "Nafplio",
