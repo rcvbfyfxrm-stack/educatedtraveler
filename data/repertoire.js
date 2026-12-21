@@ -18674,6 +18674,96 @@ window.ET_ATLAS = {
           "tripType": "Immersion",
           "tripLength": "about a week",
           "englishTaught": true
+        },
+        {
+          "place": "Eastern Sicily",
+          "country": "Italy",
+          "region": "Mediterranean",
+          "role": "scene",
+          "communityRank": 3,
+          "communityLabel": "Strong",
+          "schools": [
+            "Rocca delle Tre Contrade"
+          ],
+          "masters": [
+            "Kyumin Hahn"
+          ],
+          "badges": [
+            "master"
+          ],
+          "why": "A private villa between Etna and the Ionian Sea where, for one spring week, the head chef of Kadeau in Copenhagen and his team teach how their kitchen cooks Sicily's produce: gelato, Nebrodi black-pork butchery and fish, by hand, beside the villa's own chef and her Sicilian classics.",
+          "bestSeason": "Apr",
+          "level": "All levels",
+          "id": "italian-cuisine-and-pasta--eastern-sicily",
+          "schoolsInfo": [
+            {
+              "name": "Rocca delle Tre Contrade",
+              "url": "https://www.thethinkingtraveller.com/italy/sicily/chef-kyumin-hahn-at-rocca-delle-tre-contrade",
+              "course": "Parallel shores: from the Baltic to the Mediterranean, seven nights, 3 to 10 April 2027",
+              "blurb": "Rocca delle Tre Contrade is a private villa on its own hill on Sicily's east coast, booked through The Thinking Traveller as agent; your contract is with the villa's owner, and the villa holds a series of week-long retreats through the year. From 3 to 10 April 2027 Kyumin Hahn, head chef of Kadeau in Copenhagen, brings his team. The page lists hands-on workshops in the villa's professional kitchen: a gelato masterclass with foraged ingredients, butchery of black pork from the Nebrodi mountains, and fish and seafood prepared cooked and raw. At the markets you learn what to look for in local produce; on Etna he cooks over an open fire in a vineyard, as a demonstration; through the week he demonstrates how to forage in season and preserve the yield. Dora Maugeri, the villa's resident chef, holds workshops on Sicilian classics, and the sommelier Alessandro Perricone pours low-intervention wines from Sicily and Etna. Be clear what it is: a week in a private villa, open to all levels of cooking, 18 guests at most, and an expensive one; it is not a professional course. The page does not say how many hours a day are taught or in which language.",
+              "confidence": "high",
+              "verify": [
+                "3rd - 10th April 2027",
+                "Open to all levels of cooking",
+                "Hands-on workshops include a"
+              ],
+              "facts": {
+                "where": "Rocca delle Tre Contrade, eastern Sicily",
+                "length": "7 nights, 3 to 10 April 2027",
+                "format": "Residential; demonstrations and hands-on lessons; all meals and wine",
+                "class": "18 at most",
+                "price": "€8,000",
+                "priceNote": "per person sharing a double, or alone in the smallest single; up to €10,500 sharing; the larger single room €12,600; a double for one on request; all meals, wine and Catania airport transfers included",
+                "from": [
+                  "https://www.thethinkingtraveller.com/italy/sicily/chef-kyumin-hahn-at-rocca-delle-tre-contrade",
+                  "https://www.thethinkingtraveller.com/italy/sicily/chef-kyumin-hahn-at-rocca-delle-tre-contrade/rooms-and-prices",
+                  "https://www.thethinkingtraveller.com/italy/sicily/workshops-at-rocca-delle-tre-contrade"
+                ],
+                "read": "2026-12-21"
+              },
+              "teachers": {
+                "groups": [
+                  [
+                    "Leads the week, with his team from Kadeau",
+                    [
+                      "Kyumin Hahn"
+                    ]
+                  ],
+                  [
+                    "The villa's resident chef, teaching Sicilian classics",
+                    [
+                      "Dora Maugeri"
+                    ]
+                  ],
+                  [
+                    "Leads the tastings and pours the wine",
+                    [
+                      "Alessandro Perricone"
+                    ]
+                  ]
+                ],
+                "from": "https://www.thethinkingtraveller.com/italy/sicily/chef-kyumin-hahn-at-rocca-delle-tre-contrade",
+                "read": "2026-12-21"
+              }
+            }
+          ],
+          "retreat": {
+            "skill": "Sicilian produce, the Kadeau way",
+            "line": "Seven nights at a villa between Etna and the sea, 3 to 10 April 2027, with Kyumin Hahn of Kadeau and his team: gelato, Nebrodi black-pork butchery and fish by hand, Sicilian classics with the villa's chef, fire on Etna as a demonstration. All levels, 18 at most, every meal and the wine included.",
+            "stay": "Seven nights’ accommodation at the private luxury villa Rocca delle Tre Contrade in single and double rooms",
+            "meals": "All meals and wine-tastings including wine and beverages (7 breakfasts, 7 lunches, 7 dinners)",
+            "rest": "The week’s itinerary is designed to be stimulating yet balanced, leaving plenty of time to enjoy the breadth of Rocca delle Tre Contrade’s myriad attractions.",
+            "from": [
+              "https://www.thethinkingtraveller.com/italy/sicily/chef-kyumin-hahn-at-rocca-delle-tre-contrade",
+              "https://www.thethinkingtraveller.com/italy/sicily/chef-kyumin-hahn-at-rocca-delle-tre-contrade/rooms-and-prices"
+            ],
+            "read": "2026-12-21"
+          },
+          "tripTier": 2,
+          "tripType": "Immersion",
+          "tripLength": "about a week",
+          "englishTaught": null,
+          "englishBasis": "The Thinking Traveller's pages are written in English but do not say which language the lessons are taught in."
         }
       ],
       "id": "italian-cuisine-and-pasta",
