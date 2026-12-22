@@ -34141,6 +34141,198 @@ window.ET_ATLAS = {
         "priceNote": "€2,250 a person sharing; single €2,450",
         "confidence": "medium"
       }
+    },
+    {
+      "discipline": "Growing Food in Small Spaces",
+      "category": "culinary",
+      "certBody": "No formal body. A school prints its own certificate, where it gives one at all.",
+      "goldCredential": "None that we found: no outside body sets an exam for these courses.",
+      "blurb": "Growing food where there is no field: under glass, under lights, in water instead of soil, and in the Mars and Moon soil simulants that space farming is tested on.",
+      "id": "growing-food-in-small-spaces",
+      "certShort": "No formal credential",
+      "featured": {
+        "id": "growing-food-in-small-spaces--wageningen",
+        "place": "Wageningen",
+        "country": "Netherlands",
+        "school": "Wageningen University & Research",
+        "url": "https://www.wur.nl/en/education/for-professionals/programmes-and-courses/summer-school-space-farming-food-mars-and-moon",
+        "course": "Summer School Space Farming: Food for Mars and Moon",
+        "description": "Lectures every morning on life beyond Earth, food production in space and the technology behind it, then experiments every afternoon: working with Martian regolith simulants as a substrate to grow food in, with site visits and a team proposal for food production in space. Led by the ecologist Wieger Wamelink.",
+        "duration": "9 days (the page also says two weeks)",
+        "format": "On site, in English, 20 to 40 people",
+        "certification": "A certificate and a mission patch",
+        "fitsBecause": "You grow plants in Mars soil simulant with your own hands, taught by the ecologist who has been experimenting with it since 2013.",
+        "sessions": [],
+        "priceNote": "€1,950",
+        "confidence": "medium"
+      },
+      "sweep": {
+        "date": "2026-12-21",
+        "regions": [
+          "Western Europe",
+          "Southern Europe & Mediterranean",
+          "North America",
+          "East Asia",
+          "Oceania"
+        ],
+        "rejected": [
+          {
+            "name": "Space Plants Lab, University of Florida",
+            "place": "Gainesville, Florida",
+            "url": "https://hos.ifas.ufl.edu/spaceplantslab",
+            "why": "A research lab on growing plants in space and on the Moon, with no course a visitor can book; its one-credit online course for UF students, Feeding Martians, was last listed for spring 2022. Seen on 21 December 2026."
+          },
+          {
+            "name": "MELiSSA Pilot Plant, Universitat Autònoma de Barcelona",
+            "place": "Barcelona",
+            "url": "https://webs.uab.cat/melissapilotplant/en/",
+            "why": "The European Space Agency's closed-loop life-support lab hosts interns, thesis students and visits, but runs no course a cook can book. Seen on 21 December 2026."
+          },
+          {
+            "name": "Crop Physiology Laboratory, Utah State University",
+            "place": "Logan, Utah",
+            "url": "https://qanr.usu.edu/labs/cpl/",
+            "why": "A research lab NASA has funded for over 20 years to study growing food in space, with no course for visitors. Seen on 21 December 2026."
+          },
+          {
+            "name": "Growing Plants in Space (PLSC 167), University of Delaware",
+            "place": "Newark, Delaware",
+            "url": "https://sites.udel.edu/tot/2024/08/07/fall-2024-plsc-167-growing-plants-in-space",
+            "why": "A course for the university's own students, listed for fall 2024. Seen on 21 December 2026."
+          },
+          {
+            "name": "ARC Centre of Excellence in Plants for Space, University of Adelaide",
+            "place": "Adelaide",
+            "url": "https://www.adelaide.edu.au/research/our-research/research-impact-stories/growing-plants-for-space/",
+            "why": "A research centre on growing plants for the Moon and Mars, with no course a cook can book that we could find. Seen on 21 December 2026."
+          },
+          {
+            "name": "Lunar Palace 1, Beihang University",
+            "place": "Beijing",
+            "url": "https://ev.buaa.edu.cn/info/1022/3019.htm",
+            "why": "The sealed habitat that housed four people at a time, in shifts, for 370 days opens to students for tours and open days, not as a course a cook can book. Seen on 21 December 2026."
+          }
+        ],
+        "bounded": "These were the closest calls in a search for courses on growing food in space and in closed rooms, on 21 December 2026. It was not yet a search for hydroponics, microgreens or mushroom courses."
+      },
+      "destinations": [
+        {
+          "place": "Wageningen",
+          "country": "Netherlands",
+          "region": "Western Europe",
+          "role": "scene",
+          "communityRank": 3,
+          "communityLabel": "Strong",
+          "schools": [
+            "Wageningen University & Research"
+          ],
+          "masters": [
+            "Wieger Wamelink"
+          ],
+          "badges": [
+            "scene",
+            "school",
+            "master"
+          ],
+          "why": "Wageningen University's summer school on space farming, led by the ecologist Wieger Wamelink, who has been experimenting with NASA's Mars and Moon soil simulants since 2013.",
+          "bestSeason": "Summer (the next dates are not published yet)",
+          "level": "Beginner -> Intermediate",
+          "id": "growing-food-in-small-spaces--wageningen",
+          "schoolsInfo": [
+            {
+              "name": "Wageningen University & Research (Wageningen Academy)",
+              "url": "https://www.wur.nl/en/education/for-professionals/programmes-and-courses/summer-school-space-farming-food-mars-and-moon",
+              "course": "Summer School Space Farming: Food for Mars and Moon",
+              "blurb": "Each morning, lectures on the potential for life beyond Earth, sustainable food production in space and the technology behind it, from 3D food printing to cell factories. Each afternoon, experiments: working with Martian regolith simulants and testing them as a substrate for food production. Then site visits, and a team proposal for food production in space. It is led by the ecologist Wieger Wamelink, who has been experimenting with NASA's Mars and Moon soil simulants since 2013 and has grown tomatoes, potatoes, green beans, peas and rocket in them, and coordinated by Zhen Liu. It welcomes everyone, is taught in English, and takes 20 to 40 people. You leave with a certificate and a mission patch. The page gives 9 days in one place and two weeks in another, names no venue and has no dates yet for the next edition: ask before you book.",
+              "confidence": "medium: price, teachers, language, group size and programme from the school's own page; no dates or venue published",
+              "facts": {
+                "where": "On site; the page names no venue",
+                "length": "9 days (the page also says two weeks)",
+                "format": "Lectures in the morning, experiments in the afternoon",
+                "language": "English",
+                "class": "20 to 40 people",
+                "price": "€1,950",
+                "priceNote": "next dates not published yet; certificate and mission patch",
+                "from": [
+                  "https://www.wur.nl/en/education/for-professionals/programmes-and-courses/summer-school-space-farming-food-mars-and-moon",
+                  "https://www.wur.nl/en/education/for-professionals/meet-our-course-leader-wieger-wamelink"
+                ],
+                "read": "2026-12-21"
+              },
+              "teachers": {
+                "groups": [
+                  [
+                    "Course leader",
+                    [
+                      "Wieger Wamelink"
+                    ]
+                  ],
+                  [
+                    "Coordinator",
+                    [
+                      "Zhen Liu"
+                    ]
+                  ]
+                ],
+                "from": "https://www.wur.nl/en/education/for-professionals/programmes-and-courses/summer-school-space-farming-food-mars-and-moon",
+                "read": "2026-12-21"
+              }
+            }
+          ],
+          "tripTier": 2,
+          "tripType": "Deep-dive",
+          "tripLength": "nine days to two weeks",
+          "englishTaught": true,
+          "englishBasis": "The page gives English as the language of instruction."
+        },
+        {
+          "place": "Tucson, Arizona",
+          "country": "United States",
+          "region": "North America",
+          "role": "scene",
+          "communityRank": 3,
+          "communityLabel": "Strong",
+          "schools": [
+            "Controlled Environment Agriculture Center, University of Arizona"
+          ],
+          "masters": [],
+          "badges": [
+            "scene",
+            "school"
+          ],
+          "why": "The University of Arizona's Controlled Environment Agriculture Center, whose research includes a prototype Mars-Lunar greenhouse, runs a yearly short course on growing crops in greenhouses.",
+          "bestSeason": "Spring (2027 dates to be announced)",
+          "level": "Beginner -> Professional",
+          "id": "growing-food-in-small-spaces--tucson-arizona",
+          "schoolsInfo": [
+            {
+              "name": "Controlled Environment Agriculture Center (UA-CEAC)",
+              "url": "https://www.ceac.arizona.edu/events/cea-short-course",
+              "course": "26th Greenhouse Crop Production & Engineering Design Short Course",
+              "blurb": "Three days, Wednesday to Friday, from 9 am to about 4:30 pm, at the center's own campus in Tucson, three miles north of the University of Arizona. Lectures by academics and growers; those in the room also get hands-on lessons and in-depth tours each day, and lunch. It is streamed live too, but the lessons and tours are only for the people there, and in-person seats are limited. It is for growers, greenhouse engineers, entrepreneurs, researchers and anyone curious. The center's research includes a prototype Mars-Lunar greenhouse. The page also mentions a fourth day of training workshops. 2027 dates and prices are not published yet.",
+              "confidence": "medium: format, place and audience from the center's own page; no 2027 dates or prices yet",
+              "facts": {
+                "where": "CEAC campus, Tucson",
+                "length": "3 days, Wednesday to Friday",
+                "format": "Lectures, hands-on lessons and tours on site, limited seats; also streamed",
+                "language": "Not stated (the page is in English)",
+                "priceNote": "2027 dates and tickets not published yet",
+                "from": [
+                  "https://www.ceac.arizona.edu/events/cea-short-course",
+                  "https://ceac.arizona.edu/about/about-us",
+                  "https://ceac.arizona.edu/research"
+                ],
+                "read": "2026-12-21"
+              }
+            }
+          ],
+          "tripTier": 1,
+          "tripType": "Taster",
+          "tripLength": "three days",
+          "englishTaught": true,
+          "englishBasis": "The course pages are in English."
+        }
+      ]
     }
   ],
   "enrichedAt": "2026-06-11",
