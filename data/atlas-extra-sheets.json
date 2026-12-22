@@ -6616,6 +6616,7 @@
         "from": "https://unisg.it/en/docenti/andrea-pieroni",
         "on": "2026-12-01",
         "answered": 4,
+        "pull": {"answer": 2, "text": "the real wild cuisine is in the home, not in restaurants."},
         "said": [
           {
             "asked": "Who teaches foraging and wild food well to people who are already professional chefs, and where? A school, a gatherer, a village, anything counts.",
@@ -6640,6 +6641,7 @@
         "from": "https://andyricker.com/about",
         "on": "2026-12-04",
         "answered": 3,
+        "pull": {"answer": 2, "text": "Stop thinking like a Western chef"},
         "_case": "He answered in capitals; set here in sentence case, every word and spelling his.",
         "said": [
           {
