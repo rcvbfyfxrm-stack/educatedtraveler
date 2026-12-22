@@ -1,6 +1,6 @@
 # Atlas night check
 
-_2026-12-21 — 573 published claims re-read against the pages they came from, across 55 open crafts._
+_2026-12-22 — 574 published claims re-read against the pages they came from, across 55 open crafts._
 
 This file is written by `scripts/night-check.py`. It is **not a check** in the sense rule 10 means: no name, no visit, no judgement. It is a machine noticing that a page moved. Nothing here has been changed on the site — that is Arnaud's call, every time.
 
@@ -35,42 +35,44 @@ _none._
 
 Timed out, no DNS, or the connection was refused. Nothing came back, so there is nothing here about the school: the runner's own network fails this way, and has. Never escalated, never a reason to take an entry down. Open one in a browser — that is the only thing that settles it.
 
-- sound-healing · Pokhara Yoga School and Retreat Center — 4 nights, after 6 counted as failing by the older check — URLError: <urlopen error timed out>
+- sound-healing · Pokhara Yoga School and Retreat Center — 5 nights, after 6 counted as failing by the older check — URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
   - https://www.pokharayogaschoolandretreatcenter.com/
-- coffee-and-barista · African Coffee Campus — 19 nights — URLError: <urlopen error [Errno -2] Name or service not known>
+- coffee-and-barista · African Coffee Campus — 20 nights — URLError: <urlopen error [Errno -2] Name or service not known>
   - https://africancoffeecampus.ambrellaluxurysafaris.com/
-- mixology-and-bartending · Asociacion de Cantineros de Cuba (Cuban Bartenders Association) / Havana Club Rum Museum (Museo del Ron) — 76 nights — URLError: <urlopen error [Errno 111] Connection refused>
+- mixology-and-bartending · Asociacion de Cantineros de Cuba (Cuban Bartenders Association) / Havana Club Rum Museum (Museo del Ron) — 77 nights — URLError: <urlopen error [Errno -2] Name or service not known>
   - https://cantineroscuba.org.cu/
-- mixology-and-bartending · Cocktail-making workshop — 76 nights — URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
+- mixology-and-bartending · Cocktail-making workshop — 77 nights — URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
   - https://www.havanaclubmuseum.com/en/experiences/
-- thai-massage · UNESCO's Memory of the World entry for the Epigraphic Archives of Wat Pho — 1 night — RemoteDisconnected: Remote end closed connection without response
-  - https://www.unesco.org/en/memory-world/epigraphic-archives-wat-pho
-- modern-new-technique-cuisine · Category: Literature Member since: 2008 — 2 nights — RemoteDisconnected: Remote end closed connection without response
+- modern-new-technique-cuisine · As a Creative City of Literature, Melbourne — 1 night — RemoteDisconnected: Remote end closed connection without response
   - https://www.unesco.org/en/creative-cities/melbourne
+- classical-french-cuisine · is one of the region's oldest Hudson River estates. — 1 night — TimeoutError: The read operation timed out
+  - https://www.nps.gov/vama/learn/historyculture/index.htm
+- classical-french-cuisine · Explore over 400 acres of buildings and gardens at Hyde Park. — 1 night — TimeoutError: The read operation timed out
+  - https://www.nps.gov/vama/learn/historyculture/index.htm
 
 ## Their certificate does not match — an editorial call, not a death
 
 The server answered; its certificate is issued for another name, so a visitor meets a full-page browser warning before they meet the school. The door is open and the sign on it is broken. Whether an entry can stand behind a wall a reader has to click through is a judgement with a name on it, and it is not this script's.
 
-- **peruvian-cuisine · Le Cordon Bleu Perú** — 25 nights — https://cursoslibrespec.ilcb.edu.pe/diploma-en-gastronomia-peruana/
+- **peruvian-cuisine · Le Cordon Bleu Perú** — 26 nights — https://cursoslibrespec.ilcb.edu.pe/diploma-en-gastronomia-peruana/
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
-- **wine-and-sommellerie · the Union des Grands Crus de Bordeaux on its members and En Primeur Week** — 43 nights — https://www.ugcb.net/en
+- **wine-and-sommellerie · the Union des Grands Crus de Bordeaux on its members and En Primeur Week** — 44 nights — https://www.ugcb.net/en
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.ugcb.net'. (_ssl.c:1011)>
-- **perfumery · Musée International de la Parfumerie** — 97 nights — https://www.museesdegrasse.com/mip/presentation
+- **perfumery · Musée International de la Parfumerie** — 98 nights — https://www.museesdegrasse.com/mip/presentation
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
-- **perfumery · Un conservatoire de plantes à parfum** — 97 nights — https://www.museesdegrasse.com/mip/presentation
+- **perfumery · Un conservatoire de plantes à parfum** — 98 nights — https://www.museesdegrasse.com/mip/presentation
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
 
 ## Back to normal
 
-- kitesurfing · the IKO Kiteboarder levels — Level 3 — Independent
+- kitesurfing · the IKO Kiteboarder levels — Level 1 — Discovery
+- kitesurfing · the IKO Kiteboarder levels — Level 2 — Intermediate
 
 ## Unreadable, not gone
 
 These answered with a 401, 403, 429 or 451 — a firewall refusing a script, not a school that closed. Never escalated, because a check that cries wolf gets muted. If one matters, open it in a browser; that is the only way to know.
 
 - hatha-and-vinyasa-yoga · The Yoga Barn — HTTP 403
-- hatha-and-vinyasa-yoga · Ginseng Yoga — HTTP 403
 - ashtanga-yoga · Stillpoint Yoga London — HTTP 403
 - vipassana-and-meditation · Insight Meditation Society (IMS) — HTTP 403
 - sound-healing · British Academy of Sound Therapy — HTTP 403
@@ -116,9 +118,10 @@ Informational, never escalated. A rejected place going offline is usually the re
 
 - coffee-and-barista · Yirgacheffe / Addis Ababa, as a place on this page — HTTP 403
 - coffee-and-barista · Coffee Craft Academy — URLError: <urlopen error [Errno -2] Name or service not known>
-- mixology-and-bartending · Havana, as a place on this page — URLError: <urlopen error [Errno 111] Connection refused>
+- mixology-and-bartending · Havana, as a place on this page — URLError: <urlopen error [Errno -2] Name or service not known>
 - mixology-and-bartending · European Bartender School New York — HTTP 403
 - modern-new-technique-cuisine · Espai Sucre — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'espaisucre.com'. (_ssl.c:1011)>
+- modern-new-technique-cuisine · Escola d'Hostaleria i Turisme de Girona — HTTP 403
 - modern-new-technique-cuisine · Modernist Cuisine Lab (Nathan Myhrvold) — HTTP 403
 
 ## Claims with nothing to verify against
@@ -135,6 +138,7 @@ These resolve, and that is all we know: no `verify` strings, so the page could h
 - hatha-and-vinyasa-yoga · Ubud, Bali · Radiantly Alive
 - hatha-and-vinyasa-yoga · Ubud, Bali · Ubud Yoga Centre
 - hatha-and-vinyasa-yoga · Encinitas, California · Soul of Yoga
+- hatha-and-vinyasa-yoga · Encinitas, California · Ginseng Yoga
 - ashtanga-yoga · Mysore (Gokulam) · Sharath Yoga Centre (SYC)
 - ashtanga-yoga · Mysore (Gokulam) · K. Pattabhi Jois Ashtanga Yoga Shala (Saraswathi Jois)
 - ashtanga-yoga · Mysore (Gokulam) · Sthalam 8 Ashtanga Yoga Vedanta Centre
@@ -184,6 +188,5 @@ These resolve, and that is all we know: no `verify` strings, so the page could h
 - spearfishing · Côte d'Azur (Cassis to Antibes) · Estérel Sea School
 - spearfishing · Kona, Big Island · Kona Freedivers
 - spearfishing · Kona, Big Island · Top Shot Spearfishing
-- spearfishing · Cabo San Lucas / Sea of Cortez · Spearfishing Baja (Cabo San Lucas)
 
-_313 in total._
+_314 in total._
