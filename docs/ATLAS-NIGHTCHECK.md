@@ -1,6 +1,6 @@
 # Atlas night check
 
-_2026-12-22 — 574 published claims re-read against the pages they came from, across 55 open crafts._
+_2026-12-23 — 583 published claims re-read against the pages they came from, across 56 open crafts._
 
 This file is written by `scripts/night-check.py`. It is **not a check** in the sense rule 10 means: no name, no visit, no judgement. It is a machine noticing that a page moved. Nothing here has been changed on the site — that is Arnaud's call, every time.
 
@@ -12,6 +12,8 @@ Three nights is past a bad evening. Re-verify by hand and either re-date the ent
 
 - **nicoise-and-provencal-cuisine · La Fenière (Nadia Sammut)** — https://www.aubergelafeniere.com/
   - page no longer says: 165 € par personne; à La Fenière, avec Nadia Sammut
+- **kitesurfing · the IKO Kiteboarder levels — Level 4 — Advanced** — https://d8.ikointl.com/course/kiteboarder/advanced
+  - page no longer says: Jump with a grab; Board recovery
 - **kitesurfing · Freeride Tarifa — what it covers** — https://freeridetarifa.com/kitesurf-lessons/
   - page no longer says: Discovery | IKO Lv.1; Intermediate | IKO Lv.2; Independent | IKO Lv.3; Advanced | IKO Lv.4
 - **modern-new-technique-cuisine · as Victoria's oldest winegrowing region, the Yarra Valley has a long history of winemaking** — https://www.visityarravalley.com.au/see-and-do/wineries
@@ -35,38 +37,35 @@ _none._
 
 Timed out, no DNS, or the connection was refused. Nothing came back, so there is nothing here about the school: the runner's own network fails this way, and has. Never escalated, never a reason to take an entry down. Open one in a browser — that is the only thing that settles it.
 
-- sound-healing · Pokhara Yoga School and Retreat Center — 5 nights, after 6 counted as failing by the older check — URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
+- sound-healing · Pokhara Yoga School and Retreat Center — 6 nights, after 6 counted as failing by the older check — URLError: <urlopen error timed out>
   - https://www.pokharayogaschoolandretreatcenter.com/
-- coffee-and-barista · African Coffee Campus — 20 nights — URLError: <urlopen error [Errno -2] Name or service not known>
+- photography · École Nationale Supérieure de la Photographie (ENSP) — 1 night — TimeoutError: The read operation timed out
+  - https://www.ensp-arles.fr/
+- coffee-and-barista · African Coffee Campus — 21 nights — URLError: <urlopen error [Errno -2] Name or service not known>
   - https://africancoffeecampus.ambrellaluxurysafaris.com/
-- mixology-and-bartending · Asociacion de Cantineros de Cuba (Cuban Bartenders Association) / Havana Club Rum Museum (Museo del Ron) — 77 nights — URLError: <urlopen error [Errno -2] Name or service not known>
+- mixology-and-bartending · Asociacion de Cantineros de Cuba (Cuban Bartenders Association) / Havana Club Rum Museum (Museo del Ron) — 78 nights — URLError: <urlopen error [Errno -2] Name or service not known>
   - https://cantineroscuba.org.cu/
-- mixology-and-bartending · Cocktail-making workshop — 77 nights — URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
+- mixology-and-bartending · Cocktail-making workshop — 78 nights — URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
   - https://www.havanaclubmuseum.com/en/experiences/
-- modern-new-technique-cuisine · As a Creative City of Literature, Melbourne — 1 night — RemoteDisconnected: Remote end closed connection without response
+- modern-new-technique-cuisine · As a Creative City of Literature, Melbourne — 2 nights — RemoteDisconnected: Remote end closed connection without response
   - https://www.unesco.org/en/creative-cities/melbourne
-- classical-french-cuisine · is one of the region's oldest Hudson River estates. — 1 night — TimeoutError: The read operation timed out
-  - https://www.nps.gov/vama/learn/historyculture/index.htm
-- classical-french-cuisine · Explore over 400 acres of buildings and gardens at Hyde Park. — 1 night — TimeoutError: The read operation timed out
-  - https://www.nps.gov/vama/learn/historyculture/index.htm
 
 ## Their certificate does not match — an editorial call, not a death
 
 The server answered; its certificate is issued for another name, so a visitor meets a full-page browser warning before they meet the school. The door is open and the sign on it is broken. Whether an entry can stand behind a wall a reader has to click through is a judgement with a name on it, and it is not this script's.
 
-- **peruvian-cuisine · Le Cordon Bleu Perú** — 26 nights — https://cursoslibrespec.ilcb.edu.pe/diploma-en-gastronomia-peruana/
+- **peruvian-cuisine · Le Cordon Bleu Perú** — 27 nights — https://cursoslibrespec.ilcb.edu.pe/diploma-en-gastronomia-peruana/
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
-- **wine-and-sommellerie · the Union des Grands Crus de Bordeaux on its members and En Primeur Week** — 44 nights — https://www.ugcb.net/en
+- **wine-and-sommellerie · the Union des Grands Crus de Bordeaux on its members and En Primeur Week** — 45 nights — https://www.ugcb.net/en
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.ugcb.net'. (_ssl.c:1011)>
-- **perfumery · Musée International de la Parfumerie** — 98 nights — https://www.museesdegrasse.com/mip/presentation
+- **perfumery · Musée International de la Parfumerie** — 99 nights — https://www.museesdegrasse.com/mip/presentation
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
-- **perfumery · Un conservatoire de plantes à parfum** — 98 nights — https://www.museesdegrasse.com/mip/presentation
+- **perfumery · Un conservatoire de plantes à parfum** — 99 nights — https://www.museesdegrasse.com/mip/presentation
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
 
 ## Back to normal
 
-- kitesurfing · the IKO Kiteboarder levels — Level 1 — Discovery
-- kitesurfing · the IKO Kiteboarder levels — Level 2 — Intermediate
+- kitesurfing · the IKO Kiteboarder levels
 
 ## Unreadable, not gone
 
@@ -121,7 +120,6 @@ Informational, never escalated. A rejected place going offline is usually the re
 - mixology-and-bartending · Havana, as a place on this page — URLError: <urlopen error [Errno -2] Name or service not known>
 - mixology-and-bartending · European Bartender School New York — HTTP 403
 - modern-new-technique-cuisine · Espai Sucre — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'espaisucre.com'. (_ssl.c:1011)>
-- modern-new-technique-cuisine · Escola d'Hostaleria i Turisme de Girona — HTTP 403
 - modern-new-technique-cuisine · Modernist Cuisine Lab (Nathan Myhrvold) — HTTP 403
 
 ## Claims with nothing to verify against
@@ -189,4 +187,4 @@ These resolve, and that is all we know: no `verify` strings, so the page could h
 - spearfishing · Kona, Big Island · Kona Freedivers
 - spearfishing · Kona, Big Island · Top Shot Spearfishing
 
-_314 in total._
+_317 in total._
