@@ -17132,7 +17132,7 @@ window.ET_ATLAS = {
               "name": "Chef Jacquy Pfeiffer",
               "url": "https://wetravel.com/trips/terroir-technique-culinary-retreat-alsace-france-winter-2027-terroir-technique-5243952582",
               "course": "Terroir & Technique Culinary Retreat, Alsace, 30 November to 8 December 2027",
-              "blurb": "Jacquy Pfeiffer co-founded The French Pastry School in Chicago in 1995 and wrote The Art of French Pastry, which won a James Beard Foundation Award in 2014. His winter retreat is based in Furdenheim, near Strasbourg: five days of hands-on pastry and baking classes, lodging in an Alsatian cottage and all meals. The day-by-day programme leaves the afternoon after lunch free on each of the five class days, with a whirlpool and sauna at the cottage; the same page's summary and his FAQ describe afternoons back in the kitchen, so ask him which holds. At most eight students, taught in English, with two assistants. A Southwest France week is scheduled for 19 to 26 September 2027.",
+              "blurb": "Jacquy Pfeiffer co-founded The French Pastry School in Chicago in 1995 and wrote The Art of French Pastry, which won a James Beard Foundation Award in 2014. His winter retreat is based in Furdenheim, near Strasbourg: five days of hands-on pastry and baking classes, lodging in an Alsatian cottage and all meals. On the first day you bake in the morning and in the afternoon; for the rest of the week, only in the morning, as he wrote to us on 30 November 2026. By his programme, the afternoon is free on the other class days, with a whirlpool and sauna at the cottage. At most eight students, taught in English, with two assistants. A Southwest France week is scheduled for 19 to 26 September 2027.",
               "confidence": "high",
               "verify": [
                 "Nov 30 - Dec 8, 2027",
@@ -17168,7 +17168,7 @@ window.ET_ATLAS = {
             }
           ],
           "retreat": {
-            "line": "Five days of pastry with Jacquy Pfeiffer in an Alsatian village before Christmas; the day-by-day plan leaves each class-day afternoon free at the cottage. At most eight guests, every meal included.",
+            "line": "Five days of pastry with Jacquy Pfeiffer in an Alsatian village before Christmas; the day-by-day plan leaves every class-day afternoon but the first free at the cottage. At most eight guests, every meal included.",
             "skill": "French pastry",
             "stay": "Luxurious lodging in an Alsatian cottage, each room having a private bathroom",
             "meals": "All meals during the retreat will be included.",
@@ -17548,17 +17548,19 @@ window.ET_ATLAS = {
               "name": "Kruste&Krume (Vienna workshops)",
               "url": "https://krusteundkrume.at/backworkshops/",
               "course": "Croissant and laminated-dough baking workshops",
-              "blurb": "Kruste&Krume is a Vienna bread-baking atelier led by Barbara van Melle and a master baker offering croissant, Kipferl and laminated-dough workshops plus a two-day recipe-development masterclass, though courses run a few hours rather than as multi-day immersions.",
+              "blurb": "Kruste&Krume is a Vienna bread-baking atelier led by Barbara van Melle, today a team of sixteen with master bakers Sebastian Stockinger and Julia Pimingstorfer. It runs croissant, Kipferl and laminated-dough workshops, a course on the original Viennese apple strudel (3.5 hours, €139; a two-hour version, €95) and Rye Sourdough for Newcomers (3.5 hours, €119). Courses run a few hours, not as multi-day immersions.",
               "confidence": "medium",
               "facts": {
                 "where": "Vienna",
-                "length": "3 to 4.5 hours",
+                "length": "2 to 4.5 hours",
                 "format": "A single workshop",
-                "price": "From €159 (croissants)",
+                "price": "From €95",
+                "priceNote": "the two-hour apple strudel; croissants from €159",
                 "from": [
                   "https://krusteundkrume.at/backworkshops/"
                 ],
-                "read": "2026-11-04"
+                "read": "2026-11-04",
+                "corrected": "2026-11-09"
               },
               "verify": [
                 "Buttrige Croissants",
@@ -20093,8 +20095,8 @@ window.ET_ATLAS = {
             {
               "name": "México Lindo Cooking (Chef Alejandra Kauachi)",
               "url": "https://www.mexicolindocooking.com/",
-              "course": "Traditional Mexican cooking classes, 5½ hours; a 6-hour class with the market in Valladolid",
-              "blurb": "Chef Alejandra Kauachi's school, from a family of Mexican and Lebanese cooks. Two kitchens: one on the Ruta de los Cenotes road in Puerto Morelos, on the Caribbean coast in Quintana Roo, the other five minutes outside Valladolid, in Yucatán, where the class starts at the market. The menus are cooked from scratch: salsas, handmade tortillas, tamales, and a Yucatán menu with pork in pibil sauce. The school also lists Rosalía Chay, a Maya cook in her home village of Yaxunah, as a featured chef.",
+              "course": "Cooking classes in Puerto Morelos and in Valladolid, 5.5 hours each; cochinita pibil with Rosalía Chay Chuc in Yaxunah",
+              "blurb": "Chef Alejandra Kauachi's school, from a family of Mexican and Lebanese cooks, in three places, none of them in Mérida. Puerto Morelos, Quintana Roo, about 20 kilometres south of Cancún: hands-on classes in a jungle setting, five menus from different regions of Mexico, one of them Yucatán's, cooked from scratch; 5.5 hours. Valladolid, Yucatán, about two hours from Mérida: a guided visit to the local market, then the kitchen, to cook and eat together; 5.5 hours. Yaxunah, Yucatán, about 20 minutes from Chichén Itzá: a separate experience with Chef Rosalía Chay Chuc in her home village, where cochinita pibil cooks in the pib, the Maya underground oven, for up to 12 hours; Fridays, Saturdays and Sundays. The school also runs a Mole & Tequila Masterclass, and puts together multi-day trips that combine the three places, with stays in its own rooms.",
               "confidence": "medium",
               "photos": {
                 "given": "2026-11-02",
@@ -20162,18 +20164,21 @@ window.ET_ATLAS = {
                 ]
               },
               "facts": {
-                "where": "Puerto Morelos and Valladolid",
-                "length": "5½ to 6 hours",
-                "format": "Hands-on class, one menu cooked from scratch, eaten together at the end",
+                "where": "Puerto Morelos, Valladolid and Yaxunah",
+                "length": "5.5 hours in Puerto Morelos and in Valladolid",
+                "format": "In the two kitchens: hands-on class, one menu from scratch, eaten together at the end",
+                "price": "US$139",
+                "priceNote": "per person in Puerto Morelos; US$110 with Rosalía Chay Chuc in Yaxunah; for Valladolid, ask the school",
                 "from": [
                   "https://www.mexicolindocooking.com/"
                 ],
-                "read": "2026-11-04"
+                "read": "2026-11-04",
+                "corrected": "2026-12-24"
               },
               "teachers": {
                 "groups": [
                   ["Your host", ["Alejandra Kauachi"]],
-                  ["Featured chefs", ["Claudia", "Rosalía Chay (Yaxunah)"]]
+                  ["Featured chefs", ["Claudia", "Rosalía Chay Chuc (Yaxunah)"]]
                 ],
                 "from": "https://www.mexicolindocooking.com/",
                 "read": "2026-11-04"
@@ -20876,40 +20881,16 @@ window.ET_ATLAS = {
               "photos": {
                 "given": "2026-12-08",
                 "source": "asked",
-                "thumb": "/images/atlas/wine-and-sommellerie--pommard/ecole-v-01-the-class.jpg",
-                "card": "/images/atlas/wine-and-sommellerie--pommard/ecole-v-01-the-class.jpg",
-                "focal": "50% 45%",
+                "thumb": "/images/atlas/wine-and-sommellerie--pommard/ecole-v-02-tasting-notes.jpg",
+                "card": "/images/atlas/wine-and-sommellerie--pommard/ecole-v-02-tasting-notes.jpg",
+                "focal": "60% 55%",
                 "items": [
-                  {
-                    "src": "/images/atlas/wine-and-sommellerie--pommard/ecole-v-01-the-class.jpg",
-                    "w": 1500,
-                    "h": 1000,
-                    "wide": true,
-                    "alt": "An École V class at its tables, each place set with a row of tasting glasses and the course papers; a student in the foreground reads her notes, pen in hand.",
-                    "caption": "The class at its tables."
-                  },
                   {
                     "src": "/images/atlas/wine-and-sommellerie--pommard/ecole-v-02-tasting-notes.jpg",
                     "w": 1600,
                     "h": 1537,
                     "alt": "A student's hand writes tasting notes in a notebook beside two glasses of red wine on a white table.",
                     "caption": "Tasting notes, glass by glass."
-                  },
-                  {
-                    "src": "/images/atlas/wine-and-sommellerie--pommard/ecole-v-03-the-classroom.jpg",
-                    "w": 1500,
-                    "h": 1000,
-                    "wide": true,
-                    "alt": "A student lifts a glass of red wine to look at it, a laptop open in front of her and a row of bottles behind.",
-                    "caption": "The classroom."
-                  },
-                  {
-                    "src": "/images/atlas/wine-and-sommellerie--pommard/ecole-v-04-students-tasting.jpg",
-                    "w": 1600,
-                    "h": 1066,
-                    "wide": true,
-                    "alt": "Three women in white shirts hold glasses of red wine and laugh together in a bright hall with tall windows.",
-                    "caption": "Tasting together."
                   },
                   {
                     "src": "/images/atlas/wine-and-sommellerie--pommard/ecole-v-05-clos-marey-monge.jpg",
@@ -20930,7 +20911,7 @@ window.ET_ATLAS = {
                 ]
               },
               "course": "WSET Level 2 Award in Wines (also Level 1, a two-day Level 2 and Level 3)",
-              "blurb": "École V is the wine school of Château de Pommard, founded in 1726, whose Clos Marey-Monge is a 20-hectare organic and biodynamic vineyard. Its WSET Level 2 runs over three days, 18 hours of class and 44 wines from France, Europe and the New World, with one of its WSET-certified educators and fourteen students at most. The syllabus takes in how wine is made, the key grapes and regions, labels, sparkling, sweet and fortified wines and the principles of food and wine pairing, and how the château farms biodynamically. The exam is in the last hour. Sessions run in French and in English.",
+              "blurb": "École V is the wine school of Château de Pommard, founded in 1726, whose Clos Marey-Monge is a 20-hectare organic and biodynamic vineyard. Its WSET Level 2 runs over three days, 18 hours of class and 44 wines from France, Europe and the New World, with one of its WSET-certified educators and fourteen students at most. The syllabus takes in how wine is made, the key grapes and regions, labels, sparkling, sweet and fortified wines and the principles of food and wine pairing, and how the château farms biodynamically. The exam is in the last hour: if you pass it you get the Level 2 Award, and the result comes two months after the course. Sessions run in French and in English.",
               "confidence": "high",
               "verify": [
                 "44 Wines",
@@ -20942,7 +20923,7 @@ window.ET_ATLAS = {
                 "format": "9am-5pm; the exam in the last hour",
                 "class": "14 students at most",
                 "language": "English or French, by session",
-                "credential": "WSET Level 2 Award in Wines",
+                "credential": "WSET Level 2 Award in Wines, if you pass the exam; result two months later",
                 "price": "€750",
                 "priceNote": "three-day Level 2; the two-day intensive is €690",
                 "from": [
@@ -20950,7 +20931,8 @@ window.ET_ATLAS = {
                   "https://chateaudepommard.com/ecole-v/",
                   "https://chateaudepommard.com/"
                 ],
-                "read": "2026-12-08"
+                "read": "2026-12-08",
+                "corrected": "2026-12-23"
               },
               "teachers": {
                 "groups": [
@@ -22006,7 +21988,7 @@ window.ET_ATLAS = {
               "name": "Sapori e Saperi",
               "url": "https://www.sapori-e-saperi.com/mozzarella--its-cousins.html",
               "course": "Mozzarella & its Cousins, six days, 24 to 29 January or 21 to 26 February 2027",
-              "blurb": "Sapori e Saperi, already on the Atlas for salumi, runs this course in the Cilento. It is designed and led by Maria Sarnataro, who teaches cheese and wine. On the second morning you watch and assist the staff at Tenuta Chirico, from the whey starter to the spinning and shaping, which the page says takes four to five hours. The next day you make mozzarella yourself there, from buffalo and cow's milk, with the owner and head cheesemaker; then on each of the next two days at Caseificio Prime Querce, an organic buffalo farm and dairy, working alongside its head cheesemaker Antonio Daniele, whom the page names as your teacher; burrata comes in on the first of those days. The page writes the course for cheesemakers, cheese vendors, dairy farmers, chefs and keen amateurs, says it is taught in English, and gives one free afternoon. You sleep at Agriturismo La Petrosa, then at Aia Resort Cilento.",
+              "blurb": "Sapori e Saperi, already on the Atlas for salumi, runs this course in the Cilento. It is designed and led by Maria Sarnataro, who teaches cheese and wine. On the second morning you watch and assist the staff at Tenuta Chirico, from the whey starter to the spinning and shaping, which the page says takes four to five hours. The next day you make mozzarella yourself there, from buffalo and cow's milk, with the owner and head cheesemaker; then on each of the next two days at Caseificio Prime Querce, an organic buffalo farm and dairy, working alongside its head cheesemaker Antonio Daniele, whom the page names as your teacher; burrata comes in on the first of those days. The page writes the course for cheesemakers, cheese vendors, dairy farmers, chefs and keen amateurs, says it is taught in English, and gives one free afternoon. Erica Jarman of Sapori e Saperi requires that you already know how to make cheese: mozzarella, she wrote to us on 18 December 2026, is one of the most difficult to make well. You sleep at Agriturismo La Petrosa, then at Aia Resort Cilento.",
               "confidence": "high",
               "verify": [
                 "Maximum course size: 5 people",
@@ -33736,9 +33718,9 @@ window.ET_ATLAS = {
           "masters": [
             "Massimo Bacci",
             "Ismaele Turri",
-            "Antonio Lena",
             "Daniele Lena",
-            "Fausto Guadagni"
+            "Fausto Guadagni",
+            "Gino Rocchi"
           ],
           "badges": [
             "scene",
@@ -33746,7 +33728,7 @@ window.ET_ATLAS = {
             "master"
           ],
           "why": "Tuscany, where five norcini show seven people at most, in their workshops, how a pig becomes prosciutto, salami and lardo, with sausages and salami made by hand.",
-          "bestSeason": "Once a year (2027: 4-9 Mar)",
+          "bestSeason": "Three times a year, in winter (2027: 4-9 Mar, 25-30 Nov)",
           "level": "Beginner -> Professional",
           "id": "butchery-and-charcuterie--tuscany",
           "schoolsInfo": [
@@ -33754,7 +33736,7 @@ window.ET_ATLAS = {
               "name": "Sapori e Saperi",
               "url": "https://www.sapori-e-saperi.com/advanced-salumi-course-tuscany.html",
               "course": "Advanced Salumi Course Tuscany",
-              "blurb": "Six days and five nights with Tuscan norcini, organised by Sapori e Saperi: prosciutto with Antonio and Daniele Lena; pig to salumi with norcino Ismaele Turri, from butchering the pig and the Modena cut to shaping prosciutto and spalla and salting whole pieces; sausages, salami and lardo with norcino Massimo Bacci; Lardo di Colonnata with Fausto Guadagni; and a production run at the Rocchi family salumificio. The page calls the sessions with the norcini hands-on, and you may take notes, photos and videos; the Rocchi production run is listed as observation. Seven people at most, for pig breeders, butchers, chefs and amateurs. Accommodation, local transport, breakfasts, five lunches and four dinners are included. The page does not say which language it is taught in.",
+              "blurb": "Six days and five nights with Tuscan norcini, organised by Sapori e Saperi: prosciutto with Daniele Lena; pig to salumi with norcino Ismaele Turri, from butchering the pig and the Modena cut to shaping prosciutto and spalla and salting whole pieces; sausages, salami and lardo with norcino Massimo Bacci; Lardo di Colonnata with Fausto Guadagni; and a production run at the Rocchi family salumificio. The page calls the sessions with the norcini hands-on, and you may take notes, photos and videos; the Rocchi production run is listed as observation. Seven people at most, for pig breeders, butchers, chefs and amateurs. Accommodation, local transport, breakfasts, five lunches and four dinners are included. It is taught in English: the norcini speak Italian and Erica Jarman, who runs the course, translates.",
               "confidence": "high",
               "verify": [
                 "March 4–9",
@@ -33765,24 +33747,26 @@ window.ET_ATLAS = {
                 "where": "Garfagnana, Colonnata and Lucca",
                 "length": "6 days, 5 nights",
                 "format": "Hands-on sessions with norcini",
+                "language": "English; the norcini speak Italian, translated",
                 "class": "7 at most",
                 "price": "€1,900",
-                "priceNote": "with 5 nights, local transport and most meals; 2027: 4 to 9 March (14 to 19 January cancelled)",
+                "priceNote": "with 5 nights' accommodation, local transport and most meals; 2027: 4 to 9 March and 25 to 30 November (14 to 19 January cancelled)",
                 "from": [
                   "https://www.sapori-e-saperi.com/advanced-salumi-course-tuscany.html"
                 ],
-                "read": "2026-11-27"
+                "read": "2026-11-27",
+                "corrected": "2026-12-20"
               },
               "teachers": {
                 "groups": [
                   [
-                    "Norcini and producers",
+                    "Norcini",
                     [
                       "Massimo Bacci",
                       "Ismaele Turri",
-                      "Antonio Lena",
                       "Daniele Lena",
-                      "Fausto Guadagni"
+                      "Fausto Guadagni",
+                      "Gino Rocchi"
                     ]
                   ]
                 ],
@@ -33794,7 +33778,8 @@ window.ET_ATLAS = {
           "tripTier": 2,
           "tripType": "Deep-dive",
           "tripLength": "six days",
-          "englishTaught": null
+          "englishTaught": true,
+          "englishBasis": "Erica Jarman, who runs the course, wrote to us on 20 December 2026: it is taught in English; the norcini speak Italian and she translates."
         },
         {
           "place": "Parma and Bologna",
@@ -33840,11 +33825,12 @@ window.ET_ATLAS = {
                 "language": "English",
                 "class": "7 at most",
                 "price": "€2,100",
-                "priceNote": "with 4 nights, local transport and most meals; 2027: 13 to 17 March",
+                "priceNote": "with 4 nights' accommodation, local transport and most meals; 2027: 13 to 17 March",
                 "from": [
                   "https://www.sapori-e-saperi.com/advanced-salumi-course-bologna-parma.html"
                 ],
-                "read": "2026-11-27"
+                "read": "2026-11-27",
+                "corrected": "2026-12-20"
               },
               "teachers": {
                 "groups": [

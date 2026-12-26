@@ -2267,13 +2267,28 @@ def credential_section(d, x=None):
         return ""
     if not d.get("goldCredential"):
         return ""
+    # ⚠ 25 Dec 2026: on a PLACE page this block read as what the school on that page
+    # gives. A school that teaches WSET Level 2 found "Level 4 Diploma" under "What you
+    # walk away with" on its own page, and wrote to say so. The craft's top credential
+    # stays on the place page, named as the top of the craft; what a school gives is on
+    # its own card ("You leave with"), and the block says so where a card carries it.
+    # A craft whose line starts "None" claims nothing, so it keeps the old heading.
+    if x is None or d["goldCredential"].lstrip().lower().startswith("none"):
+        label, head, here = "What you walk away with", "The credential that counts here", ""
+    else:
+        label, head = "The top of this craft", "The credential that counts most"
+        here = ('<p class="meta" style="margin-top:10px">This is the top of the craft, not a '
+                'description of the courses on this page. What you leave with is on a '
+                'school\u2019s card, above, where the school states it.</p>'
+                if any((s_.get("facts") or {}).get("credential") for s_ in x.get("schoolsInfo") or [])
+                else "")
     body = (f'<p style="opacity:.82;font-size:15px;max-width:62ch"><strong style="font-weight:500">{e(d["goldCredential"])}</strong>'
-            + (f' · Certifying body: {e(d["certBody"])}' if d.get("certBody") else "") + '</p>'
+            + (f' · Certifying body: {e(d["certBody"])}' if d.get("certBody") else "") + '</p>' + here +
             '<p class="meta" style="margin-top:10px">That is the one an outside body sets and marks, '
             'which is what separates it from a certificate a school prints itself \u2014 that proves you '
             'attended. We name which of the two a course actually gives you; ask the school the same '
             'question before you pay, and judge the answer yourself.</p>')
-    return f'<section><div class="wrap prose"><div class="mono">What you walk away with</div><h2>The credential that counts here</h2>{body}</div></section>'
+    return f'<section><div class="wrap prose"><div class="mono">{label}</div><h2>{head}</h2>{body}</div></section>'
 
 def coverage_block(d, x):
     """What each course here says it covers, against the craft's ladder.
@@ -3380,7 +3395,10 @@ SCHOOL_FACT_KEYS = (
     ("language", "Taught in"), ("class", "Class size"), ("credential", "You leave with"),
     ("price", "Price"),
 )
-_FACT_META = {"priceNote", "read", "from"}
+# `corrected`: the day the school itself corrected these facts in writing (25 Dec 2026).
+# Without it the line "Facts read on the school's own pages" claims a page as the source
+# of a figure that came by mail.
+_FACT_META = {"priceNote", "read", "from", "corrected"}
 
 
 def school_facts(d, x, s_, is_pick):
@@ -3630,7 +3648,9 @@ def school_card(d, x, s_, page_id, facts=None, labels=()):
     indep_html = f'<p class="snote">{e(indep)}</p>' if indep else ""
     foot = (f'<div class="sfoot">{visit}{rating_html}{interest}</div>{indep_html}'
             if (visit or rating_html or interest) else indep_html)
-    read = (f'<p class="sread">Facts read on the school\'s own pages, {e(pretty_date(own["read"]))}.</p>'
+    _corr = (f'; corrected by the school in writing, {e(pretty_date(own["corrected"]))}'
+             if own.get("corrected") else "")
+    read = (f'<p class="sread">Facts read on the school\'s own pages, {e(pretty_date(own["read"]))}{_corr}.</p>'
             if own.get("read") else "")
 
     # The fold: everything that is not on the face, in one place, closed.
