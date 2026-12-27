@@ -23,6 +23,7 @@ page and on every craft sheet. What lives here is only the frame around it —
 NOTE_CSS and note_section() below. One note on the site.
 """
 import html
+import json
 import re
 from pathlib import Path
 
@@ -43,6 +44,63 @@ WORLD_COLOR = {
     "movement": "#4e7b78",
     "wellness": "#4e7b78",
 }
+
+# ── which world a craft belongs to ──────────────────────────────────────────
+# Moved here from build-atlas-pages.py on 27 Dec 2026, unchanged, so the build, the
+# browse home and night-check.py resolve a craft's world with ONE function.
+MOVEMENT_RE = re.compile(r"(dance|tango|flamenco|capoeira|salsa|bharatanatyam)", re.I)
+# Named one by one, exactly as /browse did: the fighting arts read as Movement to a
+# person choosing, whatever category the data files them under. Drop this and Karate
+# and Brazilian Jiu-Jitsu turn up under "The Wild — mountains, sea, open".
+MOVEMENT_IDS = {"muay-thai", "brazilian-jiu-jitsu", "karate", "kung-fu", "capoeira",
+                "flamenco-and-dance", "argentine-tango", "salsa",
+                "bharatanatyam-indian-classical-dance", "ecstatic-dance-and-movement"}
+WORLD_OF = {"wellness": "wellness", "adventure": "adventure", "creative": "creative", "culinary": "culinary"}
+# Same rule as MOVEMENT_IDS, pointing the other way. Wildlife Photography belongs in
+# Creative in the data — it is photography, and it sits beside Photography — but nobody
+# hunting it browses "Craft & Making". They open The Wild. The breadcrumb still reads
+# Creative; only the world a person filters by changes.
+ADVENTURE_IDS = {"wildlife-photography"}
+
+
+def world_of(name, category, disc_id=""):
+    if disc_id in MOVEMENT_IDS or MOVEMENT_RE.search(name or ""):
+        return "movement"
+    if disc_id in ADVENTURE_IDS:
+        return "adventure"
+    return WORLD_OF.get(category, "creative")
+
+
+# ── what the Atlas shows ────────────────────────────────────────────────────
+# Arnaud, 16 Dec 2026: "hide the non-culinary crafts on the atlas". Widened 21 Dec:
+# what a working yacht chef can use belongs too. So it is a keep-list, and it lives in
+# ONE place: data/atlas-extra-sheets.json -> shown = {"worlds": [...], "alsoCrafts": [...]}.
+# A craft is shown when its world is listed or its own id is. Every other craft is
+# HIDDEN, never deleted: off the browse home, off the sitemap, its pages still answer a
+# link and carry noindex, and the night check stops reading it. The build, the browse
+# home and night-check.py all ask this one function, so they cannot disagree.
+# No `shown` key, or all five worlds in it, hides nothing: the Atlas is as it was.
+def hidden_crafts(manifest, crafts):
+    """The ids, out of `crafts` (records with id, discipline, category), that are not shown."""
+    sh = manifest.get("shown")
+    if sh is None:
+        return set()
+    worlds, also = list(sh.get("worlds") or []), list(sh.get("alsoCrafts") or [])
+    ids = {c["id"] for c in crafts}
+    stray = [w for w in worlds if w not in WORLD_COLOR] + [c for c in also if c not in ids]
+    if stray or not worlds:
+        raise SystemExit(
+            "atlas_hub: `shown` in data/atlas-extra-sheets.json must list at least one world "
+            f"out of {', '.join(sorted(WORLD_COLOR))}, and `alsoCrafts` only crafts that exist. "
+            + (f"Not known: {', '.join(stray)}." if stray else "`worlds` is empty: that would hide the whole Atlas."))
+    return {c["id"] for c in crafts
+            if world_of(c["discipline"], c["category"], c["id"]) not in worlds and c["id"] not in also}
+
+
+def craft_of(path):
+    """The craft an /atlas/ address belongs to: <craft>, <craft>--<place> or <craft>-in-depth."""
+    slug = path.strip("/").split("/")[-1] if path.startswith("/atlas/") else ""
+    return slug.split("--")[0].removesuffix("-in-depth")
 
 
 # ── the worldwide sweep: what was looked at, and what did not clear ─────────
@@ -1147,7 +1205,7 @@ RETREAT_CSS = (RAIL_CSS + """
 
 
 def build(analytics, site, total, n_open, generated_at, craft_nav="", opened=(),
-          n_asked=0, retreats=()):
+          n_asked=0, retreats=(), shown=None):
     """Turn the live /browse file into /atlas/index.html.
 
     Everything that makes the page what it is comes from the template. Only the
@@ -1212,6 +1270,19 @@ def build(analytics, site, total, n_open, generated_at, craft_nav="", opened=(),
     t = t.replace('<script src="/js/repertoire.js"></script>\n<script src="/js/atlas-ratings.js"></script>',
                   '<script src="/js/atlas-index.js"></script>\n'
                   '<script src="/js/atlas-index-shim.js"></script>')
+
+    # 3b. what the page shows: the keep-list, handed to the page's own script. Only when
+    #     it hides something (see hidden_crafts above); otherwise the line stays null.
+    #     Asserted like the band's anchor: a page that silently lost the switch would
+    #     draw every craft again and look finished.
+    _sw = "var SHOWN=null;/*ATLAS_SHOWN*/"
+    if t.count(_sw) != 1:
+        raise SystemExit("atlas_hub: expected exactly one `" + _sw + "` in "
+                         "scripts/atlas-hub-template.html — the keep-list has nowhere to go.")
+    if shown:
+        t = t.replace(_sw, "var SHOWN=" + json.dumps(
+            {"worlds": list(shown.get("worlds") or []), "alsoCrafts": list(shown.get("alsoCrafts") or [])},
+            separators=(",", ":")) + ";", 1)
 
     # 4. the two rules the move adds
     t = t.replace("</style>\n</head>", HUB_EXTRA_CSS + "</style>\n</head>", 1)

@@ -48,6 +48,9 @@ still looks finished, and is wrong. That is the failure mode this file exists fo
      and the circles counted off the built HTML against the data they came from,
      because a block that renders its heading and drops its list is the failure
      this file has now caught three times.
+  22. a craft the Atlas does not show (data/atlas-extra-sheets.json -> shown) is off
+      the sitemap and the A–Z list, and every page the build writes for it carries
+      noindex: a hidden craft that is still indexed is not hidden.
 
 Exit 0 = all clear. Exit 1 = do not ship it.
 """
@@ -1032,6 +1035,26 @@ for _p21 in sorted((ROOT / "website/atlas").glob("*--*.html")):
 if not _seen21:
     bad("check 21 inspected no place page — it is blind, not passing. Look for data-dest= "
         "on the school cards in build-atlas-pages.school_card().")
+
+# ── 22. the keep-list is honoured where a reader or a crawler meets it ─────
+# Hand-written sheets (preserve) are never rebuilt, so the robots line is not asked of
+# them. No `shown` key, or all five worlds in it: nothing is hidden, nothing to check.
+_hid22 = atlas_hub.hidden_crafts(_extra, [d for d in _disc if d["id"] not in _extra.get("retired", {})])
+for _u in re.findall(r"<loc>[^<]*?(/atlas/[^<]*)</loc>", (ROOT / "website/sitemap.xml").read_text()):
+    if atlas_hub.craft_of(_u) in _hid22:
+        bad(f"sitemap.xml lists {_u}: a page of a craft the Atlas does not show (check 22)")
+for _p22 in sorted((ROOT / "website/atlas").glob("*.html")):
+    if (atlas_hub.craft_of("/atlas/" + _p22.stem) in _hid22 and _p22.name not in _extra["preserve"]
+            and '<meta name="robots" content="noindex' not in _p22.read_text()):
+        bad(f"{_p22.name}: its craft is not shown on the Atlas and the page does not carry noindex")
+_nav22 = re.search(r'<details class="craftnav">.*?</details>', html, re.S)
+for _c in sorted(_hid22):
+    if not _nav22 or f'href="/atlas/{_c}"' in _nav22[0]:
+        bad(f"the A–Z list on /atlas is missing, or links {_c}, a craft the Atlas does not show")
+        break
+if bool(_hid22) != ("var SHOWN={" in html):
+    bad("the browse home and the keep-list disagree about whether anything is hidden: "
+        "`var SHOWN=` in website/atlas/index.html against `shown` in the manifest")
 
 # ── verdict ────────────────────────────────────────────────────────────────
 if fails:

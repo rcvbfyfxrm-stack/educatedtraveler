@@ -85,6 +85,9 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import atlas_hub
+
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data/atlas-verify-state.json"
 REPORT = ROOT / "docs/ATLAS-NIGHTCHECK.md"
@@ -133,7 +136,13 @@ def load():
     unlocked = json.loads((ROOT / "data/atlas-unlocked.json").read_text())
     manifest = json.loads((ROOT / "data/atlas-extra-sheets.json").read_text())
     open_ids = set(unlocked.get("open") or {}) | set(manifest.get("pinnedOpen") or [])
-    return disc, open_ids, manifest
+    # A craft the Atlas does not show is not re-read: nobody is shown its claims. The
+    # keep-list is `shown` in the manifest, asked through the same function the build
+    # uses, so the two cannot disagree about which crafts those are. Such a craft is
+    # simply not open as far as this script is concerned: it is never fetched, so it can
+    # never be counted, never escalate, and never turn the run red.
+    hidden = atlas_hub.hidden_crafts(manifest, disc + (manifest.get("hubCards") or [])) & open_ids
+    return disc, open_ids - hidden, manifest, hidden
 
 
 def manifest_claims(manifest, open_ids, only=None):
@@ -365,12 +374,20 @@ def main():
     ap.add_argument("--workers", type=int, default=8)
     a = ap.parse_args()
 
-    disc, open_ids, manifest = load()
+    disc, open_ids, manifest, hidden = load()
     rows = claims(disc, open_ids, a.craft) + manifest_claims(manifest, open_ids, a.craft)
+    # What the keep-list left unread tonight, said in one line: counted, never fetched.
+    left = claims(disc, hidden, a.craft) + manifest_claims(manifest, hidden, a.craft)
+    n_left = len({c["craft"] for c in left} | ({a.craft} & hidden if a.craft else hidden))
+    since = (manifest.get("shown") or {}).get("since")
+    skipped = (f"{n_left} open craft{'s' if n_left != 1 else ''} and {len(left)} "
+               f"claim{'s' if len(left) != 1 else ''} skipped: not shown on the Atlas"
+               f"{' since ' + since if since else ''}; set `shown` back in "
+               "data/atlas-extra-sheets.json to read them again.") if n_left else ""
     if a.limit:
         rows = rows[:a.limit]
     if not rows:
-        print("night-check: nothing to check.")
+        print("night-check: nothing to check." + (f"\n  · {skipped}" if skipped else ""))
         return 0
 
     today = dt.date.today().isoformat()
@@ -454,13 +471,15 @@ def main():
     STATE.write_text(json.dumps(state, indent=2, ensure_ascii=False) + "\n")
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text(report(today, results, chronic, newly_dead, recovered, thin, rejects,
-                             blocked, unreachable, insecure, network_suspect, entries))
+                             blocked, unreachable, insecure, network_suspect, entries, skipped))
 
     bad = [r for r in results if not r["ok"] and not r.get("blocked") and not r["kind"]
            and r["what"] != "rejected"]
     print(f"night-check {today}: {len(results)} claims on {len({r['craft'] for r in results})} "
           f"open crafts · {len(bad)} not confirmed · {len(chronic)} failing {FAIL_AFTER}+ nights "
           f"· {len(blocked)} unreadable (bot-blocked) · {len(thin)} with nothing to verify against")
+    if skipped:
+        print(f"  · {skipped}")
     if unreachable or insecure:
         print(f"  · {len(unreachable)} we could not reach · {len(insecure)} whose certificate "
               "does not match — neither is a school closing, and neither escalates")
@@ -479,7 +498,7 @@ def main():
 
 
 def report(today, results, chronic, newly_dead, recovered, thin, rejects, blocked,
-           unreachable=(), insecure=(), network_suspect=False, entries=None):
+           unreachable=(), insecure=(), network_suspect=False, entries=None, skipped=""):
     def rows_for(rs, fn):
         return "\n".join(fn(r) for r in rs) or "_none._"
 
@@ -499,6 +518,7 @@ def report(today, results, chronic, newly_dead, recovered, thin, rejects, blocke
         f"_{today} — {len(results)} published claims re-read against the pages they came "
         f"from, across {len(crafts)} open crafts._",
         "",
+        *([f"_{skipped}_", ""] if skipped else []),
         *(["> **Tonight's run reached almost nothing, so nothing was counted.** "
            f"{len([r for r in results if r['kind'] == 'unreachable'])} of {len(results)} "
            "claims never got a response, which is a statement about the machine that ran "

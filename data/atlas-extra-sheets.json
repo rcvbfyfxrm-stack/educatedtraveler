@@ -88,6 +88,19 @@
     "spanish-cuisine-tapas-and-rice",
     "growing-food-in-small-spaces"
   ],
+  "_shown_comment": "What the Atlas shows. Arnaud, 16 Dec 2026: 'hide the non-culinary crafts on the atlas'. Widened 21 Dec 2026: a skill a working yacht chef can use belongs too. So it is a keep-list, and this key is its ONLY home: scripts/build-atlas-pages.py, scripts/atlas_hub.py, the browse home and scripts/night-check.py all read it through atlas_hub.hidden_crafts(). A craft is SHOWN when its world is in `worlds` (culinary, adventure, creative, movement, wellness) or its id is in `alsoCrafts`. Every other craft is HIDDEN, never deleted: off the browse home, its A-Z list, the sitemap and the rails of shown crafts; its pages still answer a link and carry noindex; the night check stops reading it. To show one more craft, add ONE line with its id to `alsoCrafts`; to hide it again, take that line out. To bring everything back, list all five worlds or delete this key. `since` is the day the switch went live, printed by the night check: set it on the day of the push. Ruled by Arnaud on 27 Dec 2026: gastronomy and yachting only; Japanese knife-making and self-sufficiency for food count as in. Photography and spearfishing were put to him the same day and are not in the list.",
+  "shown": {
+    "since": "2026-12-27",
+    "worlds": [
+      "culinary"
+    ],
+    "alsoCrafts": [
+      "sailing-and-yachtmaster",
+      "yacht-crew-and-stcw",
+      "japanese-knife-making",
+      "self-sufficiency"
+    ]
+  },
   "_hubCards_comment": "Only for crafts that exist as a hand-written sheet but have no record in data/repertoire.js, so the browse home can show them a card. Every field transcribed verbatim from the sheet itself — nothing invented.",
   "hubCards": [],
   "_craftFamilies_comment": "Curated adjacency for the 'Close to this on the map' block on every craft page. Hand-grouped on purpose: a scored similarity pass paired Muay Thai with Thai massage on the word 'Thai'. A craft may sit in several families; the builder takes one from each in turn. Every craft must be in at least one family or the build stops.",

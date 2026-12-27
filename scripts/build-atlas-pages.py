@@ -136,6 +136,14 @@ for _d in DISC:
         RETREATS.append((_d, _x))
 HUB_CARDS = MANIFEST.get("hubCards", [])
 
+# ── what the Atlas shows (Arnaud, 16 Dec 2026, widened 21 Dec) ──────────────
+# The keep-list is data/atlas-extra-sheets.json -> shown; the rule and its reasons are
+# beside atlas_hub.hidden_crafts(), which night-check.py asks too. A HIDDEN craft is
+# still built in full, so every link already shared lands on the same page: it is only
+# kept off the browse home, the A-Z list, the sitemap and the rails of the crafts that
+# are shown, and its pages carry noindex. Empty set = nothing is hidden.
+HIDDEN = atlas_hub.hidden_crafts(MANIFEST, DISC + HUB_CARDS)
+
 UNLOCK_PATH = ROOT / "data/atlas-unlocked.json"
 if not UNLOCK_PATH.exists():
     raise SystemExit("build-atlas-pages: data/atlas-unlocked.json is missing.\n"
@@ -1312,7 +1320,10 @@ def related_crafts(craft_id, n=4):
     for label, ids in CRAFT_FAMILIES.items():
         if craft_id not in ids:
             continue
-        sibs = [c for c in ids if c != craft_id and c in CRAFT_META]
+        # A shown craft does not send its reader to a craft the Atlas does not show.
+        # A hidden craft's own page keeps every neighbour it had.
+        sibs = [c for c in ids if c != craft_id and c in CRAFT_META
+                and (c not in HIDDEN or craft_id in HIDDEN)]
         sibs.sort(key=lambda c: (0 if is_open(c) else 1, -CRAFT_META[c]["rank"],
                                  CRAFT_META[c]["name"]))
         if sibs:
@@ -1637,6 +1648,11 @@ def page(title, desc, canonical_path, body, breadcrumbs=None, jsonld=None,
     # so every craft page gets it without a caller having to remember.
     _cid = canonical_path.strip("/").split("/")[-1] if canonical_path.startswith("/atlas/") else ""
     pic_credit = craft_picture_credit(_cid)
+    # A craft the Atlas does not show keeps its pages for anyone holding the link, and
+    # asks not to be indexed: the same line a place stub carries. Craft page, place
+    # pages and the generated in-depth page alike.
+    _robots = ('\n<meta name="robots" content="noindex, follow">'
+               if atlas_hub.craft_of(canonical_path) in HIDDEN else "")
     crumbs = ""
     if breadcrumbs:
         items = [{"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + u} for i, (n, u) in enumerate(breadcrumbs)]
@@ -1669,7 +1685,7 @@ def page(title, desc, canonical_path, body, breadcrumbs=None, jsonld=None,
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{e(title)}</title>
+<title>{e(title)}</title>{_robots}
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{SITE}{canonical_path}">
 <meta property="og:title" content="{e(title)}">
@@ -4225,27 +4241,9 @@ for d in DISC:
 # more: name, what it is, where it's most alive, how strong that community is. No
 # schools, no teachers, no courses, no prices — those ship only for an open craft.
 # This is what replaced serving the 1.2 MB repertoire.js to every visitor.
-MOVEMENT_RE = re.compile(r"(dance|tango|flamenco|capoeira|salsa|bharatanatyam)", re.I)
-# Named one by one, exactly as /browse did: the fighting arts read as Movement to a
-# person choosing, whatever category the data files them under. Drop this and Karate
-# and Brazilian Jiu-Jitsu turn up under "The Wild — mountains, sea, open".
-MOVEMENT_IDS = {"muay-thai", "brazilian-jiu-jitsu", "karate", "kung-fu", "capoeira",
-                "flamenco-and-dance", "argentine-tango", "salsa",
-                "bharatanatyam-indian-classical-dance", "ecstatic-dance-and-movement"}
-WORLD_OF = {"wellness": "wellness", "adventure": "adventure", "creative": "creative", "culinary": "culinary"}
-# Same rule as MOVEMENT_IDS, pointing the other way. Wildlife Photography belongs in
-# Creative in the data — it is photography, and it sits beside Photography — but nobody
-# hunting it browses "Craft & Making". They open The Wild. The breadcrumb still reads
-# Creative; only the world a person filters by changes.
-ADVENTURE_IDS = {"wildlife-photography"}
-
-
-def world_of(name, category, disc_id=""):
-    if disc_id in MOVEMENT_IDS or MOVEMENT_RE.search(name or ""):
-        return "movement"
-    if disc_id in ADVENTURE_IDS:
-        return "adventure"
-    return WORLD_OF.get(category, "creative")
+# world_of() and the id lists it reads moved to scripts/atlas_hub.py (27 Dec 2026),
+# unchanged, so night-check.py resolves a craft's world with the same function.
+world_of = atlas_hub.world_of
 
 
 def index_card(d):
@@ -4524,21 +4522,26 @@ print(f"  {_n_locked} locked craft(s) carry a description only — no place, no 
 # A generated craft page already links its own place sheets, so craft links alone
 # complete the crawl graph. Kept in a <details> so it is a quiet index rather than
 # 112 links of visual noise; <details> content is in the DOM and is crawled.
+# Shown crafts only (HIDDEN above): the list is this page's own index, and a hidden
+# craft's pages carry noindex, so a crawler has no business being sent to them.
+_shown_cards = [c for c in CARDS if c["id"] not in HIDDEN]
 _nav_items = "".join(
     '<li><a href="/atlas/{sl}">{nm}</a>{shut}</li>'.format(
         sl=c["id"], nm=html.escape(c["name"]),
         shut="" if c.get("open") else ' <span class="shut">· not open yet</span>')
-    for c in sorted(CARDS, key=lambda c: c["name"].lower()))
+    for c in sorted(_shown_cards, key=lambda c: c["name"].lower()))
 CRAFT_NAV = (
     '<div class="wrap"><details class="craftnav">'
     '<summary>Every craft on the Atlas, A\u2013Z ({n})</summary>'
     '<ul>{items}</ul></details></div>'
-).format(n=len(CARDS), items=_nav_items)
+).format(n=len(_shown_cards), items=_nav_items)
 
 (OUT / "index.html").write_text(atlas_hub.build(
-    analytics=ANALYTICS, site=SITE, total=len(CARDS), n_open=N_OPEN,
+    analytics=ANALYTICS, site=SITE, total=len(_shown_cards),
+    n_open=sum(1 for c in _shown_cards if c["open"]),
     generated_at=UNLOCK_DATE, craft_nav=CRAFT_NAV,
-    opened=OPENED_BAND, n_asked=N_ASKED, retreats=RETREAT_ROW))
+    opened=OPENED_BAND, n_asked=N_ASKED, retreats=RETREAT_ROW,
+    shown=MANIFEST.get("shown") if HIDDEN else None))
 
 # A hand-written sheet that is not a craft record — the long read behind a craft, say —
 # has no row in DISC, so neither loop above put it in the sitemap. It was published,
@@ -4580,7 +4583,9 @@ if journal_dir.is_dir():
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 seen_url = set()
 for u in static_urls + urls:
-    if u in seen_url:
+    # A hidden craft's pages ask not to be indexed, so none of them is listed here:
+    # its craft page, its places, its in-depth page, hand-written or generated.
+    if u in seen_url or atlas_hub.craft_of(u) in HIDDEN:
         continue
     seen_url.add(u)
     sm.append(f"<url><loc>{SITE}{u}</loc></url>")
@@ -4600,6 +4605,10 @@ print(f"  {n_dest_full} place pages · {n_dest_stub} place stubs · {_kept} page
 if _places_first_drawn:
     print("  places-first drawn into: " + ", ".join(sorted(_places_first_drawn)))
 print(f"  website/js/atlas-index.js written · sitemap.xml: {len(seen_url)} URLs · robots.txt written")
+if HIDDEN:
+    print(f"  {len(HIDDEN)} craft(s) not shown on the Atlas (`shown` in data/atlas-extra-sheets.json): "
+          f"off the browse home and the sitemap, their pages kept and marked noindex · "
+          f"{len(CARDS) - len(HIDDEN)} shown")
 
 # Rule 10 debt, said out loud on every build. An open sheet with no name and no date on
 # it does not meet the Standard, and a count that nobody prints is a count nobody fixes.
@@ -4958,7 +4967,10 @@ if SWEEP_STALE:
 _vstate = ROOT / "data/atlas-verify-state.json"
 if _vstate.exists():
     _vs = json.loads(_vstate.read_text()).get("entries", {})
-    _sick = sorted(k for k, v in _vs.items() if v.get("failing", 0) >= 3)
+    # A hidden craft is no longer re-read at night, so its last count stands still:
+    # it is left in the file and left out of this line.
+    _sick = sorted(k for k, v in _vs.items() if v.get("failing", 0) >= 3
+                   and k.split("|")[0] not in HIDDEN)
     if _sick:
         # The reason comes with the name. This line once said "re-verify or take them down"
         # about two entries and gave no reason for either; both were a request that never

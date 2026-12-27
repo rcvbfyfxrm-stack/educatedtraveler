@@ -646,14 +646,33 @@ var ORDER=["culinary","adventure","creative","movement","wellness"];
 // answer a direct link — this changes what the catalogue puts forward, nothing else.
 // Set FOCUS to "" and the page is the five worlds again.
 var FOCUS="culinary";
-function isLater(w){return !!FOCUS&&w!==FOCUS;}
+// What the Atlas shows at all (Arnaud, 16 Dec 2026, widened 21 Dec): the keep-list in
+// data/atlas-extra-sheets.json -> shown, written into the next line by the build
+// (atlas_hub.build). A craft outside it is not drawn anywhere on this page and the
+// search cannot find it; its sheet still answers a direct link. Every craft still on
+// the page is drawn live, so nothing sits under the "later" blur. null = nothing is
+// hidden and FOCUS alone decides, exactly as before.
+var SHOWN=null;/*ATLAS_SHOWN*/
+// One world on the page: the wheel has nothing to choose between, so it is not drawn
+// and the filter starts on its next step.
+var ONE_WORLD=!!SHOWN&&SHOWN.worlds.length<2,STEP0=ONE_WORLD?1:0;
+function isLater(w){return !SHOWN&&!!FOCUS&&w!==FOCUS;}
 var LATER=ORDER.filter(isLater);
-// ⚠ Trust the world the BUILD resolved. world_of() in build-atlas-pages.py reads
+// ⚠ Trust the world the BUILD resolved. world_of() (scripts/atlas_hub.py) reads
 // MOVEMENT_IDS and ADVENTURE_IDS as well as the category, and recomputing from the
 // category alone got wildlife-photography wrong — "creative" here, "adventure" in
 // the band, so one craft wore two spine colours on one page. The old derivation
 // stays as the fallback for a card that reaches us without one.
 function worldOf(d){return (d.world&&WORLDS[d.world])?d.world:(MOVE[d.id]?"movement":(WORLDS[d.category]?d.category:"creative"));}
+// HID keeps only the folded names of what was taken off, so a search for one of them
+// is not answered with "nobody has asked me for it": somebody may well have.
+var HID="";
+if(SHOWN){var KEPT={};
+  A=A.filter(function(d){var s=SHOWN.worlds.indexOf(worldOf(d))>=0||SHOWN.alsoCrafts.indexOf(d.id)>=0;
+    if(s)KEPT[d.id]=1;else HID+=" "+fold(d.discipline);return s;});
+  // the note's own list of craft names (intent-capture.js) is read off the index
+  if(window.ET_ATLAS_INDEX&&window.ET_ATLAS_INDEX.crafts)window.ET_ATLAS_INDEX.crafts=window.ET_ATLAS_INDEX.crafts.filter(function(c){return KEPT[c.id];});
+}
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
 // The card decorations this page used to draw — the community dots, the
 // credential pill, the trip and language badges, the signature chips, the
@@ -1039,7 +1058,7 @@ function toggleWorld(w){if(F.worlds[w])delete F.worlds[w];else F.worlds[w]=1;F.c
    ══════════════════════════════════════════════════════════════════════════ */
 var sideA=document.getElementById("sideA"),sideB=document.getElementById("sideB"),
     rosebox=document.getElementById("rosebox"),sfcount=document.getElementById("sfcount");
-var openStep=0, reached=0;          // which step is open, and how far we have got
+var openStep=STEP0, reached=STEP0;  // which step is open, and how far we have got
 
 // matchDest reads a STATE, not the live F, so the same predicate can answer
 // "how many skills would this click leave?" without touching what is on screen.
@@ -1169,7 +1188,7 @@ function stepRow(s,i){
   var body=(open&&i>0)?'<div class="stepbody" data-body="'+i+'">'+s.body()+stepNext(s,i)+'</div>':'';
   return '<div class="step'+(open?" on":"")+(!open&&s.has()?" done":"")+'" data-i="'+i+'">'
     +'<button class="steprow" type="button" data-i="'+i+'">'
-      +'<span class="stepn">'+(i+1)+'</span><span class="sname">'+esc(s.name)+'</span>'
+      +'<span class="stepn">'+(i+1-STEP0)+'</span><span class="sname">'+esc(s.name)+'</span>'
       +(open?'':'<span class="sans">'+esc(s.answer())+'</span>')
     +'</button>'+body+'</div>';
 }
@@ -1186,7 +1205,7 @@ function stepNext(s,i){
 function renderSide(){
   reached=Math.max(reached,openStep);
   var last=Math.max(reached,0);
-  sideA.innerHTML=stepRow(STEPS[0],0);
+  sideA.innerHTML=ONE_WORLD?"":stepRow(STEPS[0],0);
   rosebox.classList.toggle("on",openStep===0);
   var h="";
   for(var i=1;i<=last&&i<STEPS.length;i++)h+=stepRow(STEPS[i],i);
@@ -1208,7 +1227,7 @@ function renderSide(){
     if(body)STEPS[openStep].wire(body);
   }
   var rst=sideB.querySelector("#reset");
-  if(rst)rst.onclick=function(){F=blankF();openStep=0;reached=0;syncSearch();renderSide();render();syncWorld();};
+  if(rst)rst.onclick=function(){F=blankF();openStep=STEP0;reached=STEP0;syncSearch();renderSide();render();syncWorld();};
   syncSummary();syncWorldCounts();
 }
 // The closed bar still has to say what the filter is doing, or closing it would
@@ -1305,12 +1324,12 @@ function render(){
       ? '<div class="qnone">Nothing on the Atlas is called <b>'+esc(F.q)+'</b> — not yet.'
         // counted, never typed — the hero's numbers rotted from 99 to 112 once
         // because somebody typed them into a sentence exactly like this one
-        +'<div class="qn2">If the one you are after is missing, it is missing because nobody has asked me for it.</div>'
+        +((SHOWN&&HID.indexOf(F.q)>=0)?'':'<div class="qn2">If the one you are after is missing, it is missing because nobody has asked me for it.</div>')
         +'<a class="btn-ghost" href="#letter">Write me about it →</a></div>'
       : '<div class="empty">No skill matches every filter yet.<br><button class="btn-ghost" id="clr">Loosen the filters</button></div>')
       +closedBand(nClosed);
     var cb=document.getElementById("clr");
-    if(cb)cb.onclick=function(){F=blankF();openStep=0;reached=0;syncSearch();renderSide();render();syncWorld();};
+    if(cb)cb.onclick=function(){F=blankF();openStep=STEP0;reached=STEP0;syncSearch();renderSide();render();syncWorld();};
     return;}
   var now=list.filter(function(x){return !isLater(x.world);}),
       later=list.filter(function(x){return isLater(x.world);});
@@ -1449,6 +1468,10 @@ function renderRails(){
         h+=(sh.name?'<h3 class="kshelf serif">'+esc(sh.name)+'</h3>':'')
           +'<div class="gridwrap">'+sh.list.map(function(o){return catCard(o,fm.color);}).join("")+'</div>';});
     } else h+='<div class="gridwrap">'+fl.map(function(o){return catCard(o,fm.color);}).join("")+'</div>';
+    // A craft shown from outside the FOCUS world (shown.alsoCrafts) sits on a last shelf
+    // under its own world's name, drawn like every other card.
+    if(SHOWN)ORDER.forEach(function(w){var l=(w===FOCUS)?[]:craftsInOrder(w);
+      if(l.length)h+='<h3 class="kshelf serif">'+esc(WORLDS[w].label)+'</h3><div class="gridwrap">'+l.map(function(o){return catCard(o,WORLDS[w].color);}).join("")+'</div>';});
     var lat=[];LATER.forEach(function(w){craftsInOrder(w).slice(0,4).forEach(function(o){lat.push(catCard(o,WORLDS[w].color));});});
     h+=laterBand(lat,"The other crafts — "+LATER.map(function(w){return WORLDS[w].label;}).join(", ")+".");
     var nC=A.filter(function(d){return !d.open&&!isLater(worldOf(d));}).length;
