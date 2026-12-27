@@ -1236,8 +1236,8 @@ def build(analytics, site, total, n_open, generated_at, craft_nav="", opened=(),
                f'open in full. A note to Arnaud opens the rest.">', t, count=1)
     t = re.sub(r'<meta name="description" content="[^"]*">',
                lambda _m: f'<meta name="description" content="The EducatedTraveler Atlas: {total} hands-on '
-               f'skills you can go and learn worldwide — learn tango in Buenos Aires, watchmaking '
-               f'in the Vallee de Joux, pottery in Mashiko. {n_open} are open in full, with the '
+               f'skills you can go and learn worldwide — learn sushi in Tokyo, pasta in Bologna, '
+               f'sailing on the Solent. {n_open} are open in full, with the '
                f'school we\'d send you to. A note to Arnaud opens the rest.">', t, count=1)
 
     # 2b. the hero. One sentence saying what this page IS, then the three numbers the
