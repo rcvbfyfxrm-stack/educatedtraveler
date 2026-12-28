@@ -17649,6 +17649,173 @@ window.ET_ATLAS = {
           "tripLength": "three days",
           "englishTaught": null,
           "instructionLanguage": "French"
+        },
+        {
+          "place": "Sabadell",
+          "country": "Spain",
+          "region": "Mediterranean",
+          "role": "scene",
+          "communityRank": 3,
+          "communityLabel": "Strong",
+          "schools": [
+            "Baking School Barcelona Sabadell (Escola de Flequers Andreu Llargués)"
+          ],
+          "masters": [
+            "Yohan Ferrant",
+            "Antonio García Rodríguez",
+            "Iñaki Tissier",
+            "Yannis Thouy",
+            "Nathanaël Bonneville",
+            "Quentin Delage",
+            "Georgina Reinares"
+          ],
+          "badges": [
+            "scene",
+            "school",
+            "master"
+          ],
+          "why": "The bakers' guild of Barcelona province has run its own school here since 2011: for 2027, two-day demonstration masterclasses with guest bakers, for professionals; its five-day intensives were last dated for 2026.",
+          "bestSeason": "Feb-Jul",
+          "level": "Intermediate -> Expert",
+          "id": "bread-and-boulangerie--sabadell",
+          "schoolsInfo": [
+            {
+              "name": "Baking School Barcelona Sabadell (Escola de Flequers Andreu Llargués)",
+              "url": "https://formacio.gremipa.com/course-category/masterclass/",
+              "course": "Demonstration masterclasses with guest bakers (two days, 15 hours each), February to July 2027; five-day intensives last dated for 2026",
+              "blurb": "The school of the bakers' guild of Barcelona province, opened in Sabadell on 15 November 2011 and directed by Yohan Ferrant. For 2027 its pages date six masterclasses with guest bakers, from 24 February to 27 July: two days and 15 hours each, listed as demonstration courses. The five-day intensives in bread and in viennoiserie, 30 hours that combine demonstration with practice, list Ferrant as trainer and ask for proven experience and a CV. They were last dated for September and November 2026; no 2027 edition was listed on 28 December 2026. The school's pages say Ferrant won the 2019 French selection for the Mondial du Pain and took the bronze medal and the organic bread prize there. The masterclass pages do not say which language the guest teaches in.",
+              "confidence": "high",
+              "verify": [
+                "Gremi de Flequers de la Província de Barcelona",
+                "15 de novembre del 2011",
+                "Curso demostrativo",
+                "MEJOR PAN BIOLOGICO DEL MUNDO"
+              ],
+              "facts": {
+                "where": "Carrer dels Calders 32, Sabadell",
+                "length": "2 days, 15 hours",
+                "format": "A demonstration course; two sessions, 10:00 to 18:30",
+                "language": "Catalan and Spanish on the intensives; not stated for the masterclasses",
+                "class": "15 or 20 places, by masterclass",
+                "price": "€650",
+                "priceNote": "per masterclass, 2027; €455 for the guild's member bakeries; the five-day intensives €1,320 (2026)",
+                "from": [
+                  "https://formacio.gremipa.com/course-category/masterclass/",
+                  "https://formacio.gremipa.com/courses/panem_produccion-y-calidad-a-escala/",
+                  "https://formacio.gremipa.com/courses/curso-intensivo-de-especializacion-en-panes-artesanos-2026-2/",
+                  "https://formacio.gremipa.com/courses/curso-intensivo-de-especializacion-en-bolleria-artesana-2026-2/",
+                  "https://formacio.gremipa.com/escola/",
+                  "https://formacio.gremipa.com/qui-som/"
+                ],
+                "read": "2026-12-28"
+              },
+              "teachers": {
+                "groups": [
+                  [
+                    "Director; trainer on the five-day intensives, last dated 2026",
+                    [
+                      "Yohan Ferrant"
+                    ]
+                  ],
+                  [
+                    "Guest bakers, 2027 masterclasses",
+                    [
+                      "Antonio García Rodríguez",
+                      "Iñaki Tissier",
+                      "Yannis Thouy",
+                      "Nathanaël Bonneville",
+                      "Quentin Delage",
+                      "Georgina Reinares"
+                    ]
+                  ]
+                ],
+                "from": "https://formacio.gremipa.com/course-category/masterclass/",
+                "read": "2026-12-28"
+              }
+            }
+          ],
+          "tripTier": 2,
+          "tripType": "Deep-dive",
+          "tripLength": "two days",
+          "englishTaught": null,
+          "instructionLanguage": "Catalan and Spanish on the intensives"
+        },
+        {
+          "place": "Lucerne",
+          "country": "Switzerland",
+          "region": "Western Europe",
+          "role": "scene",
+          "communityRank": 3,
+          "communityLabel": "Strong",
+          "schools": [
+            "Richemont Craft School"
+          ],
+          "masters": [
+            "Ueli Niederberger",
+            "Vera Stocker",
+            "Shehnaz Sonderegger"
+          ],
+          "badges": [
+            "scene",
+            "school",
+            "master"
+          ],
+          "why": "Owned by the Swiss Bakery and Confectionery Master Association and teaching since 1945: a five-day hands-on sourdough course in English for professionals, beside shorter bread courses listed in German, with a hotel at the school.",
+          "bestSeason": "Jan-Sep",
+          "level": "Intermediate -> Expert",
+          "id": "bread-and-boulangerie--lucerne",
+          "schoolsInfo": [
+            {
+              "name": "Richemont Craft School",
+              "url": "https://richemont.swiss/en/event/sourdough-excellence-efficiency-variety-and-pure-enjoyment-3/",
+              "course": "Sourdough excellence (five days, taught in English), 2 to 6 August 2027",
+              "blurb": "Richemont, in Lucerne, has been a school of bakery and confectionery since 1945 and belongs wholly to the Swiss Bakery and Confectionery Master Association. Its sourdough week is taught in English, Monday 2 to Friday 6 August 2027: five hands-on days on managing a sourdough, bringing a liquid sourdough into daily production, and croissants and panettone made on sourdough alone, without yeast. It is for professionals from bakeries, confectioneries, product development or food technology, with in-depth professional knowledge. The course page names three of the school's bakery team as speakers and gives no class size. With full board the price covers six nights, breakfasts, lunches and five dinners, and a Lucerne public transport pass. Shorter bread courses are listed in German with 2027 dates, among them a two-day sourdough masterclass on 24 and 25 August.",
+              "confidence": "high",
+              "verify": [
+                "The language of instruction for this course is English",
+                "Seeburgstrasse 51, 6006 Lucerne",
+                "Selected courses are offered in English",
+                "holds 100%",
+                "Since 1945"
+              ],
+              "facts": {
+                "where": "Seeburgstrasse 51, Lucerne",
+                "length": "5 days",
+                "format": "In person and hands-on; 8:00 to 17:00, to 15:30 on the Friday",
+                "language": "English",
+                "price": "CHF 2,300",
+                "priceNote": "without full board, 2027; CHF 3,100 with full board (about €2,487 and €3,352 at the ECB rate of 24 Dec 2026)",
+                "from": [
+                  "https://richemont.swiss/en/event/sourdough-excellence-efficiency-variety-and-pure-enjoyment-3/",
+                  "https://richemont.swiss/en/frequently-asked-questions-faq/",
+                  "https://richemont.swiss/en/company/organization/",
+                  "https://richemont.swiss/en/company/timeline/",
+                  "https://richemont.swiss/event/masterclass-sauerteig-brote-feingebaeck-und-lifestyleprodukte-3/"
+                ],
+                "read": "2026-12-28"
+              },
+              "teachers": {
+                "groups": [
+                  [
+                    "Richemont bakery team, on the August 2027 course",
+                    [
+                      "Ueli Niederberger",
+                      "Vera Stocker",
+                      "Shehnaz Sonderegger"
+                    ]
+                  ]
+                ],
+                "from": "https://richemont.swiss/en/event/sourdough-excellence-efficiency-variety-and-pure-enjoyment-3/",
+                "read": "2026-12-28"
+              }
+            }
+          ],
+          "tripTier": 2,
+          "tripType": "Deep-dive",
+          "tripLength": "five days",
+          "englishTaught": true,
+          "englishBasis": "Richemont's five-day course Sourdough excellence (2 to 6 August 2027) is taught in English: its own course page says 'The language of instruction for this course is English', read 28 December 2026.",
+          "instructionLanguage": "English, German or French, by course"
         }
       ],
       "id": "bread-and-boulangerie",
