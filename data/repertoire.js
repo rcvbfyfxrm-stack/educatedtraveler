@@ -34486,6 +34486,219 @@ window.ET_ATLAS = {
           "englishBasis": "The course pages are in English."
         }
       ]
+    },
+    {
+      "discipline": "Gelato & Ice Cream",
+      "category": "culinary",
+      "certBody": "No formal body. Each school prints its own certificate, where it gives one at all.",
+      "goldCredential": "None that we found: no outside body sets an exam for these courses.",
+      "blurb": "Balance sugar, fat, water and air so a frozen cream stays soft enough to scoop: milk gelato, nut pastes, fruit sorbets and granita.",
+      "id": "gelato-and-ice-cream",
+      "certShort": "No formal credential",
+      "featured": {
+        "id": "gelato-and-ice-cream--grosseto",
+        "place": "Grosseto, Tuscany",
+        "country": "Italy",
+        "school": "Gelato Naturale Academy",
+        "url": "https://www.scuolagelato.it/en/corsi-gna/gelato-naturale-basic-intermediate-course/",
+        "course": "Gelato Naturale Basic + Intermediate Course (ENG)",
+        "description": "Theory in the morning, practice in the afternoon, for five days: balancing a recipe, roasting nuts for your own pastes, chocolate, salted caramel, stracciatella, gelato with fresh leaves and flowers, and how to correct a gelato that has gone wrong. In English.",
+        "duration": "5 days",
+        "format": "In the classroom, in English, 10 to 12 people at most (also streamed)",
+        "certification": "None stated",
+        "fitsBecause": "You learn to balance your own recipe from raw ingredients instead of a ready-made base, in five days, in English.",
+        "sessions": [
+          "2027-01-27",
+          "2027-03-15",
+          "2027-04-26",
+          "2027-06-21",
+          "2027-07-26",
+          "2027-08-30",
+          "2027-10-11"
+        ],
+        "priceNote": "€2,200",
+        "confidence": "medium",
+        "withdrawn": true
+      },
+      "sweep": {
+        "date": "2026-12-28",
+        "regions": [
+          "Southern Europe & Mediterranean"
+        ],
+        "rejected": [
+          {
+            "name": "GeroGelato",
+            "place": "Aranjuez, Spain",
+            "url": "https://www.gerogelato.com/english/courses/ice-cream-course-all-in-one",
+            "why": "One date for 2027, 15 to 18 November, pitched at people opening a shop. The page says the programme is in Italy, but the date is in Aranjuez. Seen on 28 December 2026."
+          }
+        ],
+        "bounded": "This was a first search, on 28 December 2026, for dated professional courses in Italy and Spain. France, Germany, Japan and the United States have not been searched yet."
+      },
+      "destinations": [
+        {
+          "place": "Grosseto, Tuscany",
+          "country": "Italy",
+          "region": "Southern Europe & Mediterranean",
+          "role": "scene",
+          "communityRank": 2,
+          "communityLabel": "Growing",
+          "schools": [
+            "Gelato Naturale Academy"
+          ],
+          "masters": [],
+          "badges": [
+            "scene",
+            "school"
+          ],
+          "why": "The school founded by the Tuscan gelato maker Manuele Presenti teaches gelato from raw ingredients only, with no ready-made bases, in five-day courses in English.",
+          "bestSeason": "Jan-Oct",
+          "level": "Beginner -> Professional",
+          "id": "gelato-and-ice-cream--grosseto",
+          "schoolsInfo": [
+            {
+              "name": "Gelato Naturale Academy",
+              "url": "https://www.scuolagelato.it/en/corsi-gna/gelato-naturale-basic-intermediate-course/",
+              "course": "Gelato Naturale Basic + Intermediate Course (ENG)",
+              "blurb": "37 hours over five days, 10 to 12 people at most: theory in the morning, practice in the afternoon, ending at 1 pm on the last day. You balance milk gelato, roast nuts for your own pastes, and work with chocolate, fresh cheese, salted caramel, rice, fresh leaves and flowers, then learn to correct a gelato's defects. The method is the school's own, by its founder Manuele Presenti, who comes from a family pastry shop and owns the Gelateria Chiccheria; the course page does not say who teaches each session. When we read it on 28 December 2026 it listed seven weeks for 2027, the first on 27 January and the last on 11 October, at €2,200. The October week was not yet in the booking form, so ask. If you cancel, you owe half the fee. The same course is streamed live at the same price, so ask how much time you get at the machine. A second week, Advanced + Specialization, takes ten people at most and costs €2,000.",
+              "confidence": "high",
+              "facts": {
+                "where": "Via Marsala 19A, Grosseto",
+                "length": "5 days",
+                "format": "37 hours: theory in the morning, practice in the afternoon; also streamed",
+                "class": "10 to 12 people at most",
+                "language": "English",
+                "price": "€2,200",
+                "priceNote": "2027: 27–31 Jan, 15–19 Mar, 26–30 Apr, 21–25 Jun, 26–30 Jul, 30 Aug–3 Sep, 11–15 Oct",
+                "from": [
+                  "https://www.scuolagelato.it/en/corsi-gna/gelato-naturale-basic-intermediate-course/",
+                  "https://www.scuolagelato.it/en/corsi-gna/gelato-naturale-advanced-specialization-course/",
+                  "https://www.scuolagelato.it/en/gelato-naturale-academy/"
+                ],
+                "read": "2026-12-28"
+              }
+            }
+          ],
+          "tripTier": 1,
+          "tripType": "Taster",
+          "tripLength": "five days",
+          "englishTaught": true,
+          "englishBasis": "The course page says the five days are in English."
+        },
+        {
+          "place": "Brescia",
+          "country": "Italy",
+          "region": "Southern Europe & Mediterranean",
+          "role": "scene",
+          "communityRank": 2,
+          "communityLabel": "Growing",
+          "schools": [
+            "CAST Alimenti"
+          ],
+          "masters": [
+            "Alberto Massensini",
+            "Carmela Grotta",
+            "Stefano Ferrara"
+          ],
+          "badges": [
+            "scene",
+            "school",
+            "master"
+          ],
+          "why": "Four full-time weeks on artisan gelato at a school of the food trades, with its teachers named: Alberto Massensini, Carmela Grotta and Stefano Ferrara.",
+          "bestSeason": "Mar-Nov",
+          "level": "Beginner -> Professional",
+          "id": "gelato-and-ice-cream--brescia",
+          "schoolsInfo": [
+            {
+              "name": "CAST Alimenti",
+              "url": "https://castuni.com/en/product/artisan-gelato/",
+              "course": "Professional Program Artisan Gelato",
+              "blurb": "Four weeks, Monday to Friday, 9 am to 6 pm, in theory and practice: ingredients, equipment, production methods, then balancing gelato, sorbets, granitas and cremolatas. It is the longest of the three we list. The page names three teachers but picks them for every edition, so ask who teaches yours. It is taught in Italian; the school sells a simultaneous translation into English, so ask its price before you book. When we read the page on 28 December 2026 it listed 1 to 26 March and 8 November to 3 December 2027, at €4,510, with an extra fee for students from outside the EU.",
+              "confidence": "high",
+              "facts": {
+                "where": "Brescia",
+                "length": "4 weeks, Monday to Friday",
+                "format": "Full-time, theory and practice, 9 am to 6 pm",
+                "language": "Italian; paid translation into English",
+                "price": "€4,510",
+                "priceNote": "2027: 1–26 Mar, 8 Nov–3 Dec; extra fee for non-EU students",
+                "from": [
+                  "https://castuni.com/en/product/artisan-gelato/"
+                ],
+                "read": "2026-12-28"
+              },
+              "teachers": {
+                "groups": [
+                  [
+                    "Teachers named on the course page",
+                    [
+                      "Alberto Massensini",
+                      "Carmela Grotta",
+                      "Stefano Ferrara"
+                    ]
+                  ]
+                ],
+                "from": "https://castuni.com/en/product/artisan-gelato/",
+                "read": "2026-12-28"
+              }
+            }
+          ],
+          "tripTier": 3,
+          "tripType": "Deep-dive",
+          "tripLength": "four weeks",
+          "englishTaught": false
+        },
+        {
+          "place": "Anzola dell'Emilia, Bologna",
+          "country": "Italy",
+          "region": "Southern Europe & Mediterranean",
+          "role": "scene",
+          "communityRank": 2,
+          "communityLabel": "Growing",
+          "schools": [
+            "Carpigiani Gelato University"
+          ],
+          "masters": [],
+          "badges": [
+            "scene",
+            "school"
+          ],
+          "why": "The school of Carpigiani, which makes gelato machines, was founded in 2003. Five days, in English, mostly theory, with a tour of the Gelato Museum.",
+          "bestSeason": "Mar-Aug",
+          "level": "Beginner -> Professional",
+          "id": "gelato-and-ice-cream--anzola-bologna",
+          "schoolsInfo": [
+            {
+              "name": "Carpigiani Gelato University",
+              "url": "https://gelatouniversity.com/en/courses/basic-gelato-course/basic-gelato-course-273/?local=1",
+              "course": "Basic Gelato Course",
+              "blurb": "Five days near Bologna: 30 hours of theory and demonstration and 10 hours of practice, making milk gelato, sorbets, granita and gelato on a stick, with a tour of the Gelato Museum. Know who runs it: the school belongs to Carpigiani, which makes gelato machines, and students leave with a €1,500 voucher, valid for a year, towards Carpigiani machines costing €15,000 or more (not if a Carpigiani distributor sent you). It is aimed at people who want to open a shop, and part of the week is about money and layout. When we read the page on 28 December 2026 it listed four classroom dates in 2027 at €1,500 plus VAT. Intermediate and advanced weeks follow. The school publishes its instructors by name; the course page does not say which of them teaches your week.",
+              "confidence": "high",
+              "facts": {
+                "where": "Via Emilia 45, Anzola dell'Emilia",
+                "length": "5 days",
+                "format": "30 hours of theory, 10 hours of practice; also streamed",
+                "language": "English",
+                "price": "€1,500 plus VAT (€1,830)",
+                "priceNote": "2027: 8–12 Mar, 12–16 Apr, 21–25 Jun, 23–27 Aug",
+                "credential": "The school's own certificate, after a final exam and 80% attendance",
+                "from": [
+                  "https://gelatouniversity.com/en/courses/basic-gelato-course/basic-gelato-course-273/?local=1",
+                  "https://www.gelatouniversity.com/en/whoweare/frequently-asked-questions",
+                  "https://www.gelatouniversity.com/en/whoweare/who-we-are"
+                ],
+                "read": "2026-12-28"
+              }
+            }
+          ],
+          "tripTier": 1,
+          "tripType": "Taster",
+          "tripLength": "five days",
+          "englishTaught": true,
+          "englishBasis": "The course page gives English as the language of this course."
+        }
+      ]
     }
   ],
   "enrichedAt": "2026-06-11",
