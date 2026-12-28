@@ -1,6 +1,8 @@
 # Atlas night check
 
-_2026-12-27 — 583 published claims re-read against the pages they came from, across 56 open crafts._
+_2026-12-28 — 352 published claims re-read against the pages they came from, across 35 open crafts._
+
+_21 open crafts and 231 claims skipped: not shown on the Atlas since 2026-12-27; set `shown` back in data/atlas-extra-sheets.json to read them again._
 
 This file is written by `scripts/night-check.py`. It is **not a check** in the sense rule 10 means: no name, no visit, no judgement. It is a machine noticing that a page moved. Nothing here has been changed on the site — that is Arnaud's call, every time.
 
@@ -14,8 +16,6 @@ Three nights is past a bad evening. Re-verify by hand and either re-date the ent
   - page no longer says: Learn 1-6 weeks of professional authentic Thai cooking
 - **nicoise-and-provencal-cuisine · La Fenière (Nadia Sammut)** — https://www.aubergelafeniere.com/
   - page no longer says: 165 € par personne; à La Fenière, avec Nadia Sammut
-- **kitesurfing · Freeride Tarifa — what it covers** — https://freeridetarifa.com/kitesurf-lessons/
-  - page no longer says: Discovery | IKO Lv.1; Intermediate | IKO Lv.2; Independent | IKO Lv.3; Advanced | IKO Lv.4
 - **modern-new-technique-cuisine · as Victoria's oldest winegrowing region, the Yarra Valley has a long history of winemaking** — https://www.visityarravalley.com.au/see-and-do/wineries
   - page no longer says: as Victoria's oldest winegrowing region, the Yarra Valley has a long history of winemaking
 - **modern-new-technique-cuisine · the birthplace of Victorian wine** — https://wineyarravalley.com.au/
@@ -31,82 +31,47 @@ Three nights is past a bad evening. Re-verify by hand and either re-date the ent
 
 A 404 or a 410 on the first evening, which is the one failure worth waking up for: the others are counted and wait for the third night.
 
-- sound-healing · 4 Days / 20 Hours Basic Level Singing Bowl Sound Healing Training — HTTP 404 — https://pragyayogaschool.com/details/4-days-20-hours-singing-bowl-sound-healing-training-course-in-nepal
+_none._
 
 ## We could not reach these — as much about us as about them
 
 Timed out, no DNS, or the connection was refused. Nothing came back, so there is nothing here about the school: the runner's own network fails this way, and has. Never escalated, never a reason to take an entry down. Open one in a browser — that is the only thing that settles it.
 
-- sound-healing · Pokhara Yoga School and Retreat Center — 10 nights, after 6 counted as failing by the older check — URLError: <urlopen error timed out>
-  - https://www.pokharayogaschoolandretreatcenter.com/
-- bread-and-boulangerie · Le Cordon Bleu Paris — 1 night — TimeoutError: The read operation timed out
-  - https://www.cordonbleu.edu/paris/bakery-diploma/en
-- coffee-and-barista · African Coffee Campus — 25 nights — URLError: <urlopen error [Errno -2] Name or service not known>
+- coffee-and-barista · African Coffee Campus — 26 nights — URLError: <urlopen error [Errno -2] Name or service not known>
   - https://africancoffeecampus.ambrellaluxurysafaris.com/
-- mixology-and-bartending · Asociacion de Cantineros de Cuba (Cuban Bartenders Association) / Havana Club Rum Museum (Museo del Ron) — 82 nights — URLError: <urlopen error [Errno -2] Name or service not known>
+- mixology-and-bartending · Asociacion de Cantineros de Cuba (Cuban Bartenders Association) / Havana Club Rum Museum (Museo del Ron) — 83 nights — URLError: <urlopen error [Errno -2] Name or service not known>
   - https://cantineroscuba.org.cu/
-- mixology-and-bartending · Cocktail-making workshop — 82 nights — URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
+- mixology-and-bartending · Cocktail-making workshop — 83 nights — URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
   - https://www.havanaclubmuseum.com/en/experiences/
-- modern-new-technique-cuisine · Le Cordon Bleu Madrid (Universidad Francisco de Vitoria) — 1 night — TimeoutError: The read operation timed out
-  - https://www.cordonbleu.edu/madrid/spanish-cuisine-diploma/en
-- plant-based-and-raw-cuisine · Le Cordon Bleu Paris — 1 night — TimeoutError: The read operation timed out
-  - https://www.cordonbleu.edu/paris/plant-based-gastronomy-cuisine-diploma/en
-- modern-new-technique-cuisine · Category: Literature Member since: 2008 — 1 night — RemoteDisconnected: Remote end closed connection without response
+- modern-new-technique-cuisine · As a Creative City of Literature, Melbourne — 1 night — RemoteDisconnected: Remote end closed connection without response
   - https://www.unesco.org/en/creative-cities/melbourne
 
 ## Their certificate does not match — an editorial call, not a death
 
 The server answered; its certificate is issued for another name, so a visitor meets a full-page browser warning before they meet the school. The door is open and the sign on it is broken. Whether an entry can stand behind a wall a reader has to click through is a judgement with a name on it, and it is not this script's.
 
-- **peruvian-cuisine · Le Cordon Bleu Perú** — 31 nights — https://cursoslibrespec.ilcb.edu.pe/diploma-en-gastronomia-peruana/
+- **peruvian-cuisine · Le Cordon Bleu Perú** — 32 nights — https://cursoslibrespec.ilcb.edu.pe/diploma-en-gastronomia-peruana/
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
-- **wine-and-sommellerie · the Union des Grands Crus de Bordeaux on its members and En Primeur Week** — 49 nights — https://www.ugcb.net/en
+- **wine-and-sommellerie · the Union des Grands Crus de Bordeaux on its members and En Primeur Week** — 50 nights — https://www.ugcb.net/en
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.ugcb.net'. (_ssl.c:1011)>
-- **perfumery · Musée International de la Parfumerie** — 103 nights — https://www.museesdegrasse.com/mip/presentation
-  - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
-- **perfumery · Un conservatoire de plantes à parfum** — 103 nights — https://www.museesdegrasse.com/mip/presentation
-  - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
 
 ## Back to normal
 
-- kitesurfing · the IKO Kiteboarder levels
+_none._
 
 ## Unreadable, not gone
 
 These answered with a 401, 403, 429 or 451 — a firewall refusing a script, not a school that closed. Never escalated, because a check that cries wolf gets muted. If one matters, open it in a browser; that is the only way to know.
 
-- hatha-and-vinyasa-yoga · The Yoga Barn — HTTP 403
-- ashtanga-yoga · Stillpoint Yoga London — HTTP 403
-- vipassana-and-meditation · Insight Meditation Society (IMS) — HTTP 403
-- sound-healing · British Academy of Sound Therapy — HTTP 403
 - sailing-and-yachtmaster · Hamble Point Sailing School — HTTP 403
-- surfing · Baleal Surf Camp — HTTP 403
-- kitesurfing · HST Windsurfing & Kitesurfing School — HTTP 403
-- kitesurfing · Private Single Kitesurfing Lesson — HTTP 403
-- kitesurfing · Action Sports Maui — HTTP 403
-- kitesurfing · Laurel Eastman Kiteboarding — HTTP 403
-- kitesurfing · GoKite Cabarete — HTTP 403
-- windsurfing-and-wing-foil · HST Windsurfing & Kitesurfing School — HTTP 403
-- windsurfing-and-wing-foil · Action Sports Maui — HTTP 403
-- windsurfing-and-wing-foil · Naxos Surf Club — HTTP 403
-- ski-touring-and-splitboard · American Avalanche Institute courses — HTTP 403
-- photography · London College of Communication (UAL) — HTTP 403
-- photography · Central Saint Martins (UAL) — HTTP 403
-- jewelry-and-goldsmithing · Le Arti Orafe Jewellery School (LAO) — HTTP 403
-- jewelry-and-goldsmithing · Complete Stone Setting Course — HTTP 403
-- jewelry-and-goldsmithing · Introduction to Rhino3D for Goldsmithing (CAD.WE1) — HTTP 403
-- jewelry-and-goldsmithing · Le Arti Orafe Jewellery School (LAO) — HTTP 403
-- jewelry-and-goldsmithing · Alchimia Contemporary Jewellery School — HTTP 403
 - thai-cuisine · Thaifoodmaster (Three Trees Doi Saket) — HTTP 403
+- oaxacan-and-mexican-cuisine · El Sabor Zapoteco (Teotitlan del Valle) — HTTP 429
 - wine-and-sommellerie · L'Ecole du Vin de Bordeaux (CIVB) — HTTP 403
 - wine-and-sommellerie · Université de Bordeaux DUAD (oenology) — HTTP 403
 - wine-and-sommellerie · UC Davis Department of Viticulture & Enology — HTTP 403
 - mixology-and-bartending · European Bartender School London — HTTP 403
-- wildlife-photography · Paul Goldstein Photo Safaris / Kicheche Camps — HTTP 403
-- wildlife-photography · Falmouth University — HTTP 403
-- levantine-and-middle-eastern-cuisine · Beit Sitti — HTTP 429
+- levantine-and-middle-eastern-cuisine · Beit Sitti — HTTP 403
 - fish-and-seafood · Artisan Culinary School — HTTP 403
-- surfing · Save The Waves on the Ericeira World Surfing Reserve — HTTP 403
 - chef-at-sea · Dockwalk — yacht crew recruitment agencies in Palma — HTTP 202
 - italian-cuisine-and-pasta · Emilia-Romagna, Piedmont, Lombardy, Veneto, Province of Trento, Tuscany, Marche and Lazio — HTTP 202
 - sake-and-sommellerie-of-sake · 101-111 Kensington High Street — HTTP 403
@@ -126,71 +91,70 @@ Informational, never escalated. A rejected place going offline is usually the re
 - mixology-and-bartending · European Bartender School New York — HTTP 403
 - modern-new-technique-cuisine · Espai Sucre — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'espaisucre.com'. (_ssl.c:1011)>
 - modern-new-technique-cuisine · Modernist Cuisine Lab (Nathan Myhrvold) — HTTP 403
-- modern-new-technique-cuisine · Le Cordon Bleu Madrid — Cocina Española de Vanguardia — TimeoutError: The read operation timed out
 
 ## Claims with nothing to verify against
 
 These resolve, and that is all we know: no `verify` strings, so the page could have replaced the course, the price and the dates and this would still pass. Adding two or three literal fragments from what we published is what turns an entry into something a machine can keep honest.
 
-- hatha-and-vinyasa-yoga · Rishikesh · Parmarth School of Yoga (Parmarth Niketan Ashram)
-- hatha-and-vinyasa-yoga · Rishikesh · Yoga Therapy: Diabetes (residential short course)
-- hatha-and-vinyasa-yoga · Rishikesh · Sivananda Ashram (Divine Life Society)
-- hatha-and-vinyasa-yoga · Rishikesh · Rishikesh Yog Peeth
-- hatha-and-vinyasa-yoga · Rishikesh · Yoga Niketan Ashram
-- hatha-and-vinyasa-yoga · Mysore · Indea Yoga
-- hatha-and-vinyasa-yoga · Mysore · Sthalam 8 Ashtanga Yoga Vedanta Centre
-- hatha-and-vinyasa-yoga · Ubud, Bali · Radiantly Alive
-- hatha-and-vinyasa-yoga · Ubud, Bali · Ubud Yoga Centre
-- hatha-and-vinyasa-yoga · Encinitas, California · Soul of Yoga
-- hatha-and-vinyasa-yoga · Encinitas, California · Ginseng Yoga
-- ashtanga-yoga · Mysore (Gokulam) · Sharath Yoga Centre (SYC)
-- ashtanga-yoga · Mysore (Gokulam) · K. Pattabhi Jois Ashtanga Yoga Shala (Saraswathi Jois)
-- ashtanga-yoga · Mysore (Gokulam) · Sthalam 8 Ashtanga Yoga Vedanta Centre
-- ashtanga-yoga · London · Astanga Yoga London (AYL)
-- ashtanga-yoga · London · Yoga Place
-- ashtanga-yoga · New York City · Ashtanga Yoga New York (Eddie Stern)
-- vipassana-and-meditation · Igatpuri (Dhamma Giri) · Dhamma Giri - Vipassana International Academy
-- vipassana-and-meditation · Igatpuri (Dhamma Giri) · Vipassana Research Institute (VRI)
-- vipassana-and-meditation · Igatpuri (Dhamma Giri) · Dhamma Tapovana (long-course centre, Igatpuri)
-- vipassana-and-meditation · Yangon · Mahasi Sasana Yeiktha Meditation Centre
-- vipassana-and-meditation · Yangon · Chanmyay Yeiktha Meditation Centre
-- vipassana-and-meditation · Yangon · International Meditation Centre (U Ba Khin tradition)
-- vipassana-and-meditation · Chiang Mai · Wat Ram Poeng (Tapotaram) Northern Insight Meditation Centre
-- vipassana-and-meditation · Chiang Mai · Wat Suan Dok (Monk Chat / meditation retreats)
-- vipassana-and-meditation · Barre, Massachusetts · Barre Center for Buddhist Studies
-- sound-healing · Kathmandu (Budhanilkantha) · Pragya Yoga School
-- sound-healing · Kathmandu (Budhanilkantha) · 4 Days / 20 Hours Basic Level Singing Bowl Sound Healing Training
-- sound-healing · Kathmandu (Budhanilkantha) · 1 Day / 5 Hour Singing Bowl & Gong Workshop
-- sound-healing · Kathmandu / Pokhara · Himalayan Yoga Academy / Himalayan Yoga Nepal
-- sound-healing · Kathmandu / Pokhara · Pokhara Yoga School and Retreat Center
-- sound-healing · San Francisco / Bay Area · Globe Institute - Sound Healing Center (Sausalito)
-- sound-healing · San Francisco / Bay Area · California Institute of Integral Studies (sound-related programs)
-- sound-healing · England · The College of Sound Healing
-- thai-massage · Chiang Mai · Old Medicine Hospital Thai Massage School Shivagakomarpaj (OMH)
-- thai-massage · Chiang Mai · Introduction to Thai Massage
-- thai-massage · Chiang Mai · One Day Drop-In Pass
-- thai-massage · Chiang Mai · ITM - International Training Massage School
-- thai-massage · Chiang Mai · Sunshine Massage School
-- thai-massage · Chiang Mai · Chetawan (Wat Pho) Thai Traditional Massage School, Chiang Mai branch
-- thai-massage · Bangkok · Wat Pho Thai Traditional Medical and Massage School (Watpo TTM)
-- thai-massage · Bangkok · Chetawan Thai Traditional Massage School
-- cold-exposure-wim-hof-method · Przesieka, Karkonosze Mountains · Wim Hof Method Academy
-- cold-exposure-wim-hof-method · Przesieka, Karkonosze Mountains · WHM Travel Experience (mountain expedition)
-- cold-exposure-wim-hof-method · Przesieka, Karkonosze Mountains · Wim Hof Method Travel
-- cold-exposure-wim-hof-method · Amsterdam · Wim Hof Method Academy (HQ)
-- cold-exposure-wim-hof-method · Amsterdam · Innerfire BV
-- cold-exposure-wim-hof-method · Reykjavik & surrounds · Certified WHM Instructors Iceland (activities.wimhofmethod.com)
-- freediving · Apnea Academy (Italy-based; instructor course held in the Mediterranean/Red Sea) · Apnea Academy (Umberto Pelizzari)
-- freediving · The Italian Mediterranean · Y-40 Deep Joy (Montegrotto Terme)
-- freediving · Dahab (Red Sea) · Freedive Dahab
-- freediving · Dahab (Red Sea) · Dahab Freedivers
-- freediving · Dahab (Red Sea) · Touchdown Freediving
-- freediving · Dean's Blue Hole, Long Island · Vertical Blue (William Trubridge)
-- freediving · Kalamata & the Mani · Kalamata Freedivers
-- spearfishing · Antibes, Côte d'Azur · CREPS PACA (Antibes)
-- spearfishing · Côte d'Azur (Cassis to Antibes) · FFESSM-affiliated pêche sous-marine clubs (Côte d'Azur)
-- spearfishing · Côte d'Azur (Cassis to Antibes) · Estérel Sea School
-- spearfishing · Kona, Big Island · Kona Freedivers
-- spearfishing · Kona, Big Island · Top Shot Spearfishing
+- sailing-and-yachtmaster · Cowes, Isle of Wight (The Solent) · UKSA (United Kingdom Sailing Academy), Cowes
+- sailing-and-yachtmaster · Cowes, Isle of Wight (The Solent) · RYA Day Skipper Practical
+- sailing-and-yachtmaster · Cowes, Isle of Wight (The Solent) · RYA Day Skipper Shorebased Theory
+- sailing-and-yachtmaster · The Solent (Cowes & Hamble) · Solent Boat Training
+- sailing-and-yachtmaster · The Solent (Cowes & Hamble) · Commodore Yachting, Gosport
+- sailing-and-yachtmaster · Auckland · Auckland Sailing School
+- sailing-and-yachtmaster · Tortola (Nanny Cay) · Horizon Sailing School
+- sailing-and-yachtmaster · Tortola (Nanny Cay) · Rob Swain Sailing School
+- french-pastry-and-patisserie · Paris · FERRANDI Paris
+- french-pastry-and-patisserie · Paris · Introduction to the Fundamentals of French Pastry
+- french-pastry-and-patisserie · Paris · Le Cordon Bleu Paris
+- french-pastry-and-patisserie · Paris · École Bellouet Conseil
+- french-pastry-and-patisserie · Paris · École Lenôtre
+- french-pastry-and-patisserie · Tain-l'Hermitage / Lyon · L'École Valrhona
+- french-pastry-and-patisserie · Tain-l'Hermitage / Lyon · École Nationale Supérieure de la Pâtisserie (ENSP, Yssingeaux)
+- french-pastry-and-patisserie · Tain-l'Hermitage / Lyon · Institut Paul Bocuse
+- french-pastry-and-patisserie · Tokyo / Osaka · Tsuji Culinary Institute (Osaka)
+- french-pastry-and-patisserie · New York City · Institute of Culinary Education (ICE)
+- bread-and-boulangerie · Paris · École de Boulangerie et de Pâtisserie de Paris (EBP)
+- bread-and-boulangerie · Paris · Fondamentaux Short Course (Boulangerie)
+- bread-and-boulangerie · Paris · Traditional Breadbaking and Freshly Baked Pastries
+- bread-and-boulangerie · Paris · Le Cordon Bleu Paris
+- bread-and-boulangerie · San Francisco / Bay Area · San Francisco Baking Institute (SFBI)
+- bread-and-boulangerie · San Francisco / Bay Area · Tartine Manufactory
+- bread-and-boulangerie · San Francisco / Bay Area · Acme Bread Company
+- bread-and-boulangerie · Copenhagen · Meyers Madhus
+- bread-and-boulangerie · Vienna · Joseph Brot (apprenticeship scene)
+- chocolate-and-confectionery · Tain-l'Hermitage · L'École Valrhona (via École Chocolat residential program)
+- chocolate-and-confectionery · Tain-l'Hermitage · Professional Chocolatier Program (online)
+- chocolate-and-confectionery · Tain-l'Hermitage · Cité du Chocolat Valrhona Workshop
+- chocolate-and-confectionery · Brussels / Wieze · Callebaut Chocolate Academy (Wieze)
+- chocolate-and-confectionery · Tain-l'Hermitage · L'École Valrhona
+- chocolate-and-confectionery · Tain-l'Hermitage · Cité du Chocolat Valrhona (workshops)
+- chocolate-and-confectionery · Paris · Callebaut Chocolate Academy Paris
+- chocolate-and-confectionery · Paris · École Bellouet Conseil
+- chocolate-and-confectionery · Las Vegas · Melissa Coppel Chocolate & Pastry School
+- classical-french-cuisine · Paris · Le Cordon Bleu Paris
+- classical-french-cuisine · Paris · FERRANDI Paris
+- classical-french-cuisine · Paris · École Ducasse
+- classical-french-cuisine · Hyde Park, New York · The Culinary Institute of America (CIA)
+- italian-cuisine-and-pasta · Bologna · La Vecchia Scuola Bolognese (VSB)
+- italian-cuisine-and-pasta · Bologna · One-Day Fresh Pasta Class
+- italian-cuisine-and-pasta · Bologna · La Vecchia Scuola Bolognese (Alessandra Spisni)
+- italian-cuisine-and-pasta · Colorno (Parma) · ALMA — La Scuola Internazionale di Cucina Italiana
+- new-basque-cuisine · San Sebastián (Donostia) · Basque Culinary Center
+- new-basque-cuisine · San Sebastián (Donostia) · Pintxos & Gilda Workshop (enthusiasts)
+- new-basque-cuisine · San Sebastián (Donostia) · Online Gastronomy Courses
+- new-basque-cuisine · San Sebastián (Donostia) · Escuela de Cocina Luis Irizar
+- new-basque-cuisine · San Sebastián (Donostia) · Aiala — Karlos Arguiñano Eskola (Zarautz)
+- sushi-and-washoku · Tokyo · Tokyo Sushi Academy
+- sushi-and-washoku · Tokyo (Tsukiji / Toyosu) · Tsuji Culinary Institute (Tokyo)
+- sushi-and-washoku · Osaka · Tsuji Culinary Institute (Abeno, Tsujicho Group)
+- sushi-and-washoku · Osaka · Osaka Cooking College
+- sushi-and-washoku · Kyoto · Kyoto Culinary Art College (Taiwa Gakuen)
+- sushi-and-washoku · Kyoto · Haru Cooking Class
+- sushi-and-washoku · Los Angeles (Torrance) · Sushi Chef Institute
+- thai-cuisine · Bangkok · Le Cordon Bleu Dusit Culinary School
+- oaxacan-and-mexican-cuisine · Oaxaca · Seasons of My Heart (Susana Trilling)
+- oaxacan-and-mexican-cuisine · Oaxaca · One-day masterclass / Wednesday class
+- oaxacan-and-mexican-cuisine · Oaxaca · Casa Crespo Cooking Classes
 
-_316 in total._
+_137 in total._
