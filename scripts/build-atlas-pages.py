@@ -441,10 +441,39 @@ if _stray_say:
 # be the first decorative lie on the Atlas.
 CRAFT_IMAGES = MANIFEST.get("craftImages", {})
 _craft_ids = {d["id"] for d in DISC}
+# ⛔ ONE EXCEPTION TO "THE SCHOOL'S PICTURE ALWAYS WINS", and it is a ruling, never a
+# default: photos.onCard = false (Arnaud, 28 December 2026, on French pastry: "Keep
+# both"). The school's photographs are then printed on its own row and on its own place
+# page, and on NO card — so the craft's card stays on the place it stands on and keeps
+# the licensed picture it wears there. Chef Jacquy Pfeiffer's five frames are the case:
+# his page in Alsace shows them, and the French pastry card stays on Paris.
+#
+# It is refused anywhere it would cost a card its picture for nothing: only on a craft
+# that has a craftImages entry, and only as the literal `false`. Take it off (and delete
+# the craftImages entry, which the gate below will then ask for) the day the school's
+# own frame should front the craft.
+for _d in DISC:
+    for _x in _d["destinations"]:
+        for _s in (_x.get("schoolsInfo") or []):
+            _ph = _s.get("photos") or {}
+            if "onCard" not in _ph:
+                continue
+            if _ph["onCard"] is not False:
+                raise SystemExit(
+                    f'build-atlas-pages: {_s["name"]!r} has photos.onCard = '
+                    f'{_ph["onCard"]!r}. The only value it takes is false; to put the '
+                    "photographs back on the card, delete the key.")
+            if _d["id"] not in CRAFT_IMAGES:
+                raise SystemExit(
+                    f'build-atlas-pages: {_s["name"]!r} keeps its photographs off the card '
+                    f'(photos.onCard = false) and {_d["id"]} has no craftImages entry, so '
+                    "the card would go without a picture for nothing. Delete the key.")
+# "Photographed" here means: a school's photograph can ride this craft's card.
 _photographed = {d["id"] for d in DISC
                  for x in d["destinations"]
                  for s_ in (x.get("schoolsInfo") or [])
-                 if (s_.get("photos") or {}).get("items")}
+                 if (s_.get("photos") or {}).get("items")
+                 and (s_.get("photos") or {}).get("onCard") is not False}
 for _cid, _im in sorted(CRAFT_IMAGES.items()):
     if _cid not in _craft_ids and _cid not in {h["id"] for h in MANIFEST.get("hubCards", [])}:
         raise SystemExit(f"build-atlas-pages: craftImages names {_cid}, which is not a craft.")
@@ -1898,6 +1927,10 @@ def school_shot(x, key):
         ph = s_.get("photos") or {}
         items = ph.get("items") or []
         if not items:
+            continue
+        # photos.onCard = false: on the school's row and its place page, on no card.
+        # The ruling and its two guards are beside CRAFT_IMAGES, near the top.
+        if ph.get("onCard") is False:
             continue
         src = (ph.get(key) or "").strip() or items[0]["src"]
         if src not in {i["src"] for i in items}:

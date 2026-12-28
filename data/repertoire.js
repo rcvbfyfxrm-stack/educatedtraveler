@@ -17131,6 +17131,50 @@ window.ET_ATLAS = {
             {
               "name": "Chef Jacquy Pfeiffer",
               "url": "https://wetravel.com/trips/terroir-technique-culinary-retreat-alsace-france-winter-2027-terroir-technique-5243952582",
+              "photos": {
+                "given": "2026-12-11",
+                "source": "sent",
+                "onCard": false,
+                "thumb": "/images/atlas/french-pastry-and-patisserie--alsace/pfeiffer-01-at-the-bench.jpg",
+                "items": [
+                  {
+                    "src": "/images/atlas/french-pastry-and-patisserie--alsace/pfeiffer-01-at-the-bench.jpg",
+                    "w": 1200,
+                    "h": 1600,
+                    "alt": "Jacquy Pfeiffer, in a blue apron, holds a small glass bowl beside a smiling guest; a filled tart shell and a glass dish of the same filling sit on the bench in front of them.",
+                    "caption": "Chef Jacquy and a guest at the bench."
+                  },
+                  {
+                    "src": "/images/atlas/french-pastry-and-patisserie--alsace/pfeiffer-02-the-cream.jpg",
+                    "w": 1200,
+                    "h": 1600,
+                    "alt": "Jacquy Pfeiffer lifts whipped cream from a steel bowl with a spatula while a guest beside him holds a small spatula behind a layered chocolate and cream cake.",
+                    "caption": "Cream on a layered chocolate cake."
+                  },
+                  {
+                    "src": "/images/atlas/french-pastry-and-patisserie--alsace/pfeiffer-03-the-group.jpg",
+                    "w": 900,
+                    "h": 1600,
+                    "alt": "Nine people stand together at the end of a long grey table set with small brown cakes on boards and a row of ceramic moulds.",
+                    "caption": "The winter 2026 group."
+                  },
+                  {
+                    "src": "/images/atlas/french-pastry-and-patisserie--alsace/pfeiffer-04-choucroute.jpg",
+                    "w": 1200,
+                    "h": 1600,
+                    "alt": "Guests along a long wooden table serve themselves from a dish of sausages and ham on sauerkraut.",
+                    "caption": "The first night: choucroute."
+                  },
+                  {
+                    "src": "/images/atlas/french-pastry-and-patisserie--alsace/pfeiffer-05-strasbourg.jpg",
+                    "w": 1600,
+                    "h": 1200,
+                    "wide": true,
+                    "alt": "Half-timbered houses and bare trees with lights along a canal in Strasbourg at night, reflected in the water.",
+                    "caption": "Strasbourg, the Petite France, in December."
+                  }
+                ]
+              },
               "course": "Terroir & Technique Culinary Retreat, Alsace, 30 November to 8 December 2027",
               "blurb": "Jacquy Pfeiffer co-founded The French Pastry School in Chicago in 1995 and wrote The Art of French Pastry, which won a James Beard Foundation Award in 2014. His winter retreat is based in Furdenheim, near Strasbourg: five days of hands-on pastry and baking classes, lodging in an Alsatian cottage and all meals. On the first day you bake in the morning and in the afternoon; for the rest of the week, only in the morning, as he wrote to us on 30 November 2026. By his programme, the afternoon is free on the other class days, with a whirlpool and sauna at the cottage. At most eight students, taught in English, with two assistants. A Southwest France week is scheduled for 19 to 26 September 2027.",
               "confidence": "high",
