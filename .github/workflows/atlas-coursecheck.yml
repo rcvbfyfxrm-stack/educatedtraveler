@@ -1,0 +1,41 @@
+name: Course check the Atlas
+
+# Once a month: set every date and price the Atlas prints about a school against today
+# and against the school's own pages, list the schools nobody has re-read for 90 days,
+# and say what no longer holds.
+#
+# Arnaud, 2026-12-28: "have an automatic check for every month to check the next course
+# of a school to make sure the information i am showing in the webpage are correct."
+#
+# WHAT IT WILL NEVER DO: edit a claim, re-date an entry, or take one down. It writes
+# docs/ATLAS-COURSECHECK.md; Arnaud decides. See the header of scripts/course-check.py.
+#
+# Runs on the 1st at 05:20 UTC, after the night check (02:40) and the Atlas rebuild
+# (04:05), so it never races them for the branch. Red only when the runner could not reach the
+# schools' pages (more than half unread): then no report is written and nothing is committed.
+on:
+  schedule:
+    - cron: '20 5 1 * *'
+  workflow_dispatch:
+
+jobs:
+  check:
+    if: github.repository == 'rcvbfyfxrm-stack/educatedtraveler'
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+
+      - name: Set what we print against today and against the schools' own pages
+        run: python3 scripts/course-check.py | tee /tmp/coursecheck.log
+
+      - name: Commit the report
+        run: |
+          git config user.name  "et-atlas"
+          git config user.email "atlas@educatedtraveler.app"
+          git add docs/ATLAS-COURSECHECK.md
+          git commit -m "atlas: course check — dates, prices and reading dates against today" || { echo "nothing changed"; exit 0; }
+          git pull --rebase --autostash origin main || true
+          git push

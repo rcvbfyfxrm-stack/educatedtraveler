@@ -33652,6 +33652,57 @@ window.ET_ATLAS = {
             {
               "name": "Artisan Culinary School",
               "url": "https://artisanculinaryschool.com/product/artisan-fish-and-seafood-charcuterie-and-conserves/",
+              "photos": {
+                "given": "2026-12-13",
+                "source": "sent",
+                "thumb": "/images/atlas/fish-and-seafood--altea/artisan-01-anchovies-opened.jpg",
+                "card": "/images/atlas/fish-and-seafood--altea/artisan-01-anchovies-opened.jpg",
+                "focal": "45% 62%",
+                "items": [
+                  {
+                    "src": "/images/atlas/fish-and-seafood--altea/artisan-01-anchovies-opened.jpg",
+                    "w": 1200,
+                    "h": 1600,
+                    "alt": "A steel tray of anchovy fillets opened flat and laid in rows, beside a colander of anchovies; a person in the school's black apron lays down the next one.",
+                    "caption": "Anchovies, opened flat and laid out in rows."
+                  },
+                  {
+                    "src": "/images/atlas/fish-and-seafood--altea/artisan-02-the-kitchen.jpg",
+                    "w": 1200,
+                    "h": 1600,
+                    "alt": "The school's kitchen: a class in white jackets and aprons fillets small fish at steel benches under bright ceiling lights.",
+                    "caption": "The school's kitchen in Altea, the class at work."
+                  },
+                  {
+                    "src": "/images/atlas/fish-and-seafood--altea/artisan-03-at-the-tray.jpg",
+                    "w": 1200,
+                    "h": 1600,
+                    "alt": "A man in a grey cap holds a steel bowl while two people in black gloves work over a white tray of opened anchovies.",
+                    "caption": "Side by side at the tray."
+                  },
+                  {
+                    "src": "/images/atlas/fish-and-seafood--altea/artisan-04-into-the-casing.jpg",
+                    "w": 1200,
+                    "h": 1600,
+                    "alt": "A man in a grey cap and the school's apron guides a long sausage out of a red stuffer onto a steel bench.",
+                    "caption": "Into the casing."
+                  },
+                  {
+                    "src": "/images/atlas/fish-and-seafood--altea/artisan-05-explained-at-the-bench.jpg",
+                    "w": 1200,
+                    "h": 1600,
+                    "alt": "Two men in the school's whites at a bench: one works a red mixture in a white tub with gloved hands, the other, in a grey cap, explains with open hands; a woman watches between them.",
+                    "caption": "Explained at the bench, hands in the mix."
+                  },
+                  {
+                    "src": "/images/atlas/fish-and-seafood--altea/artisan-06-made-on-the-course.jpg",
+                    "w": 1200,
+                    "h": 1600,
+                    "alt": "A pressed roll flecked with chopped herbs lies on a white board, pale and pink flaked pieces showing at its cut end, a pool of oil on the board in front of it.",
+                    "caption": "Made on the course."
+                  }
+                ]
+              },
               "course": "Artisan Fish & Seafood: Charcuterie and Conserves",
               "blurb": "Seven days in Altea: four in the school's professional kitchen and preservation lab, one at a local market and on HACCP planning, which the page counts as five days of hands-on training. You learn salting, curing, smoking, pickling, fermenting, confit and safe canning of fish and seafood, with gravlax, rillettes, bottarga, fish sausages, salt cod, escabeche and sauces such as garum. The course page names as its teachers Juan Penzini Granier, the school's founder, and Alberto Angiolucci, founder of Angiò – Macelleria di Mare, a seafood butchery and culinary laboratory in Catania. Twelve students at most, beginner to advanced; room and board and the transfer from the airport or train station are included. The page does not say which language it is taught in.",
               "confidence": "high",
