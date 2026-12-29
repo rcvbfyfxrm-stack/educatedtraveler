@@ -1,6 +1,6 @@
 # Atlas night check
 
-_2026-12-28 — 352 published claims re-read against the pages they came from, across 35 open crafts._
+_2026-12-29 — 358 published claims re-read against the pages they came from, across 36 open crafts._
 
 _21 open crafts and 231 claims skipped: not shown on the Atlas since 2026-12-27; set `shown` back in data/atlas-extra-sheets.json to read them again._
 
@@ -16,6 +16,8 @@ Three nights is past a bad evening. Re-verify by hand and either re-date the ent
   - page no longer says: Learn 1-6 weeks of professional authentic Thai cooking
 - **nicoise-and-provencal-cuisine · La Fenière (Nadia Sammut)** — https://www.aubergelafeniere.com/
   - page no longer says: 165 € par personne; à La Fenière, avec Nadia Sammut
+- **spanish-cuisine-tapas-and-rice · Valencia Club Cocina, at El Casal de La Fallera** — https://www.valenciaclubcocina.com/cursos-de-cocina/arroces-vieja-escuela/
+  - page no longer says: Domingo 27 de diciembre
 - **modern-new-technique-cuisine · as Victoria's oldest winegrowing region, the Yarra Valley has a long history of winemaking** — https://www.visityarravalley.com.au/see-and-do/wineries
   - page no longer says: as Victoria's oldest winegrowing region, the Yarra Valley has a long history of winemaking
 - **modern-new-technique-cuisine · the birthplace of Victorian wine** — https://wineyarravalley.com.au/
@@ -37,22 +39,28 @@ _none._
 
 Timed out, no DNS, or the connection was refused. Nothing came back, so there is nothing here about the school: the runner's own network fails this way, and has. Never escalated, never a reason to take an entry down. Open one in a browser — that is the only thing that settles it.
 
-- coffee-and-barista · African Coffee Campus — 26 nights — URLError: <urlopen error [Errno -2] Name or service not known>
+- italian-cuisine-and-pasta · Anna Tasca Lanza Cooking School — 1 night — TimeoutError: The read operation timed out
+  - https://annatascalanza.com/signature-stays/
+- sushi-and-washoku · Kyoto Culinary Art College (Taiwa Gakuen) — 1 night — URLError: <urlopen error timed out>
+  - https://www.taiwa.ac.jp/global/en/kyocho.php
+- sushi-and-washoku · La Carriere Cooking School (since 1931) — 1 night — URLError: <urlopen error timed out>
+  - https://www.taiwa.ac.jp/lacarriere/en/course/
+- coffee-and-barista · African Coffee Campus — 27 nights — URLError: <urlopen error [Errno -2] Name or service not known>
   - https://africancoffeecampus.ambrellaluxurysafaris.com/
-- mixology-and-bartending · Asociacion de Cantineros de Cuba (Cuban Bartenders Association) / Havana Club Rum Museum (Museo del Ron) — 83 nights — URLError: <urlopen error [Errno -2] Name or service not known>
+- mixology-and-bartending · Asociacion de Cantineros de Cuba (Cuban Bartenders Association) / Havana Club Rum Museum (Museo del Ron) — 84 nights — URLError: <urlopen error [Errno -2] Name or service not known>
   - https://cantineroscuba.org.cu/
-- mixology-and-bartending · Cocktail-making workshop — 83 nights — URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
+- mixology-and-bartending · Cocktail-making workshop — 84 nights — URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
   - https://www.havanaclubmuseum.com/en/experiences/
-- modern-new-technique-cuisine · As a Creative City of Literature, Melbourne — 1 night — RemoteDisconnected: Remote end closed connection without response
+- modern-new-technique-cuisine · As a Creative City of Literature, Melbourne — 2 nights — RemoteDisconnected: Remote end closed connection without response
   - https://www.unesco.org/en/creative-cities/melbourne
 
 ## Their certificate does not match — an editorial call, not a death
 
 The server answered; its certificate is issued for another name, so a visitor meets a full-page browser warning before they meet the school. The door is open and the sign on it is broken. Whether an entry can stand behind a wall a reader has to click through is a judgement with a name on it, and it is not this script's.
 
-- **peruvian-cuisine · Le Cordon Bleu Perú** — 32 nights — https://cursoslibrespec.ilcb.edu.pe/diploma-en-gastronomia-peruana/
+- **peruvian-cuisine · Le Cordon Bleu Perú** — 33 nights — https://cursoslibrespec.ilcb.edu.pe/diploma-en-gastronomia-peruana/
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
-- **wine-and-sommellerie · the Union des Grands Crus de Bordeaux on its members and En Primeur Week** — 50 nights — https://www.ugcb.net/en
+- **wine-and-sommellerie · the Union des Grands Crus de Bordeaux on its members and En Primeur Week** — 51 nights — https://www.ugcb.net/en
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.ugcb.net'. (_ssl.c:1011)>
 
 ## Back to normal
@@ -65,13 +73,13 @@ These answered with a 401, 403, 429 or 451 — a firewall refusing a script, not
 
 - sailing-and-yachtmaster · Hamble Point Sailing School — HTTP 403
 - thai-cuisine · Thaifoodmaster (Three Trees Doi Saket) — HTTP 403
-- oaxacan-and-mexican-cuisine · El Sabor Zapoteco (Teotitlan del Valle) — HTTP 429
 - wine-and-sommellerie · L'Ecole du Vin de Bordeaux (CIVB) — HTTP 403
 - wine-and-sommellerie · Université de Bordeaux DUAD (oenology) — HTTP 403
 - wine-and-sommellerie · UC Davis Department of Viticulture & Enology — HTTP 403
 - mixology-and-bartending · European Bartender School London — HTTP 403
 - levantine-and-middle-eastern-cuisine · Beit Sitti — HTTP 403
 - fish-and-seafood · Artisan Culinary School — HTTP 403
+- gelato-and-ice-cream · CAST Alimenti — HTTP 403
 - chef-at-sea · Dockwalk — yacht crew recruitment agencies in Palma — HTTP 202
 - italian-cuisine-and-pasta · Emilia-Romagna, Piedmont, Lombardy, Veneto, Province of Trento, Tuscany, Marche and Lazio — HTTP 202
 - sake-and-sommellerie-of-sake · 101-111 Kensington High Street — HTTP 403
@@ -157,4 +165,4 @@ These resolve, and that is all we know: no `verify` strings, so the page could h
 - oaxacan-and-mexican-cuisine · Oaxaca · One-day masterclass / Wednesday class
 - oaxacan-and-mexican-cuisine · Oaxaca · Casa Crespo Cooking Classes
 
-_137 in total._
+_140 in total._
