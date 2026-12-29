@@ -20088,7 +20088,8 @@ window.ET_ATLAS = {
             "Mezcouting"
           ],
           "masters": [
-            "Kaelin Trilling (Seasons of My Heart)"
+            "Kaelin Trilling (Seasons of My Heart)",
+            "Reyna Mendoza (El Sabor Zapoteco)"
           ],
           "lineage": [
             "Susana Trilling, who founded Seasons of My Heart"
@@ -20186,8 +20187,38 @@ window.ET_ATLAS = {
               "name": "El Sabor Zapoteco (Teotitlan del Valle)",
               "url": "http://cookingclasseselsaborzapoteco.blogspot.com/",
               "course": "Traditional Zapotec cooking class",
-              "blurb": "Cooking class run by Reyna Mendoza in the Zapotec village of Teotitlán del Valle, teaching traditional dishes ground on a metate and toasted on a wood-fired comal in her outdoor kitchen with a village market tour.",
-              "confidence": "medium"
+              "blurb": "Reyna Mendoza teaches traditional Zapotec cooking in her own home in Teotitlán del Valle, about 30 minutes from Oaxaca City. The day starts with a walk through the Teotitlán market to buy the ingredients. Then the class cooks by hand, from starters to main dishes and dessert, and sits down to eat it with a drink and mezcal. Her page says she learned as a girl to make tortillas, toast chillies and grind on the metate, has since worked with the chefs Roberto Santibañez and Rick Bayless, and learned her English in Canada in 2005. The recipe packet is in English; the page does not say in which language she teaches. Classes run on Tuesdays and Fridays, with dated places listed for January 2027. You write to confirm a date, then pay half as a deposit. The school also sells rugs and crafts through its own online shop.",
+              "confidence": "high",
+              "facts": {
+                "where": "Her home, Teotitlán del Valle",
+                "length": "1 day (8:30 a.m. to 3 p.m.)",
+                "format": "Market walk, then a hands-on class and a shared meal",
+                "class": "4 to 12",
+                "language": "Recipe packet in English; the language of the class is not stated",
+                "price": "1,900 MXN",
+                "priceNote": "per person, transport included from the Jardín Etnobotánico in Oaxaca City; 50% deposit, the rest on the day. Dated classes listed: 8, 12, 15, 19, 21, 26, 29 and 30 January 2027",
+                "from": [
+                  "http://cookingclasseselsaborzapoteco.blogspot.com/",
+                  "https://cookingclasseselsaborzapoteco.blogspot.com/p/cooking-class.html",
+                  "https://cookingclasseselsaborzapoteco.blogspot.com/p/rates-reservations.html",
+                  "https://cookingclasseselsaborzapoteco.blogspot.com/p/meet-reyna.html",
+                  "https://cookingclasseselsaborzapoteco.blogspot.com/2013/12/upcoming-scheduled-classes.html",
+                  "https://cookingclasseselsaborzapoteco.blogspot.com/p/la-tienda-shop.html"
+                ],
+                "read": "2026-12-29"
+              },
+              "teachers": {
+                "groups": [
+                  [
+                    "Teacher",
+                    [
+                      "Reyna Mendoza"
+                    ]
+                  ]
+                ],
+                "from": "https://cookingclasseselsaborzapoteco.blogspot.com/p/cooking-class.html",
+                "read": "2026-12-29"
+              }
             },
             {
               "name": "La Casa de los Sabores (Pilar Cabrera)",
