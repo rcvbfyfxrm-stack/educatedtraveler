@@ -1,6 +1,6 @@
 # Atlas night check
 
-_2026-12-30 — 358 published claims re-read against the pages they came from, across 36 open crafts._
+_2026-12-31 — 358 published claims re-read against the pages they came from, across 36 open crafts._
 
 _21 open crafts and 231 claims skipped: not shown on the Atlas since 2026-12-27; set `shown` back in data/atlas-extra-sheets.json to read them again._
 
@@ -33,28 +33,30 @@ Three nights is past a bad evening. Re-verify by hand and either re-date the ent
 
 A 404 or a 410 on the first evening, which is the one failure worth waking up for: the others are counted and wait for the third night.
 
-_none._
+- new-basque-cuisine · Aiala — Karlos Arguiñano Eskola (Zarautz) — HTTP 404 — https://www.aiala.es/
 
 ## We could not reach these — as much about us as about them
 
 Timed out, no DNS, or the connection was refused. Nothing came back, so there is nothing here about the school: the runner's own network fails this way, and has. Never escalated, never a reason to take an entry down. Open one in a browser — that is the only thing that settles it.
 
-- coffee-and-barista · African Coffee Campus — 28 nights — URLError: <urlopen error [Errno -2] Name or service not known>
+- italian-cuisine-and-pasta · Anna Tasca Lanza Cooking School — 1 night — TimeoutError: The read operation timed out
+  - https://annatascalanza.com/signature-stays/
+- coffee-and-barista · African Coffee Campus — 29 nights — URLError: <urlopen error [Errno -2] Name or service not known>
   - https://africancoffeecampus.ambrellaluxurysafaris.com/
-- mixology-and-bartending · Asociacion de Cantineros de Cuba (Cuban Bartenders Association) / Havana Club Rum Museum (Museo del Ron) — 85 nights — URLError: <urlopen error [Errno -2] Name or service not known>
+- mixology-and-bartending · Asociacion de Cantineros de Cuba (Cuban Bartenders Association) / Havana Club Rum Museum (Museo del Ron) — 86 nights — URLError: <urlopen error [Errno -2] Name or service not known>
   - https://cantineroscuba.org.cu/
-- mixology-and-bartending · Cocktail-making workshop — 85 nights — URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
+- mixology-and-bartending · Cocktail-making workshop — 86 nights — URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
   - https://www.havanaclubmuseum.com/en/experiences/
-- modern-new-technique-cuisine · Category: Literature Member since: 2008 — 1 night — RemoteDisconnected: Remote end closed connection without response
+- modern-new-technique-cuisine · As a Creative City of Literature, Melbourne — 1 night — RemoteDisconnected: Remote end closed connection without response
   - https://www.unesco.org/en/creative-cities/melbourne
 
 ## Their certificate does not match — an editorial call, not a death
 
 The server answered; its certificate is issued for another name, so a visitor meets a full-page browser warning before they meet the school. The door is open and the sign on it is broken. Whether an entry can stand behind a wall a reader has to click through is a judgement with a name on it, and it is not this script's.
 
-- **peruvian-cuisine · Le Cordon Bleu Perú** — 34 nights — https://cursoslibrespec.ilcb.edu.pe/diploma-en-gastronomia-peruana/
+- **peruvian-cuisine · Le Cordon Bleu Perú** — 35 nights — https://cursoslibrespec.ilcb.edu.pe/diploma-en-gastronomia-peruana/
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
-- **wine-and-sommellerie · the Union des Grands Crus de Bordeaux on its members and En Primeur Week** — 52 nights — https://www.ugcb.net/en
+- **wine-and-sommellerie · the Union des Grands Crus de Bordeaux on its members and En Primeur Week** — 53 nights — https://www.ugcb.net/en
   - URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.ugcb.net'. (_ssl.c:1011)>
 
 ## Back to normal
@@ -67,7 +69,6 @@ These answered with a 401, 403, 429 or 451 — a firewall refusing a script, not
 
 - sailing-and-yachtmaster · Hamble Point Sailing School — HTTP 403
 - thai-cuisine · Thaifoodmaster (Three Trees Doi Saket) — HTTP 403
-- oaxacan-and-mexican-cuisine · El Sabor Zapoteco (Teotitlan del Valle) — HTTP 429
 - wine-and-sommellerie · L'Ecole du Vin de Bordeaux (CIVB) — HTTP 403
 - wine-and-sommellerie · Université de Bordeaux DUAD (oenology) — HTTP 403
 - wine-and-sommellerie · UC Davis Department of Viticulture & Enology — HTTP 403
@@ -160,4 +161,4 @@ These resolve, and that is all we know: no `verify` strings, so the page could h
 - oaxacan-and-mexican-cuisine · Oaxaca · One-day masterclass / Wednesday class
 - oaxacan-and-mexican-cuisine · Oaxaca · Casa Crespo Cooking Classes
 
-_139 in total._
+_140 in total._
