@@ -20339,8 +20339,8 @@ window.ET_ATLAS = {
             {
               "name": "México Lindo Cooking (Chef Alejandra Kauachi)",
               "url": "https://www.mexicolindocooking.com/",
-              "course": "Cooking classes in Puerto Morelos and in Valladolid, 5.5 hours each; cochinita pibil with Rosalía Chay Chuc in Yaxunah",
-              "blurb": "Chef Alejandra Kauachi's school, from a family of Mexican and Lebanese cooks, in three places, none of them in Mérida. Puerto Morelos, Quintana Roo, about 20 kilometres south of Cancún: hands-on classes in a jungle setting, five menus from different regions of Mexico, one of them Yucatán's, cooked from scratch; 5.5 hours. Valladolid, Yucatán, about two hours from Mérida: a guided visit to the local market, then the kitchen, to cook and eat together; 5.5 hours. Yaxunah, Yucatán, about 20 minutes from Chichén Itzá: a separate experience with Chef Rosalía Chay Chuc in her home village, where cochinita pibil cooks in the pib, the Maya underground oven, for up to 12 hours; Fridays, Saturdays and Sundays. The school also runs a Mole & Tequila Masterclass, and puts together multi-day trips that combine the three places, with stays in its own rooms.",
+              "course": "Cooking classes in Puerto Morelos and in Valladolid; cochinita pibil with Rosalía Chay Chuc in Yaxunah",
+              "blurb": "Chef Alejandra Kauachi's school, from a family of Mexican and Lebanese cooks, in three places, none of them in Mérida. Puerto Morelos, Quintana Roo, about 20 kilometres south of Cancún: hands-on classes in a jungle setting, five menus from different regions of Mexico, one of them Yucatán's, cooked from scratch; 5.5 hours. Valladolid, Yucatán, about two hours from Mérida: a guided visit to the local market, then the kitchen, to cook and eat together; 5.5 hours by her email, 6 on the school's site. Yaxunah, Yucatán, about 20 minutes from Chichén Itzá: a separate experience with Chef Rosalía Chay Chuc in her home village, where cochinita pibil cooks in the pib, the Maya underground oven, for up to 12 hours. Her email of 24 December 2026 gives Fridays, Saturdays and Sundays; the school's site gives Thursdays, Saturdays and Sundays, so ask for the day before you book. The school also runs a Mole & Tequila Masterclass, and puts together multi-day trips that combine the three places, with stays in its own rooms.",
               "confidence": "medium",
               "photos": {
                 "given": "2026-11-02",
@@ -20409,14 +20409,16 @@ window.ET_ATLAS = {
               },
               "facts": {
                 "where": "Puerto Morelos, Valladolid and Yaxunah",
-                "length": "5.5 hours in Puerto Morelos and in Valladolid",
+                "length": "5.5 hours in Puerto Morelos; 5.5 or 6 in Valladolid; 2.5 in Yaxunah",
                 "format": "In the two kitchens: hands-on class, one menu from scratch, eaten together at the end",
                 "price": "US$139",
-                "priceNote": "per person in Puerto Morelos; US$110 with Rosalía Chay Chuc in Yaxunah; for Valladolid, ask the school",
+                "priceNote": "per person in Puerto Morelos, by Chef Alejandra Kauachi's email of 26 Dec 2026 (the school's site: from US$135); US$110 in Valladolid; in Yaxunah with Rosalía Chay Chuc, US$110 by her email of 24 Dec 2026, about US$103 on the school's site",
                 "from": [
-                  "https://www.mexicolindocooking.com/"
+                  "https://www.mexicolindocooking.com/",
+                  "Alejandra Kauachi, by email to Arnaud Callier, 24 Dec 2026",
+                  "Alejandra Kauachi, by email to Arnaud Callier, 26 Dec 2026"
                 ],
-                "read": "2026-11-04",
+                "read": "2027-01-01",
                 "corrected": "2026-12-24"
               },
               "teachers": {
@@ -20425,7 +20427,7 @@ window.ET_ATLAS = {
                   ["Featured chefs", ["Claudia", "Rosalía Chay Chuc (Yaxunah)"]]
                 ],
                 "from": "https://www.mexicolindocooking.com/",
-                "read": "2026-11-04"
+                "read": "2027-01-01"
               }
             }
           ],
