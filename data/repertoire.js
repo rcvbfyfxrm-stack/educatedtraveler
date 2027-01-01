@@ -19386,6 +19386,7 @@ window.ET_ATLAS = {
             {
               "name": "Japan Culinary Masters Academy (JCMA)",
               "url": "https://jcma.tokyo",
+              "etRelationship": true,
               "photos": {
                 "given": "2026-11-08",
                 "by": "Hiroko Ishii",
@@ -19762,6 +19763,7 @@ window.ET_ATLAS = {
         }
       ],
       "id": "sushi-and-washoku",
+      "disclosure": "EducatedTraveler runs a collaboration with Hiroko Ishii at Japan Culinary Masters Academy in March 2027. Chefs pay to come, so we are not a neutral party about her school. Nobody pays to be on this map. The way in without us is her own site, jcma.tokyo: her six-week Sushi Diploma Course is ¥1,200,000 (about €7,000), or ¥420,000 (about €2,400) for one two-week level, tax included. Read on jcma.tokyo, 1 January 2027. If that suits you better, take it.",
       "certShort": "Japanese government National Coo…",
       "featured": {
         "id": "sushi-and-washoku--tokyo-tsukiji-toyosu",
@@ -32864,16 +32866,16 @@ window.ET_ATLAS = {
             "scene",
             "master"
           ],
-          "why": "A Sunday in Nadia Sammut's kitchen in the Luberon, cooking with Provençal olive oil and pistachio from named growers. A scene, not a source: what she teaches is her own gluten-free, dairy-free Cuisine Libre, not the regional repertoire.",
-          "bestSeason": "When dates are announced; none are published now",
+          "why": "A Sunday in Nadia Sammut's kitchen in the Luberon, cooking with Provençal olive oil and pistachio from named growers. A scene, not a source: what she teaches is her own Cuisine Libre, not the regional repertoire.",
+          "bestSeason": "Sundays, when dates are announced; they resume in March 2027",
           "level": "Beginner",
           "id": "nicoise-and-provencal-cuisine--cadenet-luberon",
           "schoolsInfo": [
             {
               "name": "La Fenière (Nadia Sammut)",
-              "url": "https://www.aubergelafeniere.com/",
+              "url": "https://aubergelafeniere.com/ateliers",
               "course": "Atelier dominical: a Sunday workshop, 10:00 to 15:30, on gluten-free bread, desserts without milk, or Cuisine Libre",
-              "blurb": "Nadia Sammut cooks at La Fenière in Cadenet, the house where she grew up. On Sundays she teaches in her kitchen: you knead, cook and plate with her, eat lunch together, and leave with the recipes and a loaf. There are three subjects: gluten-free bread from rice, buckwheat, chickpea and chestnut flour; desserts without milk; and her Cuisine Libre, cooking from the garden with oils and herbs. Thin for this craft: every class is gluten-free and dairy-free, and the calendar is empty at the moment. The page says the August and September 2026 season is over and that new dates will follow. You can also ask for a class 48 hours ahead. The page says up to 12 people; the booking panel caps the option at 6.",
+              "blurb": "Nadia Sammut cooks at La Fenière in Cadenet. On Sundays she teaches in her kitchen: you knead, cook and plate with her, eat lunch together, and leave with the recipes and a loaf. There are three subjects: gluten-free bread from rice, buckwheat, chickpea and chestnut flour; desserts without milk or gluten; and her Cuisine Libre, cooking from the garden with oils and herbs. If you have an allergy, ask her about the class you want before you book. Thin for this craft: she teaches her own cooking, not the regional dishes, and no date is open at the moment. The page says the workshops resume in March 2027 and that the dates will be published there. Booking is on request, 48 hours ahead, for up to 12 people.",
               "confidence": "medium",
               "verify": [
                 "165 € par personne",
@@ -32885,11 +32887,11 @@ window.ET_ATLAS = {
                 "format": "In person, cooking with Nadia, then lunch together",
                 "class": "12 at most",
                 "price": "€165",
-                "priceNote": "a person; the booking panel says 6 places; Includes the workshop, lunch and recipes. Booked on request, 48 hours ahead. No dates published on 26 Nov 2026",
+                "priceNote": "a person; includes the workshop, lunch and recipes. Booked on request, 48 hours ahead. No 2027 date published yet on 1 Jan 2027",
                 "from": [
-                  "https://www.aubergelafeniere.com/"
+                  "https://aubergelafeniere.com/ateliers"
                 ],
-                "read": "2026-11-26"
+                "read": "2027-01-01"
               }
             }
           ],

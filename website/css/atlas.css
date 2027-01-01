@@ -319,6 +319,13 @@ footer a { color:var(--sea); }
 .xw-a p { font-family:'Fraunces',Georgia,serif; font-weight:300; font-size:21px; line-height:1.45; color:var(--type); }
 .xw-a--short p { font-size:clamp(26px,4.4vw,32px); line-height:1.2; }
 .xw-foot { margin-top:20px; }
+/* one answer of the expert's, directly under the places */
+.xl { border-left:3px solid var(--sea); padding:4px 0 4px 20px; margin:28px 0 34px; max-width:62ch; }
+.xl-k { font-size:14px; color:var(--muted); margin:0 0 8px; }
+.xl blockquote { margin:0 0 10px; }
+.xl blockquote p { font-family:'Fraunces',Georgia,serif; font-weight:300; font-size:clamp(21px,3.4vw,27px); line-height:1.35; color:var(--type); }
+.xl-m { font-size:14px; color:var(--sea); }
+#asked { scroll-margin-top:96px; }
 @media (min-width:760px) {
   .xw-item { grid-template-columns:240px minmax(0,1fr); column-gap:36px; }
   .xw-q { font-size:13.5px; }

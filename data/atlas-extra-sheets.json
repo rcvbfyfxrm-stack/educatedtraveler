@@ -1604,7 +1604,7 @@
     "nicoise-and-provencal-cuisine--nice": "Five days in Vieux-Nice with Rosa Jackson: the markets, socca and pissaladière, a farm in the hills, Menton.",
     "nicoise-and-provencal-cuisine--avignon": "A day at a nineteenth-century wood stove with a visiting chef from Provence, in La Mirande's old kitchens.",
     "nicoise-and-provencal-cuisine--seguret": "A week cooking Provençal and Mediterranean food with Suzanne Kay among the vineyards, with wine estates between the classes.",
-    "nicoise-and-provencal-cuisine--cadenet-luberon": "A Sunday in Nadia Sammut's Luberon kitchen, cooking gluten-free and dairy-free from her garden.",
+    "nicoise-and-provencal-cuisine--cadenet-luberon": "A Sunday in Nadia Sammut's Luberon kitchen: gluten-free bread, desserts without milk, or cooking from the garden.",
     "plant-based-and-raw-cuisine--forest-of-dean": "Learn raw plant-based cooking, four days at your own workstation, taught by Deborah Durrant herself.",
     "plant-based-and-raw-cuisine--paris": "Learn plant-based cuisine in three months at Le Cordon Bleu, or four plant-forward weeks at École Ducasse if you already cook for a living.",
     "plant-based-and-raw-cuisine--london": "Learn to cook solely from plants over three months, for a diploma credit-rated at SCQF level 8.",
@@ -1673,7 +1673,7 @@
     "nicoise-and-provencal-cuisine--nice": "Learn to cook like a Niçoise, five days from market to table",
     "nicoise-and-provencal-cuisine--avignon": "Learn from a visiting chef, a day at a nineteenth-century wood stove",
     "nicoise-and-provencal-cuisine--seguret": "Learn to cook Provençal in a week among the vines",
-    "nicoise-and-provencal-cuisine--cadenet-luberon": "Cook gluten-free on a Sunday, in a Luberon inn's kitchen",
+    "nicoise-and-provencal-cuisine--cadenet-luberon": "Cook on a Sunday in a Luberon inn's kitchen",
     "plant-based-and-raw-cuisine--forest-of-dean": "Learn raw cuisine, four days in a kitchen in the woods",
     "plant-based-and-raw-cuisine--paris": "Learn plant-based cuisine, three months or four weeks in a school kitchen",
     "plant-based-and-raw-cuisine--london": "Learn to cook from plants only, three months for a diploma",
@@ -6710,7 +6710,8 @@
         "on": "2026-12-04",
         "answered": 3,
         "pull": {"answer": 2, "text": "Stop thinking like a Western chef"},
-        "_case": "He answered in capitals; set here in sentence case, every word and spelling his.",
+        "lead": {"answer": 1, "who": "founder of Pok Pok", "asks": "Who teaches Thai cooking well to professional chefs?", "note": "He means Hanuman Aspler, near Chiang Mai, on the map above. We added him after this answer."},
+   "_case": "He answered in capitals; set here in sentence case, every word and spelling his.",
         "said": [
           {
             "asked": "Who teaches Thai cooking well to people who are already professional chefs, and where? The north too, most lists forget it.",

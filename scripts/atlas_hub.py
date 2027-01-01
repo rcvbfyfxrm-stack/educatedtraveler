@@ -891,18 +891,19 @@ TRUST_ITEMS = [
     ("We print what we checked and did NOT list.",
      "Every swept craft carries the places we looked at and turned down, each with its reason. "
      "That list is the part no marketplace prints, because a rejection is where the money is."),
-    ("The claims are read back to their sources every night.",
-     "A robot re-reads every link we publish against the school's own page each night, and "
-     "every price and course name we have written a test for. "
-     "page. When one stops matching three nights running, it is flagged for a human — and an "
-     "entry that cannot be confirmed comes off. It is never softened."),
-    ("Where we are not neutral, we say so above the recommendation.",
-     "We run one paid week a year, with one teacher. His entry says that before it says anything "
-     "good about him, and prints the way to reach him without us, at his prices."),
-    ("Nothing here has been stood in yet.",
-     "An open sheet means desk research, carefully done. No place on this map has been visited "
-     "and dated by us. When one is, the check will carry a name and a date — and until then, the "
-     "grade says so in the dots it leaves empty."),
+    ("Every night, claims are read back to their sources.",
+     "For the crafts shown on the Atlas, a robot re-reads our links against the schools' own "
+     "pages each night, with the prices and course names we have written a test for. "
+     "When one stops matching three nights running, it is flagged for a human to read again."),
+    ("Where we are not neutral, we say so on the page.",
+     "We run collaborations with teachers, and chefs pay to come. Where one "
+     "of those teachers is on this map, the page says so, and prints the way to reach them "
+     "without us, with their own prices."),
+    ("Most of this map is desk research.",
+     "An open sheet means desk research, carefully done. We have been in one of these rooms: "
+     "Martin Lippo's Vakuum in Barcelona, in October 2026. No other place has been visited and "
+     "dated by us. When one is, the check will carry a name and a date. Until then, the grade "
+     "says so in the dots it leaves empty."),
     ("Nobody pays to be here, and nobody can pay to be left off.",
      "No commission, no listing fee, no tourist board. The order is the strength of the "
      "community, never the size of the wallet."),

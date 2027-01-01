@@ -1043,7 +1043,7 @@ def disclosure_block(d, section=True):
     t = (d.get("disclosure") or "").strip()
     if not t:
         return ""
-    card = ('<div class="card" style="border-left:3px solid var(--sea)">'
+    card = ('<div class="card" style="border-left:3px solid var(--sea);margin-top:24px">'
             '<div class="mono">Where we stand with them</div>'
             f'<p style="opacity:.86;margin-top:8px;max-width:62ch">{e(t)}</p></div>')
     return f'<section><div class="wrap">{card}</div></section>' if section else card
@@ -1303,9 +1303,27 @@ def expert_words_block(craft_id):
                 f'<p class="xw-role">{e(p["role"])}</p></div></div>'
                 f'<ol class="xw-qa">{qa}</ol>'
                 f'<p class="meta xw-foot">{who} &middot; {e(day)}. '
-                f'{many}, word for word. It does not move any place on '
-                'this map.</p></article>')
-    return f'<section class="xw-sec"><div class="wrap">{out}</div></section>' if out else ""
+                f'{many}, word for word.'
+                # An answer that put a place on the map says so in its lead note instead.
+                + ('' if (p.get("lead") or {}).get("note") else ' It does not move any place on this map.')
+                + '</p></article>')
+    return f'<section class="xw-sec" id="asked"><div class="wrap">{out}</div></section>' if out else ""
+
+
+def expert_lead(craft_id):
+    """One whole answer of the expert's, directly under the places, linked to the rest.
+    Drawn only for a person whose record carries 'lead'. The places still come first."""
+    for p in EXPERT_WORDS.get(craft_id) or []:
+        ld = p.get("lead")
+        if not ld:
+            continue
+        txt = p["said"][int(ld["answer"]) - 1]["text"]
+        return ('<div class="xl"><p class="xl-k">' + e(ld["asks"]) + " We asked " + e(p["name"]) + ", "
+                + e(ld["who"]) + ".</p>"
+                f'<blockquote><p>“{e(txt)}”</p></blockquote>'
+                + (f'<p class="xl-k">{e(ld["note"])}</p>' if ld.get("note") else "")
+                + '<a class="xl-m" href="#asked">Read every answer &darr;</a></div>')
+    return ""
 
 
 def learn_line(x):
@@ -1647,6 +1665,13 @@ ATLAS_CSS += """
 .xw-a p { font-family:'Fraunces',Georgia,serif; font-weight:300; font-size:21px; line-height:1.45; color:var(--type); }
 .xw-a--short p { font-size:clamp(26px,4.4vw,32px); line-height:1.2; }
 .xw-foot { margin-top:20px; }
+/* one answer of the expert's, directly under the places */
+.xl { border-left:3px solid var(--sea); padding:4px 0 4px 20px; margin:28px 0 34px; max-width:62ch; }
+.xl-k { font-size:14px; color:var(--muted); margin:0 0 8px; }
+.xl blockquote { margin:0 0 10px; }
+.xl blockquote p { font-family:'Fraunces',Georgia,serif; font-weight:300; font-size:clamp(21px,3.4vw,27px); line-height:1.35; color:var(--type); }
+.xl-m { font-size:14px; color:var(--sea); }
+#asked { scroll-margin-top:96px; }
 @media (min-width:760px) {
   .xw-item { grid-template-columns:240px minmax(0,1fr); column-gap:36px; }
   .xw-q { font-size:13.5px; }
@@ -4242,7 +4267,7 @@ for d in DISC:
 <p class="lead">{e(d['blurb'])}</p>
 <div class="hero-acts">{_about_link}{interest_link(d)}</div>{_about_panel}
 </div></header>
-<section id="other-places"><div class="wrap">{places_rail(d, cards, len(_dests))}{compare_fold(d)}{disclosure_block(d, section=False)}{intent_form(source=f'atlas:{d["id"]}', discipline=d["id"], label=d["discipline"])}</div></section>{expert_words_block(d["id"])}{also_here_block(d)}{reviewed_block(d["id"])}{sweep_block(d)}{in_depth_page_door(d)}{overall_on_page(d)}
+<section id="other-places"><div class="wrap">{places_rail(d, cards, len(_dests))}{expert_lead(d["id"])}{compare_fold(d)}{disclosure_block(d, section=False)}{intent_form(source=f'atlas:{d["id"]}', discipline=d["id"], label=d["discipline"])}</div></section>{expert_words_block(d["id"])}{also_here_block(d)}{reviewed_block(d["id"])}{sweep_block(d)}{in_depth_page_door(d)}{overall_on_page(d)}
 {related_block(d["id"])}"""
     (OUT / f'{d["id"]}.html').write_text(page(title, desc, path, body,
         breadcrumbs=[("Atlas", "/atlas/"), (d["discipline"], path)]))
