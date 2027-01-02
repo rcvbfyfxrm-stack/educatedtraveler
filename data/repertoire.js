@@ -17805,7 +17805,7 @@ window.ET_ATLAS = {
             "master"
           ],
           "why": "Owned by the Swiss Bakery and Confectionery Master Association and teaching since 1945: a five-day hands-on sourdough course in English for professionals, beside shorter bread courses listed in German, with a hotel at the school.",
-          "bestSeason": "Jan-Sep",
+          "bestSeason": "Jan-Nov",
           "level": "Intermediate -> Expert",
           "id": "bread-and-boulangerie--lucerne",
           "schoolsInfo": [

@@ -4066,6 +4066,15 @@
     "butchery-and-charcuterie"
   ],
   "_communityLines_comment": "The paragraph under the five community dots on a place card. Arnaud, 10 September 2026: 'I would like to have a small paragraph for each school explaining is the community their is strong.' The dots and the one-word label have sat on every card since the beginning with NOTHING UNDER THEM, and the `why` beside them is a reason to go rather than an account of who is already there. ⛔ THESE DESCRIBE, THEY DO NOT GRADE — they say what the record already holds about the town and what it rests on, and where the record holds nothing they say so out loud. A second verdict in different words would be a grade nobody signed, and the Measure is where a judgement with a name on it lives. Keyed by destination id. A place with no line simply shows none: an absence is honest, a filler sentence is not. ⭐⭐ AND IT MAY NOT RESTATE THE `why`. The two sit four lines apart on the card and they answer different questions: the `why` is the reason to GO, this is HOW WE KNOW who is already there and how far that knowledge goes. The first draft of these repeated the `why` almost sentence for sentence — Ericeira's reserve twice, Bali's ladder twice — which is the redite the house voice cuts on sight. Say the thing the `why` does not: who designated it, when, whether they sell anything, how many rooms are running, and what nobody has established. The build refuses a line sharing a long verbatim run with its `why`.",
+  "_communityLabels": "Instead of the role's label on the cards and the sheet, when the community is the school's own circle and not the whole town's.",
+  "communityLabels": {
+    "bread-and-boulangerie--sabadell": "Strong living community around the school",
+    "bread-and-boulangerie--lucerne": "Strong living community around the school"
+  },
+  "_cardCompany": "Who you would be with, in words, where the card's own line (first name and N more, then the length) would join a teacher to a course that teacher does not give.",
+  "cardCompany": {
+    "bread-and-boulangerie--sabadell": "With one of six named guest bakers"
+  },
   "communityLines": {
     "surfing--waikiki-oahu": "Three schools work this one beach, and what they descend from is the Beachboy tradition rather than a curriculum — teaching visitors to stand up here is over a century old. That lineage is what the dots are for. Nobody has established who is in the water beside you: there is no count, no body, and nobody of ours has been.",
     "surfing--ericeira": "The designation is the evidence, and Save The Waves has nothing to sell you here: they made this the world's second World Surfing Reserve, and Europe's first, in October 2011. Three of the camps are residential, so the town holds a cohort through the winter rather than a summer of visitors.",

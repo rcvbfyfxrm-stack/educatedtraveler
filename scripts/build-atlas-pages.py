@@ -1335,6 +1335,9 @@ def learn_line(x):
             'color:var(--sea);margin:8px 0 10px;max-width:54ch">' + e(line) + "</p>")
 
 
+CARD_COMPANY = MANIFEST.get("cardCompany", {})
+
+
 def with_whom(d, x):
     """Who you would actually be with, and for how long — both already published on the
     sheet this card opens, neither of them previously anywhere on the craft page.
@@ -1345,7 +1348,9 @@ def with_whom(d, x):
         return ""          # you would be with nobody, for as long as the tour lasts
     bits = []
     ms = [m for m in (x.get("masters") or []) if m]
-    if ms:
+    if CARD_COMPANY.get(x["id"]):
+        bits.append(e(CARD_COMPANY[x["id"]]))
+    elif ms:
         bits.append("With <strong style=\"font-weight:500\">" + e(ms[0]) + "</strong>"
                     + (f" and {len(ms) - 1} more" if len(ms) > 1 else ""))
     if x.get("tripLength"):
@@ -2860,9 +2865,14 @@ def sheet_link(d, x, href=None, on_page=False):
             f'<span class="meta" style="display:block;margin-top:7px">{what.capitalize()}.</span></p>')
 
 
+COMMUNITY_LABELS = MANIFEST.get("communityLabels", {})
+
+
 def role_label(x):
     """The card's first line. An unnamed role stops the build rather than raising a
     KeyError three frames down in a template."""
+    if COMMUNITY_LABELS.get(x["id"]):
+        return COMMUNITY_LABELS[x["id"]]
     try:
         return ROLE_LABELS[x["role"]]
     except KeyError:
